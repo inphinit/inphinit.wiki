@@ -1,0 +1,170 @@
+#Routing
+
+You can create routes, route groups or create routes by a Controller
+
+## Basic usage
+
+In `main.php` you can create your routes, example:
+
+```php
+<?php
+use Inphinit\App;
+use Inphinit\Routing\Route;
+
+//Index route, allow any HTTP method
+Route::set('ANY', '/', 'Home:index');
+
+//Regex route, navitate to http://[server]/user/mary or http://[server]/user/john
+Route::set('ANY', '/user/{:[a-z0-9_.]+:}', 'Users.Profile:view');
+
+Route::set('GET',  '/fooget',  'Foo:get');  //Allow only HTTP GET method
+Route::set('POST', '/foopost', 'Foo:post'); //Allow only HTTP POST method
+Route::set('PUT',  '/fooput',  'Foo:put');  //Allow only HTTP PUT method
+Route::set('HEAD', '/foohead', 'Foo:head'); //Allow only HTTP HEAD method
+
+//Allow GET and POST methods
+Route::set(array('GET', 'POST'), '/foo', 'Foo:method');
+
+//Allow GET, HEAD and POST methods
+Route::set(array('GET', 'HEAD', 'POST'), '/foo', 'Foo:method');
+
+// IF using PHP 5.4+
+Route::set(['GET', 'HEAD', 'POST'], '/foo', 'Foo:method');
+```
+
+## Group Routes (Experimental)
+
+For use first put `Inphinit\Experimental\Routing\Group` in main.php, like this:
+
+```php
+<?php
+use Inphinit\App;
+use Inphinit\Routing\Route;
+use Inphinit\Experimental\Routing\Group;
+```
+
+### Creating a group route by path
+
+All routes defined in a Group are relatives to path, example:
+
+```php
+Group::create()->path('/foo/bar/')->then(function() {
+    Route::set('GET', '/',     'Foo:index'); // Navigate to http://example/foo/bar/
+    Route::set('GET', '/abc',  'Foo:bar');   // Navigate to http://example/foo/bar/abc
+    Route::set('GET', '/xyz/', 'Foo:baz');   // Navigate to http://example/foo/bar/xyz/
+});
+```
+
+### Creating a group route by domain
+
+All routes defined in a group are relatives to domain or sub-domain, example:
+
+```php
+// to domain www.example.com
+Group::create()->doamin('www.example.com')->then(function() {
+    Route::set('GET', '/',     'Foo:index'); // Navigate to http://example.com/
+    Route::set('GET', '/abc',  'Foo:bar');   // Navigate to http://example.com/abc
+    Route::set('GET', '/xyz/', 'Foo:baz');   // Navigate to http://example.com/xyz/
+});
+
+// to sub-domain foo.example.com
+Group::create()->doamin('foo.example.com')->then(function() {
+    Route::set('GET', '/',     'Foo:index'); // Navigate to http://foo.example.com/
+    Route::set('GET', '/abc',  'Foo:bar');   // Navigate to http://foo.example.com/abc
+    Route::set('GET', '/xyz/', 'Foo:baz');   // Navigate to http://foo.example.com/xyz/
+});
+
+// to another domain, eg. site2.com
+Group::create()->doamin('site2.com')->then(function() {
+    Route::set('GET', '/',     'Foo:index'); // Navigate to http://site2.com/
+    Route::set('GET', '/abc',  'Foo:bar');   // Navigate to http://site2.com/abc
+    Route::set('GET', '/xyz/', 'Foo:baz');   // Navigate to http://site2.com/xyz/
+});
+```
+
+## Creating routes by a Controller (Experimental)
+
+For use first put `Inphinit\Experimental\Routing\Quick` in main.php, like this:
+
+```php
+<?php
+use Inphinit\App;
+use Inphinit\Routing\Route;
+use Inphinit\Experimental\Routing\Quick;
+```
+
+You can define methods in a Controller for create routes using `Inphinit\Experimental\Quick`, for example:
+
+```php
+public function getIndex();  //Navigate using GET to http://example/
+public function postIndex(); //Navigate using POST to http://example/
+public function anyIndex();  //Navigate using any HTTP method to http://example/
+
+public function anyFoo();  //Navigate using GET to http://example/foo
+public function anyFooBar(); //Navigate using POST to http://example/foo-bar
+public function anyFooBarBazXyz();  //Navigate using any HTTP method to http://example/foo-bar-baz-xyz
+```
+
+### Using Quick class
+
+Create a Controller like this `application/Controller/MyClass.php`:
+
+```php
+<?php
+namespace Controller;
+
+use Inphinit\View;
+
+class MyClass
+{
+    public function getIndex()
+    {
+        return 'Hello, World!';
+    }
+
+    public function getAbout()
+    {
+        return 'About!';
+    }
+}
+```
+
+And put this in your main.php
+
+```php
+Quick::create('MyClass')->prepare();
+```
+
+Other examples:
+
+```php
+/*
+ * Create this routes:
+ * - http://example/foo/bar/baz/
+ * - http://example/foo/bar/baz/about
+ * - http://example/foo/bar/baz/about/
+ */
+Quick::create('MyClass', 'foo/bar/baz')->prepare();
+
+/*
+ * Create this routes (Quick::BOTH is default):
+ * - http://example/
+ * - http://example/about
+ * - http://example/about/
+ */
+Quick::create('MyClass')->canonical(Quick::BOTH)->prepare();
+
+/*
+ * Create this routes:
+ * - http://example/
+ * - http://example/about/
+ */
+Quick::create('MyClass')->canonical(Quick::SLASH)->prepare();
+
+/*
+ * Create this routes:
+ * - http://example/
+ * - http://example/about
+ */
+Quick::create('Foo')->canonical(Quick::NOSLASH)->prepare();
+```
