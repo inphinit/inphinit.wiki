@@ -1,0 +1,136 @@
+# Controllers
+
+In `./system/application/Controller/` folder you can create your controllers, any Controller require use `Controller` namespace, example `./system/application/Controller/Example.php`:
+
+```php
+<?php
+namespace Controller;
+
+class Examples
+{
+    public function foo()
+    {
+    }
+}
+```
+
+## Sub-folders
+
+If create the controller in a sub-folder you need adjust namespace, examples:
+
+- If use a sub-folder `./system/application/Controller/Foo/Bar.php`:
+
+  ```php
+  <?php
+  namespace Controller\Foo;
+
+  class Bar
+  {
+  ```
+
+- If use complex sub-folder `./system/application/Controller/Dashboard/Admin/User.php`:
+
+  ```php
+  <?php
+  namespace Controller\Dashboard\Admin;
+
+  class User
+  {
+  ```
+
+## Using routes
+
+For include `./system/application/Controller/Example.php` in a route you can use like this in main.php:
+
+```php
+Route::set('GET', '/foo', 'Example'); //Controller path is case-sensitive
+```
+
+For include `./system/application/Controller/Foo/Bar.php` in a route you can use like this in main.php:
+
+```php
+Route::set('GET', '/foo', 'Foo.Bar'); //The folder separators on the controllers were dots in Route::set
+```
+
+For include `./system/application/Controller/Dashboard/Admin/User.php` in a route you can use like this in main.php:
+
+```php
+Route::set('GET', '/foo', 'Dashboard.Admin.User');
+```
+
+#Return data
+
+In Controller you can use `return` for return output to HTTP Response, example:
+
+In main.php
+```php
+Route::set('GET', '/foo', 'Example');
+```
+
+In Controller:
+
+```php
+<?php
+namespace Controller;
+
+class Examples
+{
+    public function foo()
+    {
+        return 'Hello, World!';
+    }
+}
+```
+
+When navigate to `http://example/foo` you gotcha:
+
+> Hello, World!
+
+You can register an View (`return` is not necessary):
+
+```php
+<?php
+namespace Controller;
+
+class Examples
+{
+    public function foo()
+    {
+        View::render('myview'); //register ./application/View/myview.php, note: this is case-sensitive
+    }
+}
+```
+
+> More details in [[Views]]
+
+**Don't use** echo, example of a error:
+
+<?php
+namespace Controller;
+
+class Examples
+{
+    public function foo()
+    {
+        echo 'Welcome!';
+    }
+}
+```
+
+The Views and HTTP headers are performed after `App::exec();` (see `boot/start.php`), for use `echo`, `print`, `var_dump`, `print_r` you can use `ready` event, example:
+
+```php
+<?php
+namespace Controller;
+
+class Examples
+{
+    public function foo()
+    {
+        App::on('ready', function() {
+            echo 'Welcome!';
+            print_r(array(1, 2, 3));
+        });
+    }
+}
+```
