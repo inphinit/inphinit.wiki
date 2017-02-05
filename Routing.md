@@ -166,5 +166,5 @@ Quick::create('MyClass')->canonical(Quick::SLASH)->prepare();
  * - http://example/
  * - http://example/about
  */
-Quick::create('Foo')->canonical(Quick::NOSLASH)->prepare();
+Quick::create('MyClass')->canonical(Quick::NOSLASH)->prepare();
 ```
