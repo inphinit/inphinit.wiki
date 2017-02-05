@@ -16,9 +16,17 @@ You can use [composer](https://getcomposer.org/download/), after composer instal
 - Xampp eg. `cd c:/xampp/htdocs`
 - Xampp eg. `cd c:/wamp/www`
 
-Perform composer install (replace `[project_name]` by folder name, like `blog`):
+Perform composer for create a new project (replace `[project_name]` by folder name, like `blog`):
 
+```
 composer create-project inphinit/inphinit:dev-master [project_name]
+```
+
+> If is not global you can use:
+> 
+> ```
+> php composer.phar create-project inphinit/inphinit:dev-master [project_name]
+> ```
 
 Navigate to `[project_name]` using explorer, finder or terminal, like this:
 
