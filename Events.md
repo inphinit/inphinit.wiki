@@ -38,8 +38,6 @@ App::trigger('foobar');
 - Testing memory usage when script terminate:
 
   ```php
-  use Inphinit\Storage;
-
   App::on('terminate', function($type, $message, $file, $line) {
       echo round(memory_get_peak_usage() / 1024, 2), 'Kb';
   });
