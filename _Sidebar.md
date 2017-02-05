@@ -4,5 +4,5 @@ h3. Table of Contents
 * [[Routing]]
 * [[Controllers]]
 * [[Views]]
-* [[Headers]]
 * [[Events]]
+* [[HTTP-Response]]
