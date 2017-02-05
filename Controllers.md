@@ -105,6 +105,7 @@ class Examples
 
 **Don't use** echo, example of a error:
 
+```php
 <?php
 namespace Controller;
 
