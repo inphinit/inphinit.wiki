@@ -1,5 +1,3 @@
-#Views
-
 For use first put `Inphinit\View` in your controller (or other script), like this:
 
 ```php
