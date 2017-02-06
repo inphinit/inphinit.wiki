@@ -1,5 +1,3 @@
-#Events
-
 There are 3 standard events: `init`, `changestatus`, `maintenance`, `ready`, `finish`, `error` and `terminate`.
 
 For use first put `Inphinit\App` in your file (main.php, controller, model, etc), like this:
