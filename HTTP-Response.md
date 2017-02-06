@@ -103,6 +103,53 @@ With charset:
 Response::type('text/xml; charset=UTF-8');
 ```
 
+Json response example:
+
+```php
+<?php
+namespace Controller;
+
+use Inphinit\Response;
+
+class Examples
+{
+    public function foo()
+    {
+        Response::type('application/json');
+
+        return json_encode(array(
+            'id' => 1,
+            'foo' => 'bar'
+        ));
+    }
+}
+```
+
+Parse Array to Xml response [Experimental]:
+
+```php
+<?php
+namespace Controller;
+
+use Inphinit\Response;
+use Inphinit\Experimental\Xml;
+
+class Examples
+{
+    public function foo()
+    {
+        Response::type('text/xml');
+
+        $myarray = array(
+            'id' => 1,
+            'foo' => 'bar'
+        );
+
+        return new Xml($myarray);
+    }
+}
+```
+
 ## Force download response
 
 For force download generate page you can use:
