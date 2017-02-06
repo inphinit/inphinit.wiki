@@ -112,3 +112,51 @@ Response::download('page.html');
 ```
 
 In the first parameter you must define the name that you want the file to receive when it is downloaded
+
+## Changing HTTP status code
+
+You can change using `Response::status` method:
+
+```php
+Response::status(403);
+```
+
+Or use when set another header:
+
+```php
+Response::putHeader('X-Custom-Header: foo', false, 403);
+```
+
+You can use `\Inphinit\App::stop` method example:
+
+```php
+<?php
+namespace Controller;
+
+use Inphinit\App;
+use Inphinit\Response;
+
+class Examples
+{
+    public function foo()
+    {
+        App::stop(403);
+        //What comes after "stop" will not run.
+
+        Response::status(201); //Will not be run
+        View::render('myview'); //Will not be run
+        return 'Foo'; //Will not be run
+    }
+```
+
+This method triggers `exit;`
+
+# Event
+
+The `Response::status(code)`, Response::putHeader('...', ..., code); and `App::stop(code)` triggers `changestatus` event, to intercept the event use:
+
+```php
+App::on('changestatus', function($code, $msg) {
+    //Something...
+});
+```
