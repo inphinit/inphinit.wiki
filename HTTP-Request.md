@@ -1,5 +1,3 @@
-#HTTP Request
-
 For use first put `Inphinit\Request` in your file, like this:
 
 ```php
