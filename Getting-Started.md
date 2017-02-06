@@ -5,7 +5,7 @@
 - PHP 5.3.0+
 - Multibyte String (GD also) (optional, only used in `Inphinit\Helper::toAscii`)
 - libiconv (optional, only used in `Inphinit\Helper::toAscii`)
-- fileinfo (optional, only used in `Inphinit\File::mimeType`)
+- fileinfo (optional, only used in `Inphinit\File::mime`)
 - Apache or Nginx or IIS for production
 
 ## Installing
