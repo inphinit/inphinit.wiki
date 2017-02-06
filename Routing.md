@@ -26,7 +26,7 @@ Route::set(array('GET', 'POST'), '/foo', 'Foo:method');
 //Allow GET, HEAD and POST methods
 Route::set(array('GET', 'HEAD', 'POST'), '/foo', 'Foo:method');
 
-// IF using PHP 5.4+
+// If using PHP 5.4+
 Route::set(['GET', 'HEAD', 'POST'], '/foo', 'Foo:method');
 ```
 
