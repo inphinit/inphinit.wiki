@@ -1,5 +1,3 @@
-#Routing
-
 You can create routes, route groups or create routes by a Controller
 
 ## Basic usage
