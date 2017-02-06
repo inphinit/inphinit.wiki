@@ -94,7 +94,7 @@ use Inphinit\Experimental\Debug;
 Debug::view('error', 'debug.error');
 ```
 
-> It is not necessary to adjust the "error_reporting" nor the "display_errors", the framework already configures it according to the type of environment.
+> It is not necessary to adjust the `error_reporting` or `display_errors`, the framework already configures it according to the type of environment.
 
 ## Apache
 
