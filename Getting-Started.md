@@ -14,7 +14,7 @@ You can use [composer](https://getcomposer.org/download/), after composer instal
 
 - If using server in Like-unix eg. `cd /var/www`
 - Xampp eg. `cd c:/xampp/htdocs`
-- Xampp eg. `cd c:/wamp/www`
+- Wamp eg. `cd c:/wamp/www`
 
 Perform composer for create a new project (replace `[project_name]` by folder name, like `blog`):
 
