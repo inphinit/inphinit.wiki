@@ -1,5 +1,3 @@
-# Controllers
-
 In `./system/application/Controller/` folder you can create your controllers, any Controller require use `Controller` namespace, example `./system/application/Controller/Example.php`:
 
 ```php
