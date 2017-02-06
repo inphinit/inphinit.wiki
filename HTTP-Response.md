@@ -200,7 +200,7 @@ This method triggers `exit;`
 
 # Event
 
-The `Response::status(code)`, Response::putHeader('...', ..., code); and `App::stop(code)` triggers `changestatus` event, to intercept the event use:
+The `Response::status(code)`, `Response::putHeader('...', ..., code);` and `App::stop(code)` triggers `changestatus` event, to intercept the event use:
 
 ```php
 App::on('changestatus', function($code, $msg) {
