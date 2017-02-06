@@ -158,5 +158,5 @@ Storage::createFolder('foo/bar/baz'); //Create recursive folders
 Removing a folder and your contents, for example remove `./bar/` folder and your content, but don't remove `./foo/`:
 
 ```php
-Storage::createFolder('foo/baz'); //remove all contents from baz and after remove bar folder
+Storage::createFolder('foo/baz'); //Delete all contents from ./baz and after remove ./baz folder
 ```
