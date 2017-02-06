@@ -38,22 +38,22 @@ If create the controller in a sub-folder you need adjust namespace, examples:
 
 ## Using routes
 
-For include `./system/application/Controller/Example.php` in a route you can use like this in main.php:
+Controllers uses `.` (dot) as `namespace` delimiters and `:` as method delimiter, for example, for include `./system/application/Controller/Example.php` in a route you can use like this in main.php:
 
 ```php
-Route::set('GET', '/foo', 'Example'); //Controller path is case-sensitive
+Route::set('GET', '/foo', 'Example:method'); //Controller path is case-sensitive
 ```
 
 For include `./system/application/Controller/Foo/Bar.php` in a route you can use like this in main.php:
 
 ```php
-Route::set('GET', '/foo', 'Foo.Bar'); //The folder separators on the controllers were dots in Route::set
+Route::set('GET', '/foo', 'Foo.Bar:method'); //The folder separators on the controllers were dots in Route::set
 ```
 
 For include `./system/application/Controller/Dashboard/Admin/User.php` in a route you can use like this in main.php:
 
 ```php
-Route::set('GET', '/foo', 'Dashboard.Admin.User');
+Route::set('GET', '/foo', 'Dashboard.Admin.User:method');
 ```
 
 #Return data
