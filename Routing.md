@@ -30,6 +30,16 @@ Route::set(array('GET', 'HEAD', 'POST'), '/foo', 'Foo:method');
 Route::set(['GET', 'HEAD', 'POST'], '/foo', 'Foo:method');
 ```
 
+## Controllers
+
+Controllers uses `.` (dot) as `namespace` delimiters and `:` as method delimiter, for example:
+
+- Use `'Foo:get'` is equivalent to `\Controller\Foo::get();`
+- Use `'Users.Profile:show'` is equivalent to `\Controller\Users\Profile::show();`
+- Use `'Baz.Bar.Foo:foobar'` is equivalent to `\Controller\Baz\Bar\Foo::foobar();`
+
+See more details in [[Controllers]]
+
 ## Group Routes (Experimental)
 
 For use first put `Inphinit\Experimental\Routing\Group` in main.php, like this:
