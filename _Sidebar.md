@@ -5,4 +5,5 @@ h3. Table of Contents
 * [[Controllers]]
 * [[Views]]
 * [[Events]]
-* [[HTTP-Response]]
+* [[HTTP Response]]
+* [[HTTP Request]]
