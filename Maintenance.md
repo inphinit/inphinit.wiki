@@ -1,6 +1,6 @@
 For active maintenance you can set `'maintenance'` in `./system/application/Config/config.php`, but for facilitate you can create a Route and use `Inphinit\Experimental\Maintenance` class
 
-> The `Inphinit\Experimental\Maintenance` is <kbd>Experimental</kbd>, but the maintenance mode is not experimental.
+> The `Inphinit\Experimental\Maintenance` class is <kbd>Experimental</kbd>, but the maintenance mode is not experimental.
 
 Usage:
 
