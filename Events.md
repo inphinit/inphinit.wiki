@@ -21,8 +21,6 @@ App::trigger('foobar');
 
 ## Native Events
 
-`init`, `changestatus`, `maintenance`, `ready`, `finish`, `error` and `terminate`
-
 Name           | Fired
 ---            | ---
 `init`         |  When the `App::exec` is called (see [start.php](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php)), it just does not run if there is an exception in `main.php` or` dev.php`
@@ -30,7 +28,7 @@ Name           | Fired
 `maintenance`  | When in maintenance mode
 `ready`        | After the Controller has been executed without errors
 `finish`       | When `App::exec` is finished
-`error`        | When any error or expcetion occurs
+`error`        | When any error or exception occurs
 `terminate`    | Whe script execution finishes or `exit()`, `die('')`, `App::stop` are called
 
 ## Examples using Events
