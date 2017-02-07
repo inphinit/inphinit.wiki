@@ -40,7 +40,7 @@ Controllers uses `.` (dot) as `namespace` delimiters and `:` as method delimiter
 
 See more details in [[Controllers]]
 
-## Group Routes (Experimental)
+## Group Routes (<kbd>Experimental</kbd>)
 
 For use first put `Inphinit\Experimental\Routing\Group` in main.php, like this:
 
@@ -100,7 +100,7 @@ Group::create()->domain('{:[a-z0-9_\-]+:}.example.com')->then(function($subdomai
 })->prepare();
 ```
 
-## Creating routes by a Controller (Experimental)
+## Creating routes by a Controller (<kbd>Experimental</kbd>)
 
 For use first put `Inphinit\Experimental\Routing\Quick` in main.php, like this:
 
