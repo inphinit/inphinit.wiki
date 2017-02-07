@@ -1,5 +1,3 @@
-There are 3 standard events: `init`, `changestatus`, `maintenance`, `ready`, `finish`, `error` and `terminate`.
-
 For use first put `Inphinit\App` in your file (main.php, controller, model, etc), like this:
 
 ```php
@@ -21,9 +19,23 @@ And for trigger:
 App::trigger('foobar');
 ```
 
-# Examples
+## Native Events
 
-- Getting errors, create in main.php:
+`init`, `changestatus`, `maintenance`, `ready`, `finish`, `error` and `terminate`
+
+Name           | Fired
+---            | ---
+`init`         |  When the `App::exec` is called (see [start.php](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php)), it just does not run if there is an exception in `main.php` or` dev.php`
+`changestatus` | The same as the event `init` and also when use `App::stop` or `Response::status` (see details is [[HTTP Response|HTTP Response#changing-http-status-code]])
+`maintenance`  | When in maintenance mode
+`ready`        | After the Controller has been executed without errors
+`finish`       | When `App::exec` is finished
+`error`        | When any error or expcetion occurs
+`terminate`    | Whe script execution finishes or `exit()`, `die('')`, `App::stop` are called
+
+## Examples using Events
+
+- Capture errors:
 
   ```php
   use Inphinit\Storage;
@@ -33,7 +45,7 @@ App::trigger('foobar');
   });
   ```
 
-- Testing memory usage when script terminate:
+- Testing memory usage when script execution finishes:
 
   ```php
   App::on('terminate', function($type, $message, $file, $line) {
