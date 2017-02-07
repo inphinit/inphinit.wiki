@@ -102,7 +102,9 @@ Group::create()->domain('{:[a-z0-9_\-]+:}.example.com')->then(function($subdomai
 })->prepare();
 ```
 
-## Creating routes by a Controller (<kbd>Experimental</kbd>)
+## Creating routes by a Controller
+
+> This feature is <kbd>Experimental</kbd>
 
 For use first put `Inphinit\Experimental\Routing\Quick` in main.php, like this:
 
