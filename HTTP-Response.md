@@ -1,3 +1,5 @@
+> This feature is <kbd>Experimental</kbd>
+
 For use first put `Inphinit\Response` in your file, like this:
 
 ```php
