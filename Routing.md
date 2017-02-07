@@ -40,7 +40,9 @@ Controllers uses `.` (dot) as `namespace` delimiters and `:` as method delimiter
 
 See more details in [[Controllers]]
 
-## Group Routes (<kbd>Experimental</kbd>)
+## Group Routes
+
+> This feature is <kbd>Experimental</kbd>
 
 For use first put `Inphinit\Experimental\Routing\Group` in main.php, like this:
 
