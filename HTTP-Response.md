@@ -208,3 +208,4 @@ App::on('changestatus', function($code, $msg) {
     //Something...
 });
 ```
+> More details is [[Events|Events#native-events]]
