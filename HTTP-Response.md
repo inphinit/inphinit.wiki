@@ -1,5 +1,3 @@
-> This feature is <kbd>Experimental</kbd>
-
 For use first put `Inphinit\Response` in your file, like this:
 
 ```php
@@ -105,7 +103,7 @@ With charset:
 Response::type('text/xml; charset=UTF-8');
 ```
 
-Json response example:
+## Json response
 
 ```php
 <?php
@@ -127,7 +125,8 @@ class Examples
 }
 ```
 
-Parse Array to Xml response [Experimental]:
+## Parse Array to Xml response
+> This feature is <kbd>Experimental</kbd>
 
 ```php
 <?php
