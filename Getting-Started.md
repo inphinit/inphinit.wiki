@@ -1,5 +1,3 @@
-# Installation
-
 ## Server requirements
 
 - PHP 5.3.0+
@@ -23,7 +21,7 @@ composer create-project inphinit/inphinit:dev-master [project_name]
 ```
 
 > If is not global you can use:
-> 
+>
 > ```
 > php composer.phar create-project inphinit/inphinit:dev-master [project_name]
 > ```

@@ -1,5 +1,3 @@
-# Installation
-
 ## Server requirements
 
 - PHP 5.3.0+
