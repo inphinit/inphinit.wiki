@@ -148,12 +148,14 @@ Storage::autoclean('foo/bar', 3600);
 
 ### Create and remove folders
 
-All folders and files in storage folder using 0600 permission
+Creating directories in `./storage` folder:
 
 ```php
 Storage::createFolder('foo'); //Create foo folder
 Storage::createFolder('foo/bar/baz'); //Create recursive folders
 ```
+
+> All folders and files in storage folder using 0600 permission
 
 Removing a folder and your contents, for example remove `./bar/` folder and your content, but don't remove `./foo/`:
 

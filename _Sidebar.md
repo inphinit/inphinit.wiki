@@ -22,6 +22,6 @@
 * [[Eventos]]
 * [[Resposta HTTP]]
 * [[Requisição HTTP]]
-* [[Armazenamento and Arquivos]]
+* [[Armazenamento e Arquivos]]
 * [[Usando Rest]]
 * [[Manutenção]]
