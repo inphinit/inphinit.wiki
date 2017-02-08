@@ -122,8 +122,8 @@ public function getIndex();  //Navigate using GET to http://example/
 public function postIndex(); //Navigate using POST to http://example/
 public function anyIndex();  //Navigate using any HTTP method to http://example/
 
-public function anyFoo();  //Navigate using GET to http://example/foo
-public function anyFooBar(); //Navigate using POST to http://example/foo-bar
+public function anyFoo();  //Navigate using any HTTP method to http://example/foo
+public function anyFooBar(); //Navigate using any HTTP method to http://example/foo-bar
 public function anyFooBarBazXyz();  //Navigate using any HTTP method to http://example/foo-bar-baz-xyz
 ```
 
