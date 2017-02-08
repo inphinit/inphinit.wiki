@@ -30,6 +30,8 @@ Route::set(array('GET', 'HEAD', 'POST'), '/foo', 'Foo:method');
 Route::set(['GET', 'HEAD', 'POST'], '/foo', 'Foo:method');
 ```
 
+> Leia mais sobre o uso de `{::}` em [[Expressões Regulares]]
+
 ## Controllers
 
 Controllers usam `.` (ponto) como separador/delimitador do `namespace` e `:` como delimitador do método/função do Controller:

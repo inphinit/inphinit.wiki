@@ -1,3 +1,5 @@
+> **Nota:** Algumas páginas ainda não puderam ser traduzidas completamente, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
+
 ## Server requirements
 
 - PHP 5.3.0+

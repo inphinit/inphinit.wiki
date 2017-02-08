@@ -1,3 +1,5 @@
+> **Nota:** Algumas páginas ainda não puderam ser traduzidas, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
+
 For use first put `Inphinit\App` in your file (main.php, controller, model, etc), like this:
 
 ```php

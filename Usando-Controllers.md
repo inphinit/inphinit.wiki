@@ -116,7 +116,7 @@ class Examples
 }
 ```
 
-As Views e os cabeçalhos HTTP são executados somente depois do `App::exec();` (veja `boot/start.php`), se você usar `echo` não será possivel adicionar os headers, se deseja usar `echo`, `print`, `var_dump`, `print_r` você pode usar o evento `ready`:
+As Views e os cabeçalhos HTTP são executados somente depois do `App::exec();` (veja `boot/start.php`), se você usar `echo` não será possível adicionar os headers, se deseja usar `echo`, `print`, `var_dump`, `print_r` você pode usar o evento `ready`:
 
 ```php
 <?php

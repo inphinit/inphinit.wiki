@@ -1,3 +1,5 @@
+> **Nota:** Algumas páginas ainda não puderam ser traduzidas completamente, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
+
 Rest (Representational State Transfer) is one way of providing interoperability between computer systems on the Internet (wikipedia), you can create an REST using `Route` or can use `Rest` class
 
 For use first put `Inphinit\Experimental\Routing\Rest` in main.php, like this:

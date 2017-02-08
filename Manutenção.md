@@ -1,3 +1,5 @@
+> **Nota:** Algumas páginas ainda não puderam ser traduzidas, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
+
 For active maintenance you can set `true` in `'maintenance' => ` on `./system/application/Config/config.php` file, example:
 
 ```php

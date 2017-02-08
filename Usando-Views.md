@@ -1,3 +1,5 @@
+> **Nota:** Algumas páginas ainda não puderam ser traduzidas completamente, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
+
 For use first put `Inphinit\View` in your controller (or other script), like this:
 
 ```php
