@@ -1,0 +1,30 @@
+A método `Inphinit\Routing\Router::parse` é responsável por fazer o "parse" das expressões como `{:[a-z]+:}` para expressões regulares reais `([a-z]+)`, os métodos que fazem uso disto são:
+
+- `Inphinit\Routing\Router::set`
+- `Inphinit\Experimental\Routing\Group::path`
+- `Inphinit\Experimental\Routing\Group::domain`
+- `Inphinit\Experimental\Routing\Rest` (sempre que houver os métodos `show`, `edit`, `update` e `destroy` dentro do Controller, veja mais detalhes em [[Usando Rest]])
+
+O valor de cada `(...)` gerado é passa para os argumentos do método chamado no Controller ou para o `\Closure` usado no método `Inphinit\Experimental\Routing\Group::then`
+
+Não é necessário usar `^` no começo e `$` no fim, pois ambos são adicionados automaticamente nos métodos citados, eles só não são adicionados se você usar `Inphinit\Routing\Router::parse` por conta própria
+
+### Exemplos de uso
+
+Expressão                   | Convertido em
+---                         | ---
+`/foo/{:[a-z]+:}`           | `#^/foo/([a-z]+)$#`
+`/foo{:[a-z]+:}`            | `#^/foo([a-z]+)$#`
+`foo.{:[a-z]+:}.com`        | `#^foo\.([a-z]+)\.com$#`
+`{:[a-z]+:}.foo.com`        | `#^([a-z]+)\.foo\.com$#`
+`{:[a-z]:}oo.com`           | `#^([a-z])oo\.com$#`
+`{:[a-z]+:}.foo.{:[a-z]+:}` | `#^([a-z]+)\.foo\.([a-z]+)$#`
+
+### Exemplos de expressões que podem ser úteis
+
+Expressão                          | Convertido em            | Resulta em
+---                                | ---                      | ---
+`/foo/{:[^/]+:}`                   | `#^/foo/([^/]+)$#`       | Testa e obtêm qualquer caractere exceto o `/`
+`/foo/{:[^/]+:}/`                  | `#^/foo/([^/]+)/$#`      | Testa e obtêm qualquer caractere exceto o `/`, mas deve terminar com `/`
+`/user/{:[a-zA-Z][a-zA-Z\d_\-]+:}` | `#^/user/([a-zA-Z][a-zA-Z\d_\-]+)$#` | Testa e obtêm um possível nome de usuário que comece com letras de A a Z em case-sensitive
+`/foo/{:[^/]+:}{:/|:}`                   | `#^/foo/([^/]+)(/|)$#`       | O `/` no final é opcional
