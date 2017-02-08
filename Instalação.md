@@ -8,7 +8,7 @@
 
 ## Instalando
 
-Instale primeiro o [composer](https://getcomposer.org/download/) se não tiver, após isso navegue até a pasta aonde ficam os seus projetos via terminal/cmd:
+Instale primeiro o [composer](https://getcomposer.org/download/) se não tiver, após isso navegue até a pasta onde ficam os seus projetos via terminal/cmd:
 
 - Se estiver usando um servidor Like-unix provavelmente deverá acessar assim `cd /var/www`
 - Se for o Xampp deve ser algo como `cd c:/xampp/htdocs`
