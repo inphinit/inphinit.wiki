@@ -3,38 +3,39 @@
 ## Server requirements
 
 - PHP 5.3.0+
-- Multibyte String (GD also) (optional, only used in `Inphinit\Helper::toAscii`)
-- libiconv (optional, only used in `Inphinit\Helper::toAscii`)
-- fileinfo (optional, only used in `Inphinit\File::mime`)
-- Apache or Nginx or IIS for production
+- Multibyte String (GD provavelmente também) (opcional, somente necessário se usar `Inphinit\Helper::toAscii`)
+- libiconv (opcional, somente necessário se usar `Inphinit\Helper::toAscii`)
+- fileinfo (opcional, somente necessário se usar `Inphinit\File::mime`)
+- Apache ou Nginx ou IIS para ambiente de produção
 
-## Installing
+## Instalando
 
-You can use [composer](https://getcomposer.org/download/), after composer installed navigate to server folder (if using Apache, Nginx or IIS):
+Instale primeiro o [composer](https://getcomposer.org/download/) se não tiver, após isso navegue até a pasta aonde ficam os seus projetos via terminal/cmd:
 
-- If using server in Like-unix eg. `cd /var/www`
-- Xampp eg. `cd c:/xampp/htdocs`
-- Wamp eg. `cd c:/wamp/www`
+- Se estiver usando um servidor Like-unix provavelmente deverá acessar assim `cd /var/www`
+- Se for o Xampp deve ser algo como `cd c:/xampp/htdocs`
+- Se for Wamp deve ser algo como `cd c:/wamp/www`
+- Se for usar o servidor built-in escolha o lugar que desejar
 
-Perform composer for create a new project (replace `[project_name]` by folder name, like `blog`):
+Então no terminal/cmd execute o seguinte comando (troque `[nome do projeto]` pelo nome que deseja que a pasta tenha, um exemplo seria `blog`):
 
 ```
-composer create-project inphinit/inphinit:dev-master [project_name]
+composer create-project inphinit/inphinit:dev-master [nome do projeto]
 ```
 
-> If is not global you can use:
+> Se o composer não estiver instalado globalmente use assim:
 >
 > ```
-> php composer.phar create-project inphinit/inphinit:dev-master [project_name]
+> php composer.phar create-project inphinit/inphinit:dev-master [nome do projeto]
 > ```
 
-Navigate to `[project_name]` using explorer, finder or terminal, like this:
+Então pelo navegue até a pasta `[nome do projeto]` pelo explorer (windows) ou finder (Mac OSX) ou terminal, assim:
 
 ```
-cd [project_name]
+cd [nome do projeto]
 ```
 
-If is not using Apache, Nginx or IIS your can try server built-in using `server.bat` or `server.sh`. If you use Windows edit the `server.bat` and change `PHP_BIN` and `PHP_INI` variables:
+Se não for usar Apache, Nginx ou IIS você pode usar o servidor built-in com o `server.bat` ou `server.sh`. Se for Windows edite o `server.bat` e troque os valores das variaveis `PHP_BIN` e `PHP_INI` pelo caminho da instalação do seu PHP:
 
 ```
 set PHP_BIN="C:\php\php.exe"
@@ -42,13 +43,13 @@ set PHP_INI="C:\php\php.ini"
 set HOST_PORT=9000
 ```
 
-For start use double click in `server.bat` or type in cmd/PowerShell like this and press Enter:
+Para iniciar o servidor basta dar um duplo clique `server.bat` ou digitar no cmd/PowerShell isto (aperte Enter após):
 
 ```
 C:\Users\User> server.bat
 ```
 
-If using like-unix edit `PHP_BIN` and `PHP_INI` (you may need to replace bash path `#!/bin/bash`):
+Se o seu sistema for like-unix (Linux, BSB, Mac OSX) edite as variaveis `PHP_BIN` e `PHP_INI` (dependendo do sistema talvez tenha que trocar o caminho do bash em `#!/bin/bash`):
 
 ```
 #!/bin/bash
@@ -57,15 +58,15 @@ PHP_INI="/etc/php5/cli/php.ini"
 HOST_PORT=9000
 ```
 
-In terminal type this:
+No terminal digite isto:
 
 ```
 $ ./server.sh
 ```
 
-## Configuration
+## Configurações
 
-In `index.php` has 3 constants:
+No `index.php` existem 4 constantes:
 
 ```php
 define('INPHINIT_START', microtime(true));
@@ -74,17 +75,17 @@ define('INPHINIT_PATH', INPHINIT_ROOT . 'system/');
 define('INPHINIT_COMPOSER', false);
 ```
 
-The only thing you need is `INPHINIT_COMPOSER`, if `true` you is using composer, if `false` you is using `inphinit-autoload` (this is recommended for being faster and more efficient)
+A única que você precisará ajustar `INPHINIT_COMPOSER`, se definir `true` você irá usar o composer-autoload, se `false` você irá o `inphinit-autoload` (este é mais recomendo por ser mais rápido e eficiente)
 
-In `./system/application/Config/config.php` you have 3 main variables:
+No `./system/application/Config/config.php` existem 3 variáveis:
 
 ```php
-'appdata_expires' => 86400, //Used to temporary files in ./system/storage/temp folder
-'developer'       => true,  //Define if project is configured to developer or production server
-'maintenance'     => false  //Disabled Routes and 'ready' event if `true`
+'appdata_expires' => 86400, //Usado para definir o tempo de vida limite dos arquivos na pasta ./system/storage/temp
+'developer'       => true,  //Define se o ambiente é de produção ou desenvolvimento
+'maintenance'     => false  //Se `true` irá desativar as Routas e o evento 'ready'
 ```
 
-In `./system/dev.php` you can perform events, functions and create routes available only for developer server, for example show error in a View:
+No arquivo `./system/dev.php` você pode adicionar eventos, funções e criar rotas que serão disponiveis apenas no ambiente de desenvolvimento, um exemplo para uma View exibir erros que ocorrem:
 
 ```php
 <?php
@@ -94,7 +95,7 @@ use Inphinit\Experimental\Debug;
 Debug::view('error', 'debug.error');
 ```
 
-> It is not necessary to adjust the `error_reporting` or `display_errors`, the framework already configures it according to the type of environment.
+> Não é necessário configurar `error_reporting` ou `display_errors` manualmente, o framework configura isto sozinho conforme o tipo de ambiente que você estiver
 
 ## Apache
 
