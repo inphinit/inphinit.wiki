@@ -40,7 +40,7 @@ set PHP_INI="C:\php\php.ini"
 set HOST_PORT=9000
 ```
 
-For start use double click in `server.bat` or type in cmd/PowerShell like this and press Enter:
+To start use double click in `server.bat` or type in cmd/PowerShell like this and press Enter:
 
 ```
 C:\Users\User> server.bat
@@ -72,7 +72,7 @@ define('INPHINIT_PATH', INPHINIT_ROOT . 'system/');
 define('INPHINIT_COMPOSER', false);
 ```
 
-The only thing you need is `INPHINIT_COMPOSER`, if `true` you is using composer, if `false` you is using `inphinit-autoload` (this is recommended for being faster and more efficient)
+The only thing you need is `INPHINIT_COMPOSER`, if `true` you are using composer, if `false` you are using `inphinit-autoload` (this is recommended for being faster and more efficient)
 
 In `./system/application/Config/config.php` you have 3 main variables:
 
