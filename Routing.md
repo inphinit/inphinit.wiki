@@ -20,7 +20,7 @@ Route::set('ANY', '/closure', function() {
 //Closure and use
 $data = 'Mary';
 
-Route::set('ANY', '/closure', function() use ($data) {
+Route::set('ANY', '/closure-use', function() use ($data) {
     return 'Hello, ' . $data . '!';
 });
 
