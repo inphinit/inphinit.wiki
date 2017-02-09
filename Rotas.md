@@ -12,6 +12,18 @@ use Inphinit\Routing\Route;
 //Rota Index, o ANY permite qualquer método HTTP
 Route::set('ANY', '/', 'Home:index');
 
+//Closure
+Route::set('ANY', '/closure', function() {
+    return 'Olá, Mundo!';
+});
+
+//Closure e use
+$data = 'Mary';
+
+Route::set('ANY', '/closure-use', function() use ($data) {
+    return 'Olá ' . $data . '!';
+});
+
 //Rota com expressão regular, você pode navegar assim http://[server]/user/mary ou http://[server]/user/john
 Route::set('ANY', '/user/{:[a-z0-9_.]+:}', 'Users.Profile:show');
 
