@@ -1,6 +1,7 @@
 ###### English
 
 * [[Getting Started]]
+* [[Performance]]
 * [[Directory Structure]]
 * [[Routing]]
 * [[Controllers]]
