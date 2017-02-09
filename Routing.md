@@ -12,6 +12,18 @@ use Inphinit\Routing\Route;
 //Index route, allow any HTTP method
 Route::set('ANY', '/', 'Home:index');
 
+//Closure
+Route::set('ANY', '/closure', function() {
+    return 'Hello, World!';
+});
+
+//Closure and use
+$data = 'Mary';
+
+Route::set('ANY', '/closure', function() use ($data) {
+    return 'Hello, ' . $data . '!';
+});
+
 //Regex route, navitate to http://[server]/user/mary or http://[server]/user/john
 Route::set('ANY', '/user/{:[a-z0-9_.]+:}', 'Users.Profile:show');
 
