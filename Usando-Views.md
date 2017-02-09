@@ -1,23 +1,23 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas completamente, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-For use first put `Inphinit\View` in your controller (or other script), like this:
+Para usar primeiro adicione `Inphinit\View` no seu Controller (ou outro script), por exemplo:
 
 ```php
 <?php
 use Inphinit\View;
 ```
 
-## Simple usage:
+## Exemplo simples:
 
-A simple example:
+Um simples exemplo:
 
 ```php
-View::render('foo'); //register ./system/application/View/foo.php
+View::render('foo'); //registra o ./system/application/View/foo.php
 ```
 
-> Note: the Views render after `App::exec();` (see `./system/boot/start.php`)
+> Note: as Views são renderizadas após o `App::exec();` ser executado (veja `./system/boot/start.php`)
 
-You can use multiple views, example:
+Você pode definir múltiplas views, exemplo:
 
 ```php
 <?php
@@ -29,44 +29,44 @@ class Foo
 {
     public function about()
     {
-        View::render('components.header'); //register ./system/application/View/components/header.php
-        View::render('pages.about');       //register ./system/application/View/pages/about.php
-        View::render('components.footer'); //register ./system/application/View/components/footer.php
+        View::render('components.header'); //registra o ./system/application/View/components/header.php
+        View::render('pages.about');       //registra o ./system/application/View/pages/about.php
+        View::render('components.footer'); //registra o ./system/application/View/components/footer.php
     }
 }
 ```
 
-## Force render
+## Força a renderização
 
-You can use `View::forceRender()` before if needs force render Views, example:
+Você pode usar `View::forceRender()` antes se você precisar forçar renderizar as Views, exemplo:
 
 ```php
 View::forceRender();
 View::render('foo');
 ```
 
-This makes Views are rendered before `App::exec();`, use only if necessary.
+Isto faz as Views são renderizados antes do `App::exec();`, use somente se necessário.
 
-## Passing variables
+## Passando as variáveis
 
-You can send variables to View using this way:
+Você pode enviar as variáveis para o View usando este caminho:
 
 ```php
 View::render('foo', array(
-    'title' => 'example',
+    'titulo' => 'exemplo',
     'foo' => 'foo foo foo',
     'bar' => 'bar bar bar',
     'baz' => 10001
 ));
 ```
 
-For get variables in `./system/application/View/foo.php` use:
+Para usar as variáveis no `./system/application/View/foo.php` faça assim:
 
 ```php
 <!DOCTYPE html>
 <html>
 <head>
-    <title><?php echo $title; ?></title>
+    <title><?php echo $titulo; ?></title>
 </head>
 <body>
     <p>$foo: <?php echo $foo; ?></p>
@@ -76,13 +76,13 @@ For get variables in `./system/application/View/foo.php` use:
 </html>
 ```
 
-If you using PHP 5.4+ or enable short tags in php.ini (`short_open_tag=On`) you can use:
+Se você estiver usando o PHP 5.4+ or `short_open_tag=On` você poderá usar algo como:
 
 ```php
 <!DOCTYPE html>
 <html>
 <head>
-    <title><?=$title?></title>
+    <title><?=$titulo?></title>
 </head>
 <body>
     <p>$foo: <?=$foo?></p>
@@ -92,19 +92,19 @@ If you using PHP 5.4+ or enable short tags in php.ini (`short_open_tag=On`) you 
 </html>
 ```
 
-#Render View inside another View
+#Renderizar uma View dentro de outra
 
-You can include View inside another View using like this:
+Você pode incluir uma View dentro de outra View usando algo como:
 
 ```php
 <!DOCTYPE html>
 <html>
 <head>
-    <title><?php echo $title; ?></title>
+    <title><?php echo $titulo; ?></title>
 </head>
 <body>
     <?php
-    //Render view ./system/application/View/components/header.php
+    //Renderiza a view ./system/application/View/components/header.php
     View::render('components.header');
     ?>
 
@@ -113,11 +113,11 @@ You can include View inside another View using like this:
     <p>$baz: <?php echo $baz; ?></p>
 
     <?php
-    //Render view ./system/application/View/components/footer.php
+    //Renderiza a view ./system/application/View/components/footer.php
     View::render('components.footer');
     ?>
 </body>
 </html>
 ```
 
-> Views called within by other views are rendered at the same time as the main view
+> Views chamdas por outras Views são renderizados no mesmo tempo que é chamado que a view principal
