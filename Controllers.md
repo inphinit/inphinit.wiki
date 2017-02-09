@@ -122,6 +122,8 @@ The Views and HTTP headers are performed after `App::exec();` (see `boot/start.p
 <?php
 namespace Controller;
 
+use Inphinit\App;
+
 class Examples
 {
     public function foo()
