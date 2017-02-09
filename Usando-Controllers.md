@@ -122,6 +122,8 @@ As Views e os cabeçalhos HTTP são executados somente depois do `App::exec();` 
 <?php
 namespace Controller;
 
+use Inphinit\App;
+
 class Examples
 {
     public function foo()
