@@ -20,10 +20,14 @@ define('INPHINIT_START', microtime(true));
 
 Results:
 
-- In Developer Mode + `Inphinit\Experimental\Debug` + "View": 441.41Kb
-- In Production Mode + "View": 385.2Kb
-- In Developer Mode + `Inphinit\Experimental\Debug` (without "View"): 441.34Kb
-- In Production Mode (without "View"): 364.84Kb
+- In Developer Mode + `Inphinit\Experimental\Debug` + Controller with View:
+  - 441.41Kb
+- In Production Mode + Controller with View:
+  - 385.2Kb
+- In Developer Mode + `Inphinit\Experimental\Debug` + Controller with `return` (without View):
+  - 441.34Kb
+- In Production Mode + Controller with `return` (without View):
+  - 364.84Kb
 
 ## Requests per second
 
@@ -45,10 +49,14 @@ ab -n 1000 -c 10 http://localhost/inphinit/
 
 Results:
 
-- In Developer Mode + `Inphinit\Experimental\Debug` + "View": 582.75 requests per second
-- In Production Mode + "View": 577.50 requests per second
-- In Developer Mode + `Inphinit\Experimental\Debug` (without "View"): 582.75 requests per second
-- In Production Mode (without "View"): 772.32 requests per second
+- In Developer Mode + `Inphinit\Experimental\Debug` + Controller with View:
+  - 582.75 rps
+- In Production Mode + Controller with View:
+  - 577.50 rps
+- In Developer Mode + `Inphinit\Experimental\Debug` + Controller with `return` (without View):
+  - 582.75 rps
+- In Production Mode + Controller with `return` (without View):
+  - 772.32 rps
 
 ##### Alternatives to ApacheBench
 
