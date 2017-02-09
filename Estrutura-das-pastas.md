@@ -1,6 +1,6 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas completamente, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-The structure of the folders within the project is something like:
+A estrutura das pastas no projeto são algo como:
 
 ```
 ├───index.php
@@ -14,15 +14,17 @@ The structure of the folders within the project is something like:
     └───vendor
 ```
 
-- index.php contains global constants for setup `start.php`
-- `system` folder contains all application structure
-- `application` folder contains
-- `Config` folder contains your configuration files, you can use `Inphinit\App::config` for load variables
-- `Model` folder contains your Models, you need use `namespace Model;`. Although the inphinit does not have its own ORM yet it is possible to use other ORMs installing via composer.
-- `View` folder contains your Views, for use a View you can call method `Inphinit\View::render(...);`
-- `boot` folder contains:
-   - `importpackages.php` used for import packages from composer
-   - `namespaces.php` store packages path after perform `importpackages.php`, you can edit this file if not using composer
-   - `server.php` used by `server.bat` or `server.sh`
-   - `start.php` used by index.php for configure and initiate the framework
-- `vendor` folder contains composer-autoload and packages installed using composer or manually (see `namespaces.php`)
+- `index.php` contem as constantes globais para configurar o `start.php`
+- `system` contem toda a estrutura da sua aplicação
+- `application` contem:
+  - `Controller` contem seus Controllers, que são usados pelas rotas e pelo namespace `\Controller`
+  - `Config` contem seus arquivos de configurações, você pode usar o `Inphinit\App::config` para carregar esses arquivos na aplicação
+  - `Model` contem os seus Models, você necessita adicionar `namespace Model;` nos Models. Apesar do Inphinit não possuir ORM próprio você pode instalar via composer outros ORMs.
+  - `View` contem suas Views, para usar uma View pode chamar o método `Inphinit\View::render(...);`, mais detalhes em [[Usando Views]]
+
+- `boot` contem:
+   - `importpackages.php` usado pelo composer para importar o pacotes do composer-autoload para o inphinit-autoload
+   - `namespaces.php` armazena o caminho dos pacotes que foram importados pelo `importpackages.php`, você pode editar este arquivo manualmente se não tiver instalado o inphinit via composer
+   - `server.php` usado pelo `server.bat` e `server.sh`
+   - `start.php` usado pelo index.php para configurar e iniciar o framework
+- `vendor` contém o composer-autoload e os pacotes instalados via composer ou manually (veja `namespaces.php`)

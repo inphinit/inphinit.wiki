@@ -1,34 +1,17 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-For use first put `Inphinit\Request` in your file, like this:
+Para usar primeiro adicione `Inphinit\Request` no seu arquivo, por exemplo:
 
 ```php
 <?php
 use Inphinit\Request;
 ```
 
-## Getting HTTP path
+## Obtendo o caminho HTTP
 
-Getting relative path
+Pegando o caminho relativo/rota
 
 ```
-<?php
-namespace Controller;
-
-use Inphinit\Request;
-
-class Examples
-{
-    public function foo()
-    {
-        return 'Current relative path: ' . Request::path();
-    }
-}
-```
-
-Getting relative path (current route)
-
-```php
 <?php
 namespace Controller;
 
@@ -38,32 +21,32 @@ class Examples
 {
     public function foo()
     {
-        return 'Current relative path: ' . Request::path();
+        return 'Caminho/rota atual: ' . Request::path(true);
     }
 }
 ```
 
-Getting absolute path (full path from URL):
+Pegando o caminho absoluto da URL:
 
 ```php
 public function foo()
 {
-    return 'Current relative path: ' . Request::path();
+    return 'Caminho completo: ' . Request::path();
 }
 ```
 
-## Request headers
+## Cabeçalhos
 
-Getting specific header:
+Pegando um cabeçalho especifico:
 
 ```php
 public function foo()
 {
-    return 'Your browser accept this languages: ' . Request::header('accept-language');
+    return 'Seu navegador aceita as seguintes linguagens: ' . Request::header('accept-language');
 }
 ```
 
-Getting all headers:
+Pegando todos os cabeçalhos:
 
 ```php
 public function foo()
@@ -72,28 +55,28 @@ public function foo()
         $headers = Request::header();
 
         foreach($headers as $name => $value) {
-            echo 'Name: ', $name, ' - Value: ', $value, '<br>', EOL;
+            echo 'Nome: ', $name, ' - Valor: ', $value, '<br>', EOL;
         }
     });
 }
 ```
 
-## Check HTTP
+## Verificando HTTP
 
-Check HTTP method:
+Verificando o verbo HTTP:
 
 ```php
 public function foo()
 {
     if (Request::is('post')) {
-        return 'You using POST';
+        return 'Você está usando POST';
     }
 
-    return 'You is not using POST';
+    return 'Você não está usando POST';
 }
 ```
 
-Variations:
+Variações:
 
 ```php
 Request::is('post');
@@ -103,69 +86,69 @@ Request::is('head');
 Request::is('options');
 ```
 
-Check if using Ajax/Xhr (requires setting the `X-Requested-With` header in `XmlHttpRequest` in front-end)
+Verificando se a requisição Ajax/Xhr (requer definir o cabeçalho `X-Requested-With` no `XmlHttpRequest` no front-end)
 
 ```php
 public function foo()
 {
     if (Request::is('xhr')) {
-        //Something...
+        //algo aqui...
     }
 ```
 
-Check if using Pjax (requires setting the `X-Pjax` header in `XmlHttpRequest` in front-end)
+Verifica se está usando Pjax (requer definir o cabeçalho `X-Pjax` no `XmlHttpRequest` no front-end)
 
 ```php
 public function foo()
 {
     if (Request::is('pjax')) {
-        //Something...
+        //algo aqui...
     }
 ```
 
-Check if page using HTTPS:
+Verifica se está usando HTTPS:
 
 ```php
 public function foo()
 {
     if (Request::is('secure')) {
-        //Something...
+        //algo aqui...
     }
 ```
 
-## HTTP Querystring
+## Obtêm Querystring
 
-Get querystring, is equivalent to `$_SERVER['QUERY_STRING']`, but it avoids a problem with IIS.
+Obtêm a querystring, é equivalente ao `$_SERVER['QUERY_STRING']`, but it avoids a problem with IIS.
 
 ```php
 public function foo()
 {
-    return 'Querystring requested: ' . Request::query();
+    return 'Querystring: ' . Request::query();
 }
 ```
 
-## Using $_GET
+## Usando $_GET
 
-If call `http://example/bar?foo=123` returns `"123"`, if not defined return `false`
+Se você chamar `http://example/bar?foo=123` retorna `"123"`, se não definido retorna `false`
 
 ```php
 var_dump(Request::get('foo')); //Equals to $_GET['foo']
 ```
 
-You can custom fallback value, in a example, if `foo=` is not defined in URL returns a string with this content `alternative value`, example:
+Você pode customizar o valor alternativo acaso o GET não for definido, por exemplo se `foo=` não for definido na URL retorna uma string com o valor alternativo, exemplo:
 
 ```php
-var_dump(Request::get('foo', 'alternative value'));
+var_dump(Request::get('foo', 'valor alternativo'));
 ```
 
-For get value in a multi-dimensional `$_GET` you can use `dot` (like Xpath), if navigate to `http://example/?foo[a][b][c]=123` you can use:
+Para obter o valor de uma `$_GET` multi-dimensional você pode usar `.` (pontos, semelhante ao Xpath), então se você navegar para `http://example/?foo[a][b][c]=123` você pode usar:
 
 ```php
-//Returns a string "123"
+//Retorna uma string contendo "123"
 Request::get('foo.a.b.c');
 
 /*
- * Returns a array like this:
+ * Retorna uma array contendo algo como:
  * array(
  *     'a' => array(
  *         'b' => array(
@@ -177,39 +160,39 @@ Request::get('foo.a.b.c');
 Request::get('foo');
 ```
 
-## Using $_POST
+## Usando $_POST
 
-It is identical to the `Inphinit\Request::get`, but return values from `$_POST`
+É semelhante ao `Inphinit\Request::get`, mas retorna os valores de `$_POST`
 
 ```php
-var_dump(Request::post('foo')); //Equals to $_POST['foo']
+var_dump(Request::post('foo')); //O mesmo que $_POST['foo']
 ```
 
-You can use `dot` width multi-dimensional `$_POST` and alternative value
+Você pode usar `.` em `$_POST` multi-dimensionais e também valores alternativos acaso a variável não exista
 
 ```php
 Request::post('foo.a.b.c');
-Request::post('bar', 'alternative value');
+Request::post('bar', 'valor alternativo');
 ```
 
-## Using $_COOKIE
+## Usando $_COOKIE
 
-It is identical to the `Inphinit\Request::get` and `Inphinit\Request::post`, but return values from `$_COOKIE`
+É semelhante ao `Inphinit\Request::get` e ao `Inphinit\Request::post`, mas retorna os valores de `$_COOKIE`
 
 ```php
-var_dump(Request::cookie('foo')); //Equals to $_COOKIE['foo']
+var_dump(Request::cookie('foo')); //O mesmo que $_COOKIE['foo']
 ```
 
-You can use `dot` width multi-dimensional `$_COOKIE` and alternative value
+Você pode usar `.` em `$_COOKIE` multi-dimensionais e também valores alternativos acaso a variável não exista
 
 ```php
 Request::cookie('foo.a.b.c');
-Request::cookie('bar', 'alternative value');
+Request::cookie('bar', 'valor alternativo');
 ```
 
-# Using Raw POST data
+# Usando dados Raw POST
 
-Is equivalent to `$HTTP_RAW_POST_DATA` and `php://input`, return a file pointer resource or `false`, example coping contents to file:
+É equivalente ao `$HTTP_RAW_POST_DATA` e `php://input`, retorna um ponteiro ou `false`. Copiando o conteúdo para um arquivo:
 
 ```php
 <?php
@@ -224,32 +207,32 @@ class Examples
     {
         $handle = Request::raw();
 
-        if ($handle && Storage::put('photos/1.jpg', $handle)) {
-            return 'Success';
+        if ($handle && Storage::put('fotos/1.jpg', $handle)) {
+            return 'Sucesso';
         }
 
-        return 'Error';
+        return 'Erro';
     }
 }
 ```
 
-# Using $_FILES
+# Usando $_FILES
 
-For get files from request use:
+Para obter os os arquivos de upload vindo da requisição:
 
 ```php
 Request::file('foo'); //Get from <input type="file" name="foo">
 Request::file('foo.a.b.c'); //Get from <input type="file[a][b][c]" name="foo">
 ```
 
-This method has no alternative value, it always returns something such as:
+Este método não tem valor alternativo pois isto sempre retorna algo como:
 
 ```php
 array(
-    'tmp_name' => <file in server>,
-    'name'     => <name defined in front-end>,
-    'type'     => <type defined in front-end (not secure)>,
-    'error'    => <error code from upload>,
-    'size'     => <data size>
+    'tmp_name' => <arquivo no servidor>,
+    'name'     => <nome do arquivo definido no front-end>,
+    'type'     => <type do arquivo definido no front-end (não é seguro)>,
+    'error'    => <retorna o tipo de erro, acaso o ocorra>,
+    'size'     => <tamanho do arquivo>
 )
 ```

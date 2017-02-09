@@ -67,12 +67,12 @@ Group::create()->path('/foo/bar/')->then(function() {
 })->prepare();
 ```
 
-### Criando um grupo pelo dominio
+### Criando um grupo pelo domínio
 
-Todas rotas em `then` são apenas disponiveis no dominio definido em `domain`, por exemplo:
+Todas rotas em `then` são apenas disponíveis no domínio definido em `domain`, por exemplo:
 
 ```php
-// Se acessar o dominio www.example.com
+// Se acessar o domínio www.example.com
 Group::create()->domain('www.example.com')->then(function() {
     Route::set('GET', '/',     'Foo:index'); // Acesse até http://example.com/
     Route::set('GET', '/abc',  'Foo:bar');   // Acesse http://example.com/abc
@@ -86,7 +86,7 @@ Group::create()->domain('foo.example.com')->then(function() {
     Route::set('GET', '/xyz/', 'Foo:baz');   // Acesse http://foo.example.com/xyz/
 })->prepare();
 
-// Um dominio diferente, por exemplo site2.com
+// Um domínio diferente, por exemplo site2.com
 Group::create()->domain('site2.com')->then(function() {
     Route::set('GET', '/',     'Foo:index'); // Acesse http://site2.com/
     Route::set('GET', '/abc',  'Foo:bar');   // Acesse http://site2.com/abc
@@ -94,7 +94,7 @@ Group::create()->domain('site2.com')->then(function() {
 })->prepare();
 ```
 
-Usando expressão regular no domino/sub-dominio:
+Usando expressão regular no domínio/sub-domínio:
 
 ```php
 Group::create()->domain('{:[a-z0-9_\-]+:}.example.com')->then(function($subdomain) {

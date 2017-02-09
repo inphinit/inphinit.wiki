@@ -183,7 +183,7 @@ It is identical to the `Inphinit\Request::get`, but return values from `$_POST`
 var_dump(Request::post('foo')); //Equals to $_POST['foo']
 ```
 
-You can use `dot` width multi-dimensional `$_POST` and alternative value
+You can use `.` (dot) with multi-dimensional `$_POST` and alternative value
 
 ```php
 Request::post('foo.a.b.c');
@@ -198,7 +198,7 @@ It is identical to the `Inphinit\Request::get` and `Inphinit\Request::post`, but
 var_dump(Request::cookie('foo')); //Equals to $_COOKIE['foo']
 ```
 
-You can use `dot` width multi-dimensional `$_COOKIE` and alternative value
+You can use `.` (dot) with multi-dimensional `$_COOKIE` and alternative value
 
 ```php
 Request::cookie('foo.a.b.c');

@@ -1,13 +1,13 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-For use first put `Inphinit\App` in your file (main.php, controller, model, etc), like this:
+Para usar primeiro adicione `Inphinit\App` in main.php or Controller, Model, etc, por exemplo:
 
 ```php
 <?php
 use Inphinit\App;
 ```
 
-You can create a event like this:
+Você pode criar um evento assim:
 
 ```php
 App::on('foobar', function() {
@@ -15,27 +15,27 @@ App::on('foobar', function() {
 });
 ```
 
-And for trigger:
+E para disparar chame assim:
 
 ```php
 App::trigger('foobar');
 ```
 
-## Native Events
+## Eventos nativos
 
-Name           | Fired
+Nome           | Disparado
 ---            | ---
-`init`         |  When the `App::exec` is called (see [start.php](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php)), it just does not run if there is an exception in `main.php` or` dev.php`
-`changestatus` | The same as the event `init` and also when use `App::stop` or `Response::status` (see details is [[HTTP Response|HTTP Response#changing-http-status-code]])
-`maintenance`  | When in maintenance mode
-`ready`        | After the Controller has been executed without errors
-`finish`       | When `App::exec` is finished
-`error`        | When any error or exception occurs
-`terminate`    | Whe script execution finishes or `exit()`, `die('')`, `App::stop` are called
+`init`         | Quando o `App::exec` é chamado (veja [start.php](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php)), este evento não é executado ocorre uma Exception no `main.php` ou` dev.php`
+`changestatus` | É executado após o `init` e sempre que chama os métodos `App::stop` ou `Response::status` (veja os detalhes em [[Repostas HTTP|Resposta HTTP#changing-http-status-code]])
+`maintenance`  | Quando estiver em modo de manutenção
+`ready`        | Quando o Controller é executado sem erros
+`finish`       | Quando `App::exec` termina
+`error`        | Quando ocorre erros ou Exceptions
+`terminate`    | Quando a execução do script termina ou quando `exit()`, `die('')`, `App::stop` são chamados
 
-## Examples using Events
+## Exemplos de uso dos Eventos
 
-- Capture errors:
+- Capturando erros e salvando em um log:
 
   ```php
   use Inphinit\Storage;
@@ -45,7 +45,7 @@ Name           | Fired
   });
   ```
 
-- Testing memory usage when script execution finishes:
+- Testando uso de memória quando o script finaliza:
 
   ```php
   App::on('terminate', function($type, $message, $file, $line) {
@@ -53,7 +53,7 @@ Name           | Fired
   });
   ```
 
-- Custom page in maintenance mode:
+- Cria uma página customizada no modo de manutenção:
 
   ```php
   use Inphinit\View;

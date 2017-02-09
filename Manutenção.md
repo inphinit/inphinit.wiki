@@ -1,6 +1,6 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-For active maintenance you can set `true` in `'maintenance' => ` on `./system/application/Config/config.php` file, example:
+Para ativar o modo de manutenção você pode definir o `'maintenance' => ` como `true` no arquivo `./system/application/Config/config.php`, exemplo:
 
 ```php
 'appdata_expires' => 86400,
@@ -8,15 +8,15 @@ For active maintenance you can set `true` in `'maintenance' => ` on `./system/ap
 'maintenance'     => true
 ```
 
-This will disable the routes and the `ready` event (see [[Events]])
+Isto irá desabilitar as rotas e o evento `ready` (veja [[Eventos]])
 
-## Using Maintenace class
+## Usando a class Maintenace
 
-For facilitate you can create a Route and use `Inphinit\Experimental\Maintenance` class
+Para facilitar você pode criar uma Rota e usar a classe `Inphinit\Experimental\Maintenance`
 
-> The `Inphinit\Experimental\Maintenance` class is <kbd>Experimental</kbd>, but the maintenance mode is not experimental.
+> A classe `Inphinit\Experimental\Maintenance` é <kbd>Experimental</kbd>, mas o recurso de modo de manutenção não é experimental
 
-Usage:
+Uso:
 
 - `./system/main.php`
 
@@ -25,10 +25,10 @@ Usage:
 
   use Inphinit\Route;
 
-  //Navigate to http://localhost/[project_name]/maintenance-on for enable maintenance mode
+  //Navegue até http://localhost/[project_name]/maintenance-on para habilitar o modo de manutenção
   Route::set('GET', '/maintenance-on', 'MaintenanceExample::on');
 
-  //Navigate to http://localhost/[project_name]/maintenance-off for disable maintenance mode
+  //Navegue até http://localhost/[project_name]/maintenance-off para desabilitar o modo de manutenção
   Route::set('GET', '/maintenance-off', 'MaintenanceExample::off');
   ```
 
@@ -45,18 +45,18 @@ Usage:
   {
       public function on()
       {
-          //Disabled Routes and 'ready' event
+          //Desabilita as Routes e o evento 'ready'
           Maintenance::down();
 
-          return 'Maintenance is on';
+          return 'O modo de manutenção está ligado';
       }
 
       public function off()
       {
-          //enable Routes and 'ready' event
+          //Habilita as Routes e o evento 'ready'
           Maintenance::up();
 
-          return 'Maintenance is off';
+          return 'O modo de manutenção está desligado';
       }
   }
   ```

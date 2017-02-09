@@ -1,21 +1,17 @@
-> **Nota:** Algumas páginas ainda não puderam ser traduzidas completamente, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
-
-Rest (Representational State Transfer) is one way of providing interoperability between computer systems on the Internet (wikipedia), you can create an REST using `Route` or can use `Rest` class
-
-For use first put `Inphinit\Experimental\Routing\Rest` in main.php, like this:
+Você pode criar um REST usando `Route` ou usar a classe `Rest` no main.php, por exemplo:
 
 ```php
 <?php
 use Inphinit\Experimental\Routing\Rest;
 ```
 
-You can create a Controller using this methods:
+Você pode criar um Controller usando os seguintes métodos:
 
 ```php
 <?php
 namespace Controller;
 
-class MyRest
+class MeuRest
 {
     public function index() {}
     public function create() {}
@@ -27,25 +23,25 @@ class MyRest
 }
 ```
 
-In `main.php` put this:
+Coloque no `main.php` isso:
 
 ```php
-Rest::create('MyRest')->prepare();
+Rest::create('MeuRest')->prepare();
 ```
 
 Each method will generate the following routes:
 
-Verb      | Route path      | Controller method
----       | ---             | ---
-GET       | `/`             | `public function index()`
-GET       | `/create`       | `public function create()`
-POST      | `/`             | `public function store()`
-GET       | `/{:.*?:}`      | `public function show($name)`
-GET       | `/{:.*?:}/edit` | `public function edit($name)`
-PUT/PATCH | `/{:.*?:}`      | `public function update($name)`
-DELETE    | `/{:.*?:}`      | `public function destrory($name)`
+Verb      | Route path        | Controller method
+---       | ---               | ---
+GET       | `/`               | `public function index()`
+GET       | `/create`         | `public function create()`
+POST      | `/`               | `public function store()`
+GET       | `/{:[^/]+:}`      | `public function show($name)`
+GET       | `/{:[^/]+:}/edit` | `public function edit($name)`
+PUT/PATCH | `/{:[^/]+:}`      | `public function update($name)`
+DELETE    | `/{:[^/]+:}`      | `public function destrory($name)`
 
-For create a sub-path you can use `Group` class, example:
+Para criar uma sub-caminho você pode usar o `Group`:
 
 ```php
 <?php
@@ -53,18 +49,18 @@ use Inphinit\Experimental\Routing\Rest;
 use Inphinit\Experimental\Routing\Group;
 
 Group::create()->path('/api/')->then(function() {
-    Rest::create('MyRest')->prepare();
+    Rest::create('MeuRest')->prepare();
 })->prepare();
 ```
 
-Each method in Group will generate the following routes:
+Cada método no grupo será gerado seguindo as rotas:
 
-Verb      | Route path          | Controller method
+Verbo     | Caminho da Rota     | Métodos do Controller
 ---       | ---                 | ---
 GET       | `/api/`             | `public function index()`
 GET       | `/api/create`       | `public function create()`
 POST      | `/api/`             | `public function store()`
-GET       | `/api/{:.*?:}`      | `public function show($name)`
-GET       | `/api/{:.*?:}/edit` | `public function edit($name)`
-PUT/PATCH | `/api/{:.*?:}`      | `public function update($name)`
-DELETE    | `/api/{:.*?:}`      | `public function destrory($name)`
+GET       | `/api/{:[^/]+:}`      | `public function show($name)`
+GET       | `/api/{:[^/]+:}/edit` | `public function edit($name)`
+PUT/PATCH | `/api/{:[^/]+:}`      | `public function update($name)`
+DELETE    | `/api/{:[^/]+:}`      | `public function destrory($name)`

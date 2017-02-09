@@ -6,5 +6,5 @@
 Infinite possibilities to use with other packages in an easy and simple way and still achieve a good performance
 <br><br>
 
-[[Getting Started]] | [[Vamos começar|Instalação]]
+[[Getting Started]] - [[Vamos começar|Instalação]]
 </div>

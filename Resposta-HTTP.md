@@ -1,13 +1,13 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-For use first put `Inphinit\Response` in your file, like this:
+Para usar primeiro adicione `Inphinit\Response` no seu arquivo, por exemplo:
 
 ```php
 <?php
 use Inphinit\Response;
 ```
 
-Putting a header
+Adicionando um cabeçalho:
 
 ```php
 <?php
@@ -15,7 +15,7 @@ namespace Controller;
 
 use Inphinit\Response;
 
-class Examples
+class Examplo
 {
     public function foo()
     {
@@ -26,7 +26,7 @@ class Examples
 }
 ```
 
-Putting multiple headers:
+Adicionando múltiplos cabeçalhos:
 
 ```php
 public function foo()
@@ -38,14 +38,14 @@ public function foo()
 }
 ```
 
-Remove a header:
+Remove um cabeçalho:
 
 ```php
 public function foo()
 {
     $header = Response::putHeader('X-Custom-Header: foo');
 
-    if (...condition...) {
+    if (...condição...) {
         Response::remove($header);
     }
 
@@ -55,57 +55,59 @@ public function foo()
 
 The headers can be added before or after the views, since both are only executed after the `App::exec();` is called (see `boot/start.php`), example:
 
+Os cabeçalhos podem ser adicionados antes ou depois dos Views, já que ambos são apenas executado após o `App::exec();` ser chamado (veja `boot/start.php`), exemplo:
+
 ```php
 public function foo()
 {
-    View::render('myview');
+    View::render('meuview');
     Response::putHeader('X-Custom-Header: foo');
 }
 ```
 
-## HTTP Cache
+## Cache HTTP
 
-You can set HTTP Cache using `Response::cache(seconds)`:
-
-```php
-public function foo()
-{
-    Response::cache(3600); //One hour of cache
-    View::render('myview');
-}
-```
-
-Or prevent HTTP Cache:
+Você pode definir o Cache no HTTP usando `Response::cache(segundos)`:
 
 ```php
 public function foo()
 {
-    Response::cache(0); //prevent cache
-    View::render('myview');
+    Response::cache(3600); //Uma hora de cache
+    View::render('meuview');
 }
 ```
 
-## HTTP Content-Type
+Previndo o cache Cache HTTP:
 
-For set Content-Type header you can use:
+```php
+public function foo()
+{
+    Response::cache(0); //previndo o cache
+    View::render('meuview');
+}
+```
+
+## Content-Type
+
+Para definir o cabeçalho `Content-Type` você pode usar:
 
 ```php
 Response::putHeader('Content-type: text/xml');
 ```
 
-Or simply:
+Ou simplesmente:
 
 ```php
 Response::type('text/xml');
 ```
 
-With charset:
+Com charset:
 
 ```php
 Response::type('text/xml; charset=UTF-8');
 ```
 
-## Json response
+## Resposta Json
 
 ```php
 <?php
@@ -127,8 +129,8 @@ class Examples
 }
 ```
 
-## Parse Array to Xml response
-> This feature is <kbd>Experimental</kbd>
+## Convertendo um Array para Xml
+> Este recurso é <kbd>Experimental</kbd>
 
 ```php
 <?php
@@ -153,31 +155,31 @@ class Examples
 }
 ```
 
-## Force download response
+## Forçar o download da resposta
 
-For force download generate page you can use:
+Força o download da página gerada, você pode usar:
 
 ```php
 Response::download('page.html');
 ```
 
-In the first parameter you must define the name that you want the file to receive when it is downloaded
+No primeiro parâmetro você pode definir o nome que o arquivo vai receber no download
 
-## Changing HTTP status code
+## Trocando o código de status do HTTP
 
-You can change using `Response::status` method:
+Você pode trocar usando o método `Response::status`, por exemplo *403 Forbidden*:
 
 ```php
 Response::status(403);
 ```
 
-Or use when set another header:
+Ou quando você define o outro cabeçalho:
 
 ```php
 Response::putHeader('X-Custom-Header: foo', false, 403);
 ```
 
-You can use `\Inphinit\App::stop` method example:
+Quando você usa o método `\Inphinit\App::stop`, por exemplo:
 
 ```php
 <?php
@@ -190,24 +192,23 @@ class Examples
 {
     public function foo()
     {
-        App::stop(403);
-        //What comes after "stop" will not run.
+        App::stop(403); //O que vier depois desta linha não será executado
 
-        Response::status(201); //Will not be run
-        View::render('myview'); //Will not be run
-        return 'Foo'; //Will not be run
+        Response::status(201); //Isto não será executado
+        View::render('myview'); //Isto não será executado
+        return 'Foo'; //Isto não será executado
     }
 ```
 
-This method triggers `exit;`
+Este método executa o `exit;`
 
-# Event
+# Evento
 
-The `Response::status(code)`, `Response::putHeader('...', ..., code);` and `App::stop(code)` triggers `changestatus` event, to intercept the event use:
+O `Response::status(código)`, `Response::putHeader('...', ..., código);` e `App::stop(código)` disparam o evento `changestatus`, para interceptar o evento você pode usar:
 
 ```php
 App::on('changestatus', function($code, $msg) {
-    //Something...
+    //Algo aqui...
 });
 ```
-> More details is [[Events|Events#native-events]]
+> Para mais detalhes veja [[Eventos|Events#eventos-nativos]]
