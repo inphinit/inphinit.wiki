@@ -1,4 +1,4 @@
-A método `Inphinit\Routing\Router::parse` é responsável por fazer o "parse" das expressões como `{:[a-z]+:}` para expressões regulares reais `([a-z]+)`, os métodos que fazem uso disto são:
+O método `Inphinit\Routing\Router::parse` é responsável por fazer o "parse" das expressões como `{:[a-z]+:}` para expressões regulares reais `([a-z]+)`, os métodos que fazem uso disto são:
 
 - `Inphinit\Routing\Router::set`
 - `Inphinit\Experimental\Routing\Group::path`
@@ -69,7 +69,7 @@ Group::create()->domain('{:[a-z0-9]+:}.exemplo.com')->then(function($subdominio)
 Group::create()
           ->path('/{:[a-z0-9]+:}/')
           ->then(function($a) { //Esse argumento/variável será indefinido
-               
+
           })->prepare();
 ```
 

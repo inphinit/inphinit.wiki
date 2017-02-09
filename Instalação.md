@@ -1,6 +1,6 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas completamente, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-## Server requirements
+## Requisitos do servidor
 
 - PHP 5.3.0+
 - Multibyte String (GD provavelmente também) (opcional, somente necessário se usar `Inphinit\Helper::toAscii`)
@@ -29,7 +29,7 @@ composer create-project inphinit/inphinit:dev-master [nome do projeto]
 > php composer.phar create-project inphinit/inphinit:dev-master [nome do projeto]
 > ```
 
-Então pelo navegue até a pasta `[nome do projeto]` pelo explorer (windows) ou finder (Mac OSX) ou terminal, assim:
+Então pelo navegue até a pasta `[nome do projeto]` pelo explorer (Windows) ou finder (Mac OSX) ou Terminal, assim:
 
 ```
 cd [nome do projeto]
@@ -43,13 +43,13 @@ set PHP_INI="C:\php\php.ini"
 set HOST_PORT=9000
 ```
 
-Para iniciar o servidor basta dar um duplo clique `server.bat` ou digitar no cmd/PowerShell isto (aperte Enter após):
+Para iniciar o servidor basta dar um duplo clique `server.bat` ou digitar no CMD ou PowerShell isto (aperte Enter após):
 
 ```
 C:\Users\User> server.bat
 ```
 
-Se o seu sistema for like-unix (Linux, BSB, Mac OSX) edite as variaveis `PHP_BIN` e `PHP_INI` (dependendo do sistema talvez tenha que trocar o caminho do bash em `#!/bin/bash`):
+Se o seu sistema for like-unix (Linux, BSB, Mac OSX) edite as variáveis `PHP_BIN` e `PHP_INI` (dependendo do sistema talvez tenha que trocar o caminho do bash em `#!/bin/bash`):
 
 ```
 #!/bin/bash
@@ -99,18 +99,28 @@ Debug::view('error', 'debug.error');
 
 ## Apache
 
-After create your project in Apache folder (eg. `/var/www`, `c:/wamp/www`, `c:/xampp/htdcos`, etc) access in your browser this address `http://localhost/[project_name]/generate-htaccess.php` (replace `[project_name]` by folder project name), if using production navigate to `http://example/generate-htaccess.php` or other machine in your network navigate to IP server, example `http://10.0.0.20/generate-htaccess.php`. No needs copy output from web-browser `.htaccess` has already been generated.
+Depois de criar o seu projeto na pasta do Apache (exemplo: `/var/www`, `c:/wamp/www`, `c:/xampp/htdcos`, etc), acesse no seu navegador web este endereço `http://localhost/[nome do projeto]/generate-htaccess.php` (troque `[nome do projeto]` pelo nome que você digitou no momento de instalar via composer).
+
+Se estiver em "produção" você pode navegar para algo como `http://meu-site.com/generate-htaccess.php` ou estiver em outra máquina na mesma rede navegue pelo IP `http://10.0.0.20/generate-htaccess.php`. Isto irá gerar o `.htaccess` adaptado para o servidor atual, não é necessário copiar o conteúdo gerado na tela, se estiver em um ambiente de produção você pode deletar o `generate-htaccess.php`.
 
 ## Nginx
 
-You can navigate to `http://localhost/[project_name]/generate-ngix.php` or use cmd or PowerShell (`CLI`), in project folder perform this command:
+Navegue neste endereço `http://localhost/[nome do projeto]/generate-ngix.php` ou acesse o seu terminal Terminal, CMD ou PowerShell (`CLI`), se estiver em produção poderá fazer isto através do SSH, então navegue até a pasta aonde está o seu projeto:
+
+```
+cd /var/www
+```
+
+E em seguida digite:
 
 ```
 php generate-nginx.php
 ```
 
-After copy the output contents and edit `nginx.conf` in Nginx folder, for more details see https://www.nginx.com/resources/wiki/start/topics/examples/full/
+O conteúdo gerado ou via navegador quanto via CLI deve ser copiado para sua área de transferência (`Ctrl`+`C`) por exemplo
 
-## Testing server
+E então você deve editar o arquivo `nginx.conf` na pasta do Nginx, para mais detalhes veja https://www.nginx.com/resources/wiki/start/topics/examples/full/
 
-To simplify checking the server requirements cited in [Server requirements](#server-requirements), you can navigate to `http://localhost/[project_name]/check.php`
+## Testando o seu servidor
+
+Para simplificar a verificação dos requisitos descritos em [Requisitos do servidor](#requisitos-do-servidor) você pode acessar o `check.php` via HTTP, por exemplo `http://localhost/[nome do projeto]/check.php`
