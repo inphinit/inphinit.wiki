@@ -26,10 +26,10 @@ Uso:
   use Inphinit\Route;
 
   //Navegue até http://localhost/[project_name]/maintenance-on para habilitar o modo de manutenção
-  Route::set('GET', '/maintenance-on', 'MaintenanceExample::on');
+  Route::set('GET', '/maintenance-on', 'MaintenanceExample:on');
 
   //Navegue até http://localhost/[project_name]/maintenance-off para desabilitar o modo de manutenção
-  Route::set('GET', '/maintenance-off', 'MaintenanceExample::off');
+  Route::set('GET', '/maintenance-off', 'MaintenanceExample:off');
   ```
 
 - `./system/application/Controller/MaintenanceExample.php`
