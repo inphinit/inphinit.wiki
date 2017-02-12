@@ -121,6 +121,10 @@ O conteúdo gerado ou via navegador quanto via CLI deve ser copiado para sua ár
 
 E então você deve editar o arquivo `nginx.conf` na pasta do Nginx, para mais detalhes veja https://www.nginx.com/resources/wiki/start/topics/examples/full/
 
+## IIS e IIS Express
+
+Se você usa IIS ou IIS Express para produção e deseja desenvolver em um ambiente semelhante pode seguir as orientações em [[PHP com IIS]]
+
 ## Testando o seu servidor
 
 Para simplificar a verificação dos requisitos descritos em [Requisitos do servidor](#requisitos-do-servidor) você pode acessar o `check.php` via HTTP, por exemplo `http://localhost/[nome do projeto]/check.php`
