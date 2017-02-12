@@ -1,5 +1,5 @@
-- [IIS (WebPlatform)](assets/pt/#webplatforminstaller)
-- [ISS Express](assets/pt/#iis-express)
+- [IIS (WebPlatform)](#webplatforminstaller)
+- [ISS Express](#iis-express)
 
 ## WebPlatformInstaller
 
