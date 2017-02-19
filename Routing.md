@@ -74,7 +74,7 @@ Group::create()->path('/foo/bar/')->then(function() {
     Route::set('GET', '/',     'Foo:index'); // Navigate to http://example/foo/bar/
     Route::set('GET', '/abc',  'Foo:bar');   // Navigate to http://example/foo/bar/abc
     Route::set('GET', '/xyz/', 'Foo:baz');   // Navigate to http://example/foo/bar/xyz/
-})->prepare();
+});
 ```
 
 ### Creating a group route by domain
@@ -87,21 +87,21 @@ Group::create()->domain('www.example.com')->then(function() {
     Route::set('GET', '/',     'Foo:index'); // Navigate to http://example.com/
     Route::set('GET', '/abc',  'Foo:bar');   // Navigate to http://example.com/abc
     Route::set('GET', '/xyz/', 'Foo:baz');   // Navigate to http://example.com/xyz/
-})->prepare();
+});
 
 // to sub-domain foo.example.com
 Group::create()->domain('foo.example.com')->then(function() {
     Route::set('GET', '/',     'Foo:index'); // Navigate to http://foo.example.com/
     Route::set('GET', '/abc',  'Foo:bar');   // Navigate to http://foo.example.com/abc
     Route::set('GET', '/xyz/', 'Foo:baz');   // Navigate to http://foo.example.com/xyz/
-})->prepare();
+});
 
 // to another domain, eg. site2.com
 Group::create()->domain('site2.com')->then(function() {
     Route::set('GET', '/',     'Foo:index'); // Navigate to http://site2.com/
     Route::set('GET', '/abc',  'Foo:bar');   // Navigate to http://site2.com/abc
     Route::set('GET', '/xyz/', 'Foo:baz');   // Navigate to http://site2.com/xyz/
-})->prepare();
+});
 ```
 
 Domain using regex:
@@ -111,7 +111,7 @@ Group::create()->domain('{:[a-z0-9_\-]+:}.example.com')->then(function($subdomai
     //$subdomain return foo if navigate to foo.example.com and obviously the domain exists
     //$subdomain return john if navigate to john.example.com
     Route::set('GET', '/', 'Foo:index');
-})->prepare();
+});
 ```
 
 ## Creating routes by a Controller

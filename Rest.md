@@ -28,7 +28,7 @@ class MyRest
 In `main.php` put this:
 
 ```php
-Rest::create('MyRest')->prepare();
+Rest::create('MyRest');
 ```
 
 Each method will generate the following routes:
@@ -51,8 +51,8 @@ use Inphinit\Experimental\Routing\Rest;
 use Inphinit\Experimental\Routing\Group;
 
 Group::create()->path('/api/')->then(function() {
-    Rest::create('MyRest')->prepare();
-})->prepare();
+    Rest::create('MyRest');
+});
 ```
 
 Each method in Group will generate the following routes:
@@ -66,3 +66,14 @@ GET       | `/api/{:[^/]+:}`      | `public function show($name)`
 GET       | `/api/{:[^/]+:}/edit` | `public function edit($name)`
 PUT/PATCH | `/api/{:[^/]+:}`      | `public function update($name)`
 DELETE    | `/api/{:[^/]+:}`      | `public function destrory($name)`
+
+## REST Content-Type
+
+By default Rest class use `application/json; charset=UTF-8` Content-Type, but you can change, example:
+
+```php
+<?php
+use Inphinit\Experimental\Routing\Rest;
+
+Rest::create('MyRest')->type('text/xml; charset=iso-8859-1');
+```

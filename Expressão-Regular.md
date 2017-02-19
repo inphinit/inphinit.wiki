@@ -60,7 +60,7 @@ No método `then` também é possível obter estes resultados da expressão regu
 ```php
 Group::create()->domain('{:[a-z0-9]+:}.exemplo.com')->then(function($subdominio) {
     var_dump($subdominio);
-})->prepare();
+});
 ```
 
 **Nota:** o método `path()` não envia o resultado para o `then` e sim para as rotas dentro de `then`, então nos argumentos do `then` não irá receber o valor:
@@ -70,7 +70,7 @@ Group::create()
           ->path('/{:[a-z0-9]+:}/')
           ->then(function($a) { //Esse argumento/variável será indefinido
 
-          })->prepare();
+          });
 ```
 
 Mas assim que você colocar uma rota dentro do `then` poderá fazer como no primeiro exemplo, então isto:
@@ -86,7 +86,7 @@ Group::create()
               Route::set('ANY', '/', 'Usuario:index');
               Route::set('ANY', '/sobre', 'Usuario:sobre');
               Route::set('ANY', '/perfil', 'Usuario:perfil');
-          })->prepare();
+          });
 ```
 
 Será o mesmo que:
@@ -99,13 +99,3 @@ Route::set('ANY', '/usuario/{:[a-z0-9]+:}/', 'Usuario:index');
 Route::set('ANY', '/usuario/{:[a-z0-9]+:}/sobre', 'Usuario:sobre');
 Route::set('ANY', '/usuario/{:[a-z0-9]+:}/perfil', 'Usuario:perfil');
 ```
-
-
-
-
-
-
-
-
-
-

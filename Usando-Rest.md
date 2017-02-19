@@ -26,7 +26,7 @@ class MeuRest
 Coloque no `main.php` isso:
 
 ```php
-Rest::create('MeuRest')->prepare();
+Rest::create('MeuRest');
 ```
 
 Each method will generate the following routes:
@@ -49,8 +49,8 @@ use Inphinit\Experimental\Routing\Rest;
 use Inphinit\Experimental\Routing\Group;
 
 Group::create()->path('/api/')->then(function() {
-    Rest::create('MeuRest')->prepare();
-})->prepare();
+    Rest::create('MeuRest');
+});
 ```
 
 Cada método no grupo será gerado seguindo as rotas:
@@ -64,3 +64,14 @@ GET       | `/api/{:[^/]+:}`      | `public function show($name)`
 GET       | `/api/{:[^/]+:}/edit` | `public function edit($name)`
 PUT/PATCH | `/api/{:[^/]+:}`      | `public function update($name)`
 DELETE    | `/api/{:[^/]+:}`      | `public function destrory($name)`
+
+## REST Content-Type
+
+Por padrão a classe usa `application/json; charset=UTF-8`, mas você pode trocar, examplo:
+
+```php
+<?php
+use Inphinit\Experimental\Routing\Rest;
+
+Rest::create('MeuRest')->type('text/xml; charset=iso-8859-1');
+```

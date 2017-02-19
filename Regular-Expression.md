@@ -55,10 +55,10 @@ You can get matched results using method in Controller, example:
   }
   ```
 
-Using `then` method it is also possible to obtain these results from the regular expression, for example a subdomain:
+Using `then` method it is also possible to obtain these results from the regular expression, for example a sub-domain:
 
 ```php
 Group::create()->domain('{:[a-z0-9]+:}.example.com')->then(function($subdomain) {
     var_dump($subdomain);
-})->prepare();
+});
 ```

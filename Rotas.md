@@ -76,7 +76,7 @@ Group::create()->path('/foo/bar/')->then(function() {
     Route::set('GET', '/',     'Foo:index'); // Acesse http://example/foo/bar/
     Route::set('GET', '/abc',  'Foo:bar');   // Acesse http://example/foo/bar/abc
     Route::set('GET', '/xyz/', 'Foo:baz');   // Acesse http://example/foo/bar/xyz/
-})->prepare();
+});
 ```
 
 ### Criando um grupo pelo domínio
@@ -89,21 +89,21 @@ Group::create()->domain('www.example.com')->then(function() {
     Route::set('GET', '/',     'Foo:index'); // Acesse até http://example.com/
     Route::set('GET', '/abc',  'Foo:bar');   // Acesse http://example.com/abc
     Route::set('GET', '/xyz/', 'Foo:baz');   // Acesse http://example.com/xyz/
-})->prepare();
+});
 
 // Se acessar o subdominio foo.example.com
 Group::create()->domain('foo.example.com')->then(function() {
     Route::set('GET', '/',     'Foo:index'); // Acesse http://foo.example.com/
     Route::set('GET', '/abc',  'Foo:bar');   // Acesse http://foo.example.com/abc
     Route::set('GET', '/xyz/', 'Foo:baz');   // Acesse http://foo.example.com/xyz/
-})->prepare();
+});
 
 // Um domínio diferente, por exemplo site2.com
 Group::create()->domain('site2.com')->then(function() {
     Route::set('GET', '/',     'Foo:index'); // Acesse http://site2.com/
     Route::set('GET', '/abc',  'Foo:bar');   // Acesse http://site2.com/abc
     Route::set('GET', '/xyz/', 'Foo:baz');   // Acesse http://site2.com/xyz/
-})->prepare();
+});
 ```
 
 Usando expressão regular no domínio/sub-domínio:
@@ -113,7 +113,7 @@ Group::create()->domain('{:[a-z0-9_\-]+:}.example.com')->then(function($subdomai
     //$subdomain return "foo" se navegar em foo.example.com (e é óbvio que o dominio deve existir)
     //$subdomain return "john" if navigate to john.example.com
     Route::set('GET', '/', 'Foo:index');
-})->prepare();
+});
 ```
 
 ## Criando rotas baseadas em um Controller

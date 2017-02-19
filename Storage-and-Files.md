@@ -48,13 +48,13 @@ File::mime(INPHINIT_PATH . 'main.php');
 Show file in output using `flush()` for big files
 
 ```php
-File::show('bigfile.iso');
+File::output('bigfile.iso');
 ```
 
 "Limit download" in microseconds (a microsecond is one millionth of a second)
 
 ```php
-File::show('bigfile.iso', 102400, 5000);
+File::output('bigfile.iso', 102400, 5000);
 ```
 
 Using `\Inphinit\Response::download`, example:
@@ -70,7 +70,10 @@ class Examples
     public function foo()
     {
         Response::download('foo-example.iso'); //Force download
-        File::show('c:/Users/Inphinit/bigfile.iso');
+
+        App::on('ready', function() {
+            File::output('c:/Users/Inphinit/bigfile.iso');
+        });
     }
 }
 ```
