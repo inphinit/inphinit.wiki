@@ -71,7 +71,7 @@ class Examples
     {
         Response::download('foo-example.iso'); //Force download
 
-        App::on('ready', function() {
+        App::on('ready', function () {
             File::output('c:/Users/Inphinit/bigfile.iso');
         });
     }

@@ -207,7 +207,7 @@ Este método executa o `exit;`
 O `Response::status(código)`, `Response::putHeader('...', ..., código);` e `App::stop(código)` disparam o evento `changestatus`, para interceptar o evento você pode usar:
 
 ```php
-App::on('changestatus', function($code, $msg) {
+App::on('changestatus', function ($code, $msg) {
     //Algo aqui...
 });
 ```

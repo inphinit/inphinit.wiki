@@ -11,11 +11,11 @@ Infinite possibilities to use with other packages in an easy and simple way and 
 <?php
 use Inphinit\Routing\Route;
 
-Route::set('ANY', '/', function() {
+Route::set('ANY', '/', function () {
     return 'Hello, World!';
 });
 
-Route::set('ANY', '/user/{:[a-zA-Z\d_\-]+:}', function($name) {
+Route::set('ANY', '/user/{:[a-zA-Z\d_\-]+:}', function ($name) {
     return 'Hello, ' . $name;
 });
 ```

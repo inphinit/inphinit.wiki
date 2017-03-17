@@ -128,7 +128,7 @@ class Examples
 {
     public function foo()
     {
-        App::on('ready', function() {
+        App::on('ready', function () {
             echo 'Welcome!';
             print_r(array(1, 2, 3));
         });

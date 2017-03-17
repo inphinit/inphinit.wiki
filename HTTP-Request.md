@@ -66,7 +66,7 @@ Getting all headers:
 ```php
 public function foo()
 {
-    App::on('ready', function() {
+    App::on('ready', function () {
         $headers = Request::header();
 
         foreach($headers as $name => $value) {

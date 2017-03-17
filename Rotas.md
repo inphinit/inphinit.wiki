@@ -13,14 +13,14 @@ use Inphinit\Routing\Route;
 Route::set('ANY', '/', 'Home:index');
 
 //Closure
-Route::set('ANY', '/closure', function() {
+Route::set('ANY', '/closure', function () {
     return 'Olá, Mundo!';
 });
 
 //Closure e use
 $data = 'Mary';
 
-Route::set('ANY', '/closure-use', function() use ($data) {
+Route::set('ANY', '/closure-use', function () use ($data) {
     return 'Olá ' . $data . '!';
 });
 

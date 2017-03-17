@@ -10,7 +10,7 @@ use Inphinit\App;
 Você pode criar um evento assim:
 
 ```php
-App::on('foobar', function() {
+App::on('foobar', function () {
     //Something...
 });
 ```
@@ -40,7 +40,7 @@ Nome           | Disparado
   ```php
   use Inphinit\Storage;
 
-  App::on('error', function($type, $message, $file, $line) {
+  App::on('error', function ($type, $message, $file, $line) {
       Storage::log('error.log', $message . ' - ' . $file . ':' . $line);
   });
   ```
@@ -48,7 +48,7 @@ Nome           | Disparado
 - Testando uso de memória quando o script finaliza:
 
   ```php
-  App::on('terminate', function($type, $message, $file, $line) {
+  App::on('terminate', function ($type, $message, $file, $line) {
       echo round(memory_get_peak_usage() / 1024, 2), 'Kb';
   });
   ```

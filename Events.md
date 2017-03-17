@@ -8,7 +8,7 @@ use Inphinit\App;
 You can create a event like this:
 
 ```php
-App::on('foobar', function() {
+App::on('foobar', function () {
 	//Something...
 });
 ```
@@ -38,7 +38,7 @@ Name           | Fired
   ```php
   use Inphinit\Storage;
 
-  App::on('error', function($type, $message, $file, $line) {
+  App::on('error', function ($type, $message, $file, $line) {
       Storage::log('error.log', $message . ' - ' . $file . ':' . $line);
   });
   ```
@@ -46,7 +46,7 @@ Name           | Fired
 - Testing memory usage when script execution finishes:
 
   ```php
-  App::on('terminate', function($type, $message, $file, $line) {
+  App::on('terminate', function ($type, $message, $file, $line) {
       echo round(memory_get_peak_usage() / 1024, 2), 'Kb';
   });
   ```
