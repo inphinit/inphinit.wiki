@@ -4,7 +4,7 @@ You can perform your own tests using tools like [ApacheBench](https://httpd.apac
 
 Some sample tests:
 
-##Memory peak
+## Memory peak
 
 Put in `index.php` like this:
 
