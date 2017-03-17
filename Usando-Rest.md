@@ -67,7 +67,7 @@ DELETE    | `/api/{:[^/]+:}`      | `public function destrory($name)`
 
 ## REST Content-Type
 
-Por padrão a classe usa `application/json; charset=UTF-8`, mas você pode trocar, examplo:
+Por padrão a classe usa `application/json; charset=UTF-8`, mas você pode trocar, exemplo:
 
 ```php
 <?php
