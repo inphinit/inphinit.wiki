@@ -53,8 +53,6 @@ public function foo()
 }
 ```
 
-The headers can be added before or after the views, since both are only executed after the `App::exec();` is called (see `boot/start.php`), example:
-
 Os cabeçalhos podem ser adicionados antes ou depois dos Views, já que ambos são apenas executado após o `App::exec();` ser chamado (veja `boot/start.php`), exemplo:
 
 ```php
@@ -77,12 +75,12 @@ public function foo()
 }
 ```
 
-Previndo o cache Cache HTTP:
+Prevenindo o cache HTTP:
 
 ```php
 public function foo()
 {
-    Response::cache(0); //previndo o cache
+    Response::cache(0); //prevenindo o cache
     View::render('meuview');
 }
 ```
