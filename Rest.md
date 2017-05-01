@@ -31,6 +31,13 @@ In `main.php` put this:
 Rest::create('MyRest');
 ```
 
+Or:
+
+```php
+$rest = new Rest('MyRest');
+$rest->prepare();
+```
+
 Each method will generate the following routes:
 
 Verb      | Route path        | Controller method
@@ -75,5 +82,7 @@ By default Rest class use `application/json; charset=UTF-8` Content-Type, but yo
 <?php
 use Inphinit\Experimental\Routing\Rest;
 
-Rest::create('MyRest')->type('text/xml; charset=iso-8859-1');
+$rest = new Rest('MyRest');
+$rest->type('text/xml; charset=iso-8859-1');
+$rest->prepare();
 ```
