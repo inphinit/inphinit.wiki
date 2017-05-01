@@ -1,10 +1,10 @@
-##File class
+## File class
 
 This class is a "Helper" for check files
 
 ### Case-sensitive file names
 
-Checking case-sensitive if file exists (for improve portability from Windows to Like-unix), for
+Checking case-sensitive if file exists (for improve portability from Windows to Unix-like), for
 
 ```php
 File::existsCaseSensitive(INPHINIT_PATH . 'main.php'); //Return true

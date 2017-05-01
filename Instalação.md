@@ -12,7 +12,7 @@
 
 Instale primeiro o [composer](https://getcomposer.org/download/) se não tiver, após isso navegue até a pasta onde ficam os seus projetos via terminal/cmd:
 
-- Se estiver usando um servidor Like-unix provavelmente deverá acessar assim `cd /var/www`
+- Se estiver usando um servidor Unix-like provavelmente deverá acessar assim `cd /var/www`
 - Se for o Xampp deve ser algo como `cd c:/xampp/htdocs`
 - Se for Wamp deve ser algo como `cd c:/wamp/www`
 - Se for usar o servidor built-in escolha o lugar que desejar
@@ -49,7 +49,7 @@ Para iniciar o servidor basta dar um duplo clique `server.bat` ou digitar no CMD
 C:\Users\User> server.bat
 ```
 
-Se o seu sistema for like-unix (Linux, BSB, Mac OSX) edite as variáveis `PHP_BIN` e `PHP_INI` (dependendo do sistema talvez tenha que trocar o caminho do bash em `#!/bin/bash`):
+Se o seu sistema for Unix-like (Linux, BSB, Mac OSX) edite as variáveis `PHP_BIN` e `PHP_INI` (dependendo do sistema talvez tenha que trocar o caminho do bash em `#!/bin/bash`):
 
 ```
 #!/bin/bash

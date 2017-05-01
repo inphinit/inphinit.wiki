@@ -1,12 +1,12 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas completamente, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-##Classe File
+## Classe File
 
 Está classe contém algumas funções para "ajudar" a verificar os arquivos
 
 ### Nomes de arquivos em Case-sensitive
 
-Verificar usando case-sensitive se o arquivo existe (isto ajuda a portar o seu projeto de Windows para sistemas Like-unix), exemplo no Windows:
+Verificar usando case-sensitive se o arquivo existe (isto ajuda a portar o seu projeto de Windows para sistemas Unix-like), exemplo no Windows:
 
 ```php
 File::existsCaseSensitive(INPHINIT_PATH . 'main.php'); //Retorna true
@@ -160,7 +160,7 @@ Criando pastas dentro de `./storage`:
 Storage::createFolder('foo'); //Cria a pasta foo
 Storage::createFolder('foo/bar/baz'); //Criando pastas recursivamente
 ```
-> Todas as pastas dentro de `storage` são criadas usando a permissão 0600 (se for Like-unix), você só pode alterar usando `chmod`
+> Todas as pastas dentro de `storage` são criadas usando a permissão 0600 (se for Unix-like), você só pode alterar usando `chmod`
 
 Excluindo um pasta inteira recursivamente, neste exemplo a pasta `./bar/` e seu conteúdo serão removidos, mas a pasta `./foo/` permanece:
 

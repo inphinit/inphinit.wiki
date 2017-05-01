@@ -1,4 +1,4 @@
-##Machine
+## Machine
 
 - i5 CPU 2.53 Ghz
 - 8GB Ram
@@ -6,7 +6,7 @@
 - PHP 5.6
 - Apache 2.4 (apache2handler module)
 
-##Memory peak comparison
+## Memory peak comparison
 
 - Inphinit: 374.49 Kb
 - Silex: 2426.91 Kb
@@ -17,7 +17,7 @@
 
 ![memory peak](xxxxxx)
 
-##Requests per second comparison
+## Requests per second comparison
 
 - Inphinit: 587.15 rps
 - Silex: 93.45 rps

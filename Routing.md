@@ -42,6 +42,8 @@ Route::set(array('GET', 'HEAD', 'POST'), '/foo', 'Foo:method');
 Route::set(['GET', 'HEAD', 'POST'], '/foo', 'Foo:method');
 ```
 
+> Read more about `{::}` in [[Regular Expression]]
+
 ## Controllers
 
 Controllers uses `.` (dot) as `namespace` delimiters and `:` as method delimiter, for example:
@@ -114,6 +116,32 @@ Group::create()->domain('{:[a-z0-9_\-]+:}.example.com')->then(function($subdomai
 });
 ```
 
+### Creating a group with prefix in Controllers
+
+This:
+
+```php
+Group::create()->prefixNS('Baz.Bar')->then(function() {
+    Route::set('GET', '/',         'Foo:index');
+    Route::set('GET', '/about',    'Foo:about');
+    Route::set('GET', '/contact',  'Foo:contact');
+    Route::set('GET', '/inphinit', 'Inphinit:index');
+
+    Quick::create('MyClass')->prepare();
+});
+```
+
+Equivalent to:
+
+```php
+Route::set('GET', '/',         'Baz.Bar.Foo:index');
+Route::set('GET', '/about',    'Baz.Bar.Foo:about');
+Route::set('GET', '/contact',  'Baz.Bar.Foo:contact');
+Route::set('GET', '/inphinit', 'Baz.Bar.Inphinit:index');
+
+Quick::create('Baz.Bar.MyClass')->prepare();
+```
+
 ## Creating routes by a Controller
 
 > This feature is <kbd>Experimental</kbd>
@@ -134,7 +162,7 @@ public function getIndex();  //Navigate using GET to http://example/
 public function postIndex(); //Navigate using POST to http://example/
 public function anyIndex();  //Navigate using any HTTP method to http://example/
 
-public function anyFoo();  //Navigate using any HTTP method to http://example/foo
+public function anyFoo();    //Navigate using any HTTP method to http://example/foo
 public function anyFooBar(); //Navigate using any HTTP method to http://example/foo-bar
 public function anyFooBarBazXyz();  //Navigate using any HTTP method to http://example/foo-bar-baz-xyz
 ```
@@ -146,8 +174,6 @@ Create a Controller like this `application/Controller/MyClass.php`:
 ```php
 <?php
 namespace Controller;
-
-use Inphinit\View;
 
 class MyClass
 {
@@ -163,23 +189,21 @@ class MyClass
 }
 ```
 
-And put this in your main.php
+And put this in your main.php:
 
 ```php
+/*
+ * Create this routes:
+ * - http://example/
+ * - http://example/about/
+ */
+
 Quick::create('MyClass')->prepare();
 ```
 
 Other examples:
 
 ```php
-/*
- * Create this routes:
- * - http://example/foo/bar/baz/
- * - http://example/foo/bar/baz/about
- * - http://example/foo/bar/baz/about/
- */
-Quick::create('MyClass', 'foo/bar/baz')->prepare();
-
 /*
  * Create this routes (Quick::BOTH is default):
  * - http://example/
@@ -201,4 +225,14 @@ Quick::create('MyClass')->canonical(Quick::SLASH)->prepare();
  * - http://example/about
  */
 Quick::create('MyClass')->canonical(Quick::NOSLASH)->prepare();
+
+/*
+ * Create this routes:
+ * - http://example/foo/bar/baz/
+ * - http://example/foo/bar/baz/about
+ * - http://example/foo/bar/baz/about/
+ */
+Group::create()->path('/foo/bar/baz/')->then(function() {
+    Quick::create('MyClass')->prepare();
+});
 ```

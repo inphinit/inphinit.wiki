@@ -10,7 +10,7 @@
 
 You can use [composer](https://getcomposer.org/download/), after composer installed navigate to server folder (if using Apache, Nginx or IIS):
 
-- If using server in Like-unix eg. `cd /var/www`
+- If using server in Unix-like eg. `cd /var/www`
 - Xampp eg. `cd c:/xampp/htdocs`
 - Wamp eg. `cd c:/wamp/www`
 
@@ -46,7 +46,7 @@ To start use double click in `server.bat` or type in cmd/PowerShell like this an
 C:\Users\User> server.bat
 ```
 
-If using like-unix edit `PHP_BIN` and `PHP_INI` (you may need to replace bash path `#!/bin/bash`):
+If using Unix-like edit `PHP_BIN` and `PHP_INI` (you may need to replace bash path `#!/bin/bash`):
 
 ```
 #!/bin/bash

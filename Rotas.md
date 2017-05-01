@@ -110,10 +110,36 @@ Usando expressão regular no domínio/sub-domínio:
 
 ```php
 Group::create()->domain('{:[a-z0-9_\-]+:}.example.com')->then(function($subdomain) {
-    //$subdomain return "foo" se navegar em foo.example.com (e é óbvio que o dominio deve existir)
-    //$subdomain return "john" if navigate to john.example.com
+    //$subdomain retorna "foo" se navegar em foo.example.com (e é óbvio que o dominio deve existir)
+    //$subdomain retorna "john" if navigate to john.example.com
     Route::set('GET', '/', 'Foo:index');
 });
+```
+
+### Criando um grupo com prefixo nos Controllers
+
+Isto:
+
+```php
+Group::create()->prefixNS('Baz.Bar')->then(function() {
+    Route::set('GET', '/',         'Foo:index');
+    Route::set('GET', '/about',    'Foo:about');
+    Route::set('GET', '/contact',  'Foo:contact');
+    Route::set('GET', '/inphinit', 'Inphinit:index');
+
+    Quick::create('MyClass')->prepare();
+});
+```
+
+É equivalente:
+
+```php
+Route::set('GET', '/',         'Baz.Bar.Foo:index');
+Route::set('GET', '/about',    'Baz.Bar.Foo:about');
+Route::set('GET', '/contact',  'Baz.Bar.Foo:contact');
+Route::set('GET', '/inphinit', 'Baz.Bar.Inphinit:index');
+
+Quick::create('Baz.Bar.MyClass')->prepare();
 ```
 
 ## Criando rotas baseadas em um Controller
@@ -149,8 +175,6 @@ Crie um Controller assim `application/Controller/MinhaClasse.php` por exemplo:
 <?php
 namespace Controller;
 
-use Inphinit\View;
-
 class MinhaClasse
 {
     public function getIndex()
@@ -165,22 +189,19 @@ class MinhaClasse
 }
 ```
 
-And put this in your main.php
-
-```php
-Quick::create('MinhaClasse')->prepare();
-```
-
-Outro exemplos:
+E adicione no seu main.php:
 
 ```php
 /*
- * Irá gerar estas rotas:
- * - http://example/foo/bar/baz/
- * - http://example/foo/bar/baz/about
- * - http://example/foo/bar/baz/about/
+ * Cria estas rotas:
+ * - http://example/
+ * - http://example/about/
  */
-Quick::create('MinhaClasse', 'foo/bar/baz')->prepare();
+
+Quick::create('MinhaClasse')->prepare();
+```
+
+Outros exemplos:
 
 /*
  * Irá gerar estas rotas (Quick::BOTH é opcional/por defeito):
@@ -203,4 +224,15 @@ Quick::create('MyClass')->canonical(Quick::SLASH)->prepare();
  * - http://example/about
  */
 Quick::create('MyClass')->canonical(Quick::NOSLASH)->prepare();
+```
+
+/*
+ * Irá gerar estas rotas:
+ * - http://example/foo/bar/baz/
+ * - http://example/foo/bar/baz/about
+ * - http://example/foo/bar/baz/about/
+ */
+Group::create()->path('/foo/bar/baz/')->then(function() {
+    Quick::create('MinhaClasse')->prepare();
+});
 ```

@@ -146,7 +146,9 @@ class Examples
             'foo' => 'bar'
         );
 
-        return new Xml($myarray);
+        $xml = new Xml('root');
+        $xml->fromArray($myarray);
+        return $xml;
     }
 }
 ```
