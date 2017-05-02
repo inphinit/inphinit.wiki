@@ -81,6 +81,17 @@ Por padrão a classe usa `application/json; charset=UTF-8`, mas você pode troca
 use Inphinit\Experimental\Routing\Rest;
 
 $rest = new Rest('MeuRest');
-$rest->type('text/xml; charset=iso-8859-1');
+$rest->type('text/xml'); // Irá usar UTF-8
+$rest->prepare();
+```
+
+Alterando o charset:
+
+```php
+<?php
+use Inphinit\Experimental\Routing\Rest;
+
+$rest = new Rest('MeuRest');
+$rest->type('text/xml', 'iso-8859-1');
 $rest->prepare();
 ```

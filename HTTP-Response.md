@@ -30,7 +30,7 @@ Putting multiple headers:
 public function foo()
 {
     Response::putHeader('X-Custom-Header: foo');
-    Response::putHeader('Content-type: text/html; charset=UTF-8');
+    Response::putHeader('Content-Type: text/html; charset=UTF-8');
 
     return 'Foo';
 }
@@ -88,7 +88,7 @@ public function foo()
 For set Content-Type header you can use:
 
 ```php
-Response::putHeader('Content-type: text/xml');
+Response::putHeader('Content-Type: text/xml');
 ```
 
 Or simply:
