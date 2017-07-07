@@ -13,6 +13,7 @@
 * [[Rest]]
 * [[Maintenance]]
 * [[Regular Expression]]
+* [[Response Cache]]
 
 ###### Português
 
@@ -29,3 +30,4 @@
 * [[Usando Rest]]
 * [[Manutenção]]
 * [[Expressão Regular]]
+* [[Cache Resposta]]

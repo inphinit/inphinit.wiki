@@ -11,14 +11,14 @@ Não é necessário usar `^` no começo e `$` no fim, pois ambos são adicionado
 
 ### Exemplos de uso
 
-Expressão                   | Convertido em
----                         | ---
-`/foo/{:[a-z]+:}`           | `#^/foo/([a-z]+)$#`
-`/foo{:[a-z]+:}`            | `#^/foo([a-z]+)$#`
-`foo.{:[a-z]+:}.com`        | `#^foo\.([a-z]+)\.com$#`
-`{:[a-z]+:}.foo.com`        | `#^([a-z]+)\.foo\.com$#`
-`{:[a-z]:}oo.com`           | `#^([a-z])oo\.com$#`
-`{:[a-z]+:}.foo.{:[a-z]+:}` | `#^([a-z]+)\.foo\.([a-z]+)$#`
+Expressão                   | Convertido em                 | Exemplos que correspondem
+---                         | ---                           | ---
+`/foo/{:[a-z]+:}`           | `#^/foo/([a-z]+)$#`           | `/foo/bar`, `/foo/baz`, `/foo/foo`
+`/foo{:[a-z]+:}`            | `#^/foo([a-z]+)$#`            | `/foobar`, `/foobaz`, `/foofoo`
+`foo.{:[a-z]+:}.com`        | `#^foo\.([a-z]+)\.com$#`      | `foo.bar.com`, `foo.baz.com`, `foo.foo.com`
+`{:[a-z]+:}.foo.com`        | `#^([a-z]+)\.foo\.com$#`      | `bar.foo.com`, `baz.foo.com`, `foo.foo.com`
+`{:[a-z]:}oo.com`           | `#^([a-z])oo\.com$#`          | `foo.com`, `boo.com`, `ioo.com`
+`{:[a-z]+:}.foo.{:[a-z]+:}` | `#^([a-z]+)\.foo\.([a-z]+)$#` | `baz.foo.com`, `baz.foo.org`, `baz.foo.io`
 
 ### Exemplos de expressões que podem ser úteis
 
@@ -27,7 +27,7 @@ Expressão                          | Convertido em            | Resulta em
 `/foo/{:[^/]+:}`                   | `#^/foo/([^/]+)$#`       | Testa e obtêm qualquer caractere exceto o `/`
 `/foo/{:[^/]+:}/`                  | `#^/foo/([^/]+)/$#`      | Testa e obtêm qualquer caractere exceto o `/`, mas deve terminar com `/`
 `/user/{:[a-zA-Z][a-zA-Z\d_\-]+:}` | `#^/user/([a-zA-Z][a-zA-Z\d_\-]+)$#` | Testa e obtêm um possível nome de usuário que comece com letras de A a Z em case-sensitive
-`/foo/{:[^/]+:}{:/|:}`             | `#^/foo/([^/]+)(/|)$#`    | O `/` no final é opcional
+`/foo/{:[^/]+:}{:/\|:}`            | `#^/foo/([^/]+)(/\|)$#`   | O `/` no final é opcional
 `/usuario/{:\d+:}`                 | `#^/usuario/(\d+)$#`      | Testa se o argumento é um numero e passa este numero para o argumento do Controller ou do `then()`
 
 ## Obtendo o resultado
