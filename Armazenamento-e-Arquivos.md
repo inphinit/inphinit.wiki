@@ -19,11 +19,11 @@ File::existsCaseSensitive(INPHINIT_PATH . 'MAIN.PHP'); //Retorna false
 Usando `file_exists` no Windows:
 
 ```php
-File::existsCaseSensitive(INPHINIT_PATH . 'main.php'); //Retorna true
-File::existsCaseSensitive(INPHINIT_PATH . 'MAIN.php'); //Retorna true
-File::existsCaseSensitive(INPHINIT_PATH . 'Main.php'); //Retorna true
-File::existsCaseSensitive(INPHINIT_PATH . 'main.PHP'); //Retorna true
-File::existsCaseSensitive(INPHINIT_PATH . 'MAIN.PHP'); //Retorna true
+file_exists(INPHINIT_PATH . 'main.php'); //Retorna true
+file_exists(INPHINIT_PATH . 'MAIN.php'); //Retorna true
+file_exists(INPHINIT_PATH . 'Main.php'); //Retorna true
+file_exists(INPHINIT_PATH . 'main.PHP'); //Retorna true
+file_exists(INPHINIT_PATH . 'MAIN.PHP'); //Retorna true
 ```
 
 Se mover o seu projeto to um servidor linux por exemplo, você talvez tenha problemas se usar `file_exists`, isto porque é muito fácil confundir os nomes dos arquivos em ambientes que usam case-insensitive
@@ -33,8 +33,8 @@ Se mover o seu projeto to um servidor linux por exemplo, você talvez tenha prob
 Retorna as permissões de um arquivo ou pasta em formato octal ou completo (não funciona em Windows), exemplo:
 
 ```php
-File::permission(INPHINIT_PATH . 'main.php'); ////Retorna formato octal
-File::permission(INPHINIT_PATH . 'main.php'); ////Retorna formato completo
+File::permission(INPHINIT_PATH . 'main.php'); //Retorna formato octal
+File::permission(INPHINIT_PATH . 'main.php', true); //Retorna formato completo
 ```
 
 ### Obtendo o mime-type de um arquivo
@@ -126,7 +126,7 @@ Cria um arquivo temporário:
 
 ```php
 //Cria um arquivo vazio temporário e retorna algo como: /var/www/project1/system/storage/tmp/~59o6hm8cp541.tmp
-Storage::temp('');
+Storage::temp();
 
 //Cria um arquivo temporário, escreve nele "Hello, world" e retorna o caminho completo
 Storage::temp('Hello, world');

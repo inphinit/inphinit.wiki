@@ -17,11 +17,11 @@ File::existsCaseSensitive(INPHINIT_PATH . 'MAIN.PHP'); //Return false
 Using `file_exists` in Windows:
 
 ```php
-File::existsCaseSensitive(INPHINIT_PATH . 'main.php'); //Return true
-File::existsCaseSensitive(INPHINIT_PATH . 'MAIN.php'); //Return true
-File::existsCaseSensitive(INPHINIT_PATH . 'Main.php'); //Return true
-File::existsCaseSensitive(INPHINIT_PATH . 'main.PHP'); //Return true
-File::existsCaseSensitive(INPHINIT_PATH . 'MAIN.PHP'); //Return true
+file_exists(INPHINIT_PATH . 'main.php'); //Return true
+file_exists(INPHINIT_PATH . 'MAIN.php'); //Return true
+file_exists(INPHINIT_PATH . 'Main.php'); //Return true
+file_exists(INPHINIT_PATH . 'main.PHP'); //Return true
+file_exists(INPHINIT_PATH . 'MAIN.PHP'); //Return true
 ```
 
 If you move your project to a linux server you will have trouble developing using `file_exists` as it is very easy to get confused when the development environment is case-insensitive
@@ -32,7 +32,7 @@ Return octal or full permission from file or dir (not work in Windows), usage:
 
 ```php
 File::permission(INPHINIT_PATH . 'main.php'); //Returns octal format
-File::permission(INPHINIT_PATH . 'main.php'); //Returns symbolic format
+File::permission(INPHINIT_PATH . 'main.php', true); //Returns symbolic format
 ```
 
 ### Get mime-type from file
@@ -123,7 +123,7 @@ Create a temporary file:
 
 ```php
 //Create an empty file and return like this: /var/www/project1/system/storage/tmp/~59o6hm8cp541.tmp
-Storage::temp('');
+Storage::temp();
 
 //Create a temporary file and "Hello, world" string in file
 Storage::temp('Hello, world');
