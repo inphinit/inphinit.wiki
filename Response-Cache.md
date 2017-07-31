@@ -54,7 +54,7 @@ class MyController extends \Inphinit\Cache
 {
     public function __construct()
     {
-        if ($cache->cached()) {
+        if ($this->cached()) {
             exit;
         }
     }
@@ -88,9 +88,9 @@ class MyController extends \Inphinit\Cache
 {
     public function __construct()
     {
-        parent::__construct(1800, 0, 'site');
+        parent::__construct(1800, 0, 'site'); //configure
 
-        if ($cache->cached()) {
+        if ($this->cached()) {
             exit;
         }
     }
