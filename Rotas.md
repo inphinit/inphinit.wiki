@@ -1,4 +1,4 @@
-Você pode criar rotas, grupos de rotas ou rotas baseadas em um Controller
+Outros exemplos:Você pode criar rotas, grupos de rotas ou rotas baseadas em um Controller
 
 ## Uso básico
 
@@ -203,6 +203,7 @@ Quick::create('MinhaClasse')->prepare();
 
 Outros exemplos:
 
+```php
 /*
  * Irá gerar estas rotas (Quick::BOTH é opcional/por defeito):
  * - http://example/
@@ -210,14 +211,18 @@ Outros exemplos:
  * - http://example/about/
  */
 Quick::create('MyClass')->canonical(Quick::BOTH)->prepare();
+```
 
+```php
 /*
  * Irá gerar estas rotas:
  * - http://example/
  * - http://example/about/
  */
 Quick::create('MyClass')->canonical(Quick::SLASH)->prepare();
+```
 
+```php
 /*
  * Irá gerar estas rotas:
  * - http://example/
@@ -226,6 +231,7 @@ Quick::create('MyClass')->canonical(Quick::SLASH)->prepare();
 Quick::create('MyClass')->canonical(Quick::NOSLASH)->prepare();
 ```
 
+```php
 /*
  * Irá gerar estas rotas:
  * - http://example/foo/bar/baz/
