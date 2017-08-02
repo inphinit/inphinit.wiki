@@ -211,27 +211,21 @@ Outros exemplos:
  * - http://example/about/
  */
 Quick::create('MyClass')->canonical(Quick::BOTH)->prepare();
-```
 
-```php
 /*
  * Irá gerar estas rotas:
  * - http://example/
  * - http://example/about/
  */
 Quick::create('MyClass')->canonical(Quick::SLASH)->prepare();
-```
 
-```php
 /*
  * Irá gerar estas rotas:
  * - http://example/
  * - http://example/about
  */
 Quick::create('MyClass')->canonical(Quick::NOSLASH)->prepare();
-```
 
-```php
 /*
  * Irá gerar estas rotas:
  * - http://example/foo/bar/baz/
