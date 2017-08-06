@@ -93,7 +93,7 @@ Change charset:
 <?php
 use Inphinit\Experimental\Routing\Rest;
 
-$rest = new Rest('MeuRest');
+$rest = new Rest('MyRest');
 $rest->type('text/xml', 'iso-8859-1');
 $rest->prepare();
 ```
