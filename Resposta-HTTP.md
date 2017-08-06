@@ -173,12 +173,6 @@ Você pode trocar usando o método `Response::status`, por exemplo *403 Forbidde
 Response::status(403);
 ```
 
-Ou quando você define o outro cabeçalho:
-
-```php
-Response::putHeader('X-Custom-Header: foo', false, 403);
-```
-
 Quando você usa o método `\Inphinit\App::stop`, por exemplo:
 
 ```php
