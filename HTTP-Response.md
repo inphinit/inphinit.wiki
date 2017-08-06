@@ -171,12 +171,6 @@ You can change using `Response::status` method:
 Response::status(403);
 ```
 
-Or use when set another header:
-
-```php
-Response::putHeader('X-Custom-Header: foo', false, 403);
-```
-
 You can use `\Inphinit\App::stop` method example:
 
 ```php
