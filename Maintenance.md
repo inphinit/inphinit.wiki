@@ -46,7 +46,7 @@ Usage:
           //Disabled Routes and 'ready' event
           Maintenance::down();
 
-          return 'Maintenance is on';
+          return 'Maintenance is ON';
       }
 
       public function off()
@@ -54,7 +54,34 @@ Usage:
           //enable Routes and 'ready' event
           Maintenance::up();
 
-          return 'Maintenance is off';
+          return 'Maintenance is OFF';
       }
   }
   ```
+
+
+For simplicity you can use [Closures](http://php.net/manual/en/class.closure.php), put this in your `./system/main.php`:
+
+```php
+<?php
+
+use Inphinit\Route;
+
+//Navegue até http://localhost/[project_name]/maintenance-on para habilitar o modo de manutenção
+Route::set('GET', '/maintenance-on', function () {
+
+    //Disabled Routes and 'ready' event
+    Maintenance::down();
+
+    return 'Maintenance is ON';
+});
+
+//Navegue até http://localhost/[project_name]/maintenance-off para desabilitar o modo de manutenção
+Route::set('GET', '/maintenance-off', function () {
+
+    //enable Routes and 'ready' event
+    Maintenance::up();
+
+    return 'Maintenance is OFF';
+});
+```
