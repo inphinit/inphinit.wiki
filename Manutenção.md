@@ -60,3 +60,29 @@ Uso:
       }
   }
   ```
+
+Para simplificar você pode usar [Closures](http://php.net/manual/en/class.closure.php), adicione isto no `./system/main.php`
+
+```php
+<?php
+
+use Inphinit\Route;
+
+//Navegue até http://localhost/[project_name]/maintenance-on para habilitar o modo de manutenção
+Route::set('GET', '/maintenance-on', function () {
+
+    //Desabilita as Routes e o evento 'ready'
+    Maintenance::down();
+
+    return 'O modo de manutenção está ligado';
+});
+
+//Navegue até http://localhost/[project_name]/maintenance-off para desabilitar o modo de manutenção
+Route::set('GET', '/maintenance-off', function () {
+
+    //Habilita as Routes e o evento 'ready'
+    Maintenance::up();
+
+    return 'O modo de manutenção está desligado';
+});
+```
