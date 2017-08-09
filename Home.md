@@ -15,7 +15,7 @@ Route::set('ANY', '/', function () {
     return 'Hello, World!';
 });
 
-Route::set('ANY', '/user/{:[a-zA-Z\d_\-]+:}', function ($name) {
+Route::set('GET', '/user/{:[\w\-]+:}', function ($name) {
     return 'Hello, ' . $name;
 });
 ```
