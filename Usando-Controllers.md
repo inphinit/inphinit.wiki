@@ -56,7 +56,7 @@ Para incluir `./system/application/Controller/Dashboard/Admin/User.php` em uma r
 Route::set('GET', '/foo', 'Dashboard.Admin.User:method');
 ```
 
-#Retornando dados
+## Retornando dados
 
 No Controller você pode usar `return` para retornar uma resposta para o HTTP:
 

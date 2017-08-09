@@ -56,7 +56,7 @@ For include `./system/application/Controller/Dashboard/Admin/User.php` in a rout
 Route::set('GET', '/foo', 'Dashboard.Admin.User:method');
 ```
 
-#Return data
+## Return data
 
 In Controller you can use `return` for return output to HTTP Response, example:
 

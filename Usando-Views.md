@@ -92,7 +92,7 @@ Se você estiver usando o PHP 5.4+ or `short_open_tag=On` você poderá usar alg
 </html>
 ```
 
-#Renderizar uma View dentro de outra
+## Renderizar uma View dentro de outra
 
 Você pode incluir uma View dentro de outra View usando algo como:
 

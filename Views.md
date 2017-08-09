@@ -90,7 +90,7 @@ If you using PHP 5.4+ or enable short tags in php.ini (`short_open_tag=On`) you 
 </html>
 ```
 
-#Render View inside another View
+## Render View inside another View
 
 You can include View inside another View using like this:
 
