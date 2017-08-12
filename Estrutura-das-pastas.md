@@ -20,7 +20,7 @@ A estrutura das pastas no projeto são algo como:
   - `Controller` contem seus Controllers, que são usados pelas rotas e pelo namespace `\Controller`
   - `Config` contem seus arquivos de configurações, você pode usar o `Inphinit\App::config` para carregar esses arquivos na aplicação
   - `Model` contem os seus Models, você necessita adicionar `namespace Model;` nos Models. Apesar do Inphinit não possuir ORM próprio você pode instalar via composer outros ORMs.
-  - `View` contem suas Views, para usar uma View pode chamar o método `Inphinit\View::render(...);`, mais detalhes em [[Usando Views]]
+  - `View` contem suas Views, para usar uma View pode chamar o método `Inphinit\Viewing\View::render(...);`, mais detalhes em [[Usando Views]]
 
 - `boot` contem:
    - `importpackages.php` usado pelo composer para importar o pacotes do composer-autoload para o inphinit-autoload

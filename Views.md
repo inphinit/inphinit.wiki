@@ -1,8 +1,8 @@
-For use first put `Inphinit\View` in your controller (or other script), like this:
+For use first put `Inphinit\Viewing\View` in your controller (or other script), like this:
 
 ```php
 <?php
-use Inphinit\View;
+use Inphinit\Viewing\View;
 ```
 
 ## Simple usage:
@@ -21,7 +21,7 @@ You can use multiple views, example:
 <?php
 namespace Controller;
 
-use Inphinit\View;
+use Inphinit\Viewing\View;
 
 class Foo
 {
@@ -119,3 +119,105 @@ You can include View inside another View using like this:
 ```
 
 > Views called within by other views are rendered at the same time as the main view
+
+## Share data in Views
+
+For share data in all Views use `View::data` function, for example:
+
+```php
+<?php
+
+use Inphinit\Viewing\View;
+
+View::data('foo', 1);
+View::data('bar', 2);
+View::data('baz', 3);
+
+Route::set('GET', '/', function () {
+    View::render('header');
+
+    View::render('home', array(
+        'text' => 'Hello, world!'
+    ));
+
+    View::render('footer');
+});
+
+Route::set('GET', '/about', function () {
+    View::render('header');
+
+    View::render('home', array(
+        'text' => 'About us!'
+    ));
+
+    View::render('footer');
+});
+```
+
+In `./system/application/View/header.php` put this:
+
+```php
+<?php
+var_dump('header', $foo, $bar, $baz);
+```
+
+In `./system/application/View/footer.php` put this:
+
+```php
+<?php
+var_dump('footer', $foo, $bar, $baz);
+```
+
+In `./system/application/View/home.php` put this:
+
+```php
+<?php
+var_dump('home', $foo, $bar, $baz, $text);
+```
+
+In `./system/application/View/about.php` put this:
+
+```php
+<?php
+var_dump('about', $foo, $bar, $baz, $text);
+```
+
+If navigate to `http://localhost/` will return:
+
+```
+string(6) "header"
+string(8) "foo data"
+string(8) "bar data"
+string(8) "baz data"
+
+string(4) "home"
+string(8) "foo data"
+string(8) "bar data"
+string(8) "baz data"
+string(13) "Hello, world!"
+
+string(6) "footer"
+string(8) "foo data"
+string(8) "bar data"
+string(8) "baz data"
+```
+
+If navigate to `http://localhost/about` will return:
+
+```
+string(6) "header"
+string(8) "foo data"
+string(8) "bar data"
+string(8) "baz data"
+
+string(5) "about"
+string(8) "foo data"
+string(8) "bar data"
+string(8) "baz data"
+string(9) "About us!"
+
+string(6) "footer"
+string(8) "foo data"
+string(8) "bar data"
+string(8) "baz data"
+```

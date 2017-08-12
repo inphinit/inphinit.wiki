@@ -22,8 +22,8 @@ Criar cache de uma action em um Controller:
 <?php
 namespace Controller;
 
-use Inphinit\View;
 use Inphinit\Cache;
+use Inphinit\Viewing\View;
 
 class MeuController
 {
@@ -48,7 +48,7 @@ Criar cache de um Controller inteiro:
 <?php
 namespace Controller;
 
-use Inphinit\View;
+use Inphinit\Viewing\View;
 
 class MeuController extends \Inphinit\Cache
 {

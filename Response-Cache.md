@@ -22,8 +22,8 @@ Cache a Controller:
 <?php
 namespace Controller;
 
-use Inphinit\View;
 use Inphinit\Cache;
+use Inphinit\Viewing\View;
 
 class MyController
 {
@@ -48,7 +48,7 @@ Cache entire Controller:
 <?php
 namespace Controller;
 
-use Inphinit\View;
+use Inphinit\Viewing\View;
 
 class MyController extends \Inphinit\Cache
 {

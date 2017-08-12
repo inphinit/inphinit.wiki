@@ -1,10 +1,10 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas completamente, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-Para usar primeiro adicione `Inphinit\View` no seu Controller (ou outro script), por exemplo:
+Para usar primeiro adicione `Inphinit\Viewing\View` no seu Controller (ou outro script), por exemplo:
 
 ```php
 <?php
-use Inphinit\View;
+use Inphinit\Viewing\View;
 ```
 
 ## Exemplo simples:
@@ -23,7 +23,7 @@ Você pode definir múltiplas views, exemplo:
 <?php
 namespace Controller;
 
-use Inphinit\View;
+use Inphinit\Viewing\View;
 
 class Foo
 {
@@ -121,3 +121,105 @@ Você pode incluir uma View dentro de outra View usando algo como:
 ```
 
 > Views chamdas por outras Views são renderizados no mesmo tempo que é chamado que a view principal
+
+## Compartilha variáveis nas Views
+
+Para compartilhar dados em todas Views use a função `View::data`, por exemplo:
+
+```php
+<?php
+
+use Inphinit\Viewing\View;
+
+View::data('foo', 1);
+View::data('bar', 2);
+View::data('baz', 3);
+
+Route::set('GET', '/', function () {
+    View::render('header');
+
+    View::render('home', array(
+        'text' => 'Olá, mundo!'
+    ));
+
+    View::render('footer');
+});
+
+Route::set('GET', '/about', function () {
+    View::render('header');
+
+    View::render('home', array(
+        'text' => 'About us!'
+    ));
+
+    View::render('footer');
+});
+```
+
+No `./system/application/View/header.php` adicione isto:
+
+```php
+<?php
+var_dump('header', $foo, $bar, $baz);
+```
+
+No `./system/application/View/footer.php` adicione isto:
+
+```php
+<?php
+var_dump('footer', $foo, $bar, $baz);
+```
+
+No `./system/application/View/home.php` adicione isto:
+
+```php
+<?php
+var_dump('home', $foo, $bar, $baz, $text);
+```
+
+No `./system/application/View/about.php` adicione isto:
+
+```php
+<?php
+var_dump('about', $foo, $bar, $baz, $text);
+```
+
+Quando navegar na url `http://localhost/` irá ser retornado isto:
+
+```
+string(6) "header"
+string(8) "foo data"
+string(8) "bar data"
+string(8) "baz data"
+
+string(4) "home"
+string(8) "foo data"
+string(8) "bar data"
+string(8) "baz data"
+string(13) "Olá, mundo!"
+
+string(6) "footer"
+string(8) "foo data"
+string(8) "bar data"
+string(8) "baz data"
+```
+
+Quando navegar na url `http://localhost/about` irá ser retornado isto:
+
+```
+string(6) "header"
+string(8) "foo data"
+string(8) "bar data"
+string(8) "baz data"
+
+string(5) "about"
+string(8) "foo data"
+string(8) "bar data"
+string(8) "baz data"
+string(11) "Sobre nós!"
+
+string(6) "footer"
+string(8) "foo data"
+string(8) "bar data"
+string(8) "baz data"
+```

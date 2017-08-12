@@ -54,7 +54,7 @@ Name           | Fired
 - Custom page in maintenance mode:
 
   ```php
-  use Inphinit\View;
+  use Inphinit\Viewing\View;
 
   App::on('changestatus', function ($status, $msg) {
       if ($status === 503) {

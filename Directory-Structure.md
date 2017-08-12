@@ -15,10 +15,10 @@ The structure of the folders within the project is something like:
 - index.php contains global constants for setup `start.php`
 - `system` folder contains all application structure
 - `application` folder contains:
-  - `Controller` folder contains your Controllers, for use a View you can call method `Inphinit\View::render(...);`
+  - `Controller` folder contains your Controllers, for use a View you can call method `Inphinit\Viewing\View::render(...);`
   - `Config` folder contains your configuration files, you can use `Inphinit\App::config` for load variables
   - `Model` folder contains your Models, you need use `namespace Model;`. Although the inphinit does not have its own ORM yet it is possible to use other ORMs installing via composer
-  - `View` folder contains your Views, for use a View you can call method `Inphinit\View::render(...);`, for more details see [[Views]]
+  - `View` folder contains your Views, for use a View you can call method `Inphinit\Viewing\View::render(...);`, for more details see [[Views]]
 
 - `boot` folder contains:
    - `importpackages.php` used for import packages from composer
