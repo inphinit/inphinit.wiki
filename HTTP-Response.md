@@ -17,7 +17,7 @@ class Examples
 {
     public function foo()
     {
-        Response::putHeader('X-Custom-Header: foo');
+        Response::putHeader('X-Custom-Header', 'foo');
 
         return 'Foo';
     }
@@ -29,8 +29,8 @@ Putting multiple headers:
 ```php
 public function foo()
 {
-    Response::putHeader('X-Custom-Header: foo');
-    Response::putHeader('Content-Type: text/html; charset=UTF-8');
+    Response::putHeader('X-Custom-Header', 'foo');
+    Response::putHeader('Content-Type', 'text/html; charset=UTF-8');
 
     return 'Foo';
 }
@@ -41,10 +41,10 @@ Remove a header:
 ```php
 public function foo()
 {
-    $header = Response::putHeader('X-Custom-Header: foo');
+    Response::putHeader('X-Custom-Header', 'foo');
 
     if (...condition...) {
-        Response::remove($header);
+        Response::remove('X-Custom-Header');
     }
 
     return 'Foo';
@@ -57,7 +57,7 @@ The headers can be added before or after the views, since both are only executed
 public function foo()
 {
     View::render('myview');
-    Response::putHeader('X-Custom-Header: foo');
+    Response::putHeader('X-Custom-Header', 'foo');
 }
 ```
 
@@ -88,7 +88,7 @@ public function foo()
 For set Content-Type header you can use:
 
 ```php
-Response::putHeader('Content-Type: text/xml');
+Response::putHeader('Content-Type', 'text/xml');
 ```
 
 Or simply:

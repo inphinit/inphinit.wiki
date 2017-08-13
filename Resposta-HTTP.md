@@ -19,7 +19,7 @@ class Examplo
 {
     public function foo()
     {
-        Response::putHeader('X-Custom-Header: foo');
+        Response::putHeader('X-Custom-Header', 'foo');
 
         return 'Foo';
     }
@@ -31,8 +31,8 @@ Adicionando múltiplos cabeçalhos:
 ```php
 public function foo()
 {
-    Response::putHeader('X-Custom-Header: foo');
-    Response::putHeader('Content-type: text/html; charset=UTF-8');
+    Response::putHeader('X-Custom-Header', 'foo');
+    Response::putHeader('Content-type', 'text/html; charset=UTF-8');
 
     return 'Foo';
 }
@@ -43,10 +43,10 @@ Remove um cabeçalho:
 ```php
 public function foo()
 {
-    $header = Response::putHeader('X-Custom-Header: foo');
+    Response::putHeader('X-Custom-Header', 'foo');
 
     if (...condição...) {
-        Response::remove($header);
+        Response::remove('X-Custom-Header');
     }
 
     return 'Foo';
@@ -59,7 +59,7 @@ Os cabeçalhos podem ser adicionados antes ou depois dos Views, já que ambos s�
 public function foo()
 {
     View::render('meuview');
-    Response::putHeader('X-Custom-Header: foo');
+    Response::putHeader('X-Custom-Header', 'foo');
 }
 ```
 
@@ -90,7 +90,7 @@ public function foo()
 Para definir o cabeçalho `Content-Type` você pode usar:
 
 ```php
-Response::putHeader('Content-type: text/xml');
+Response::putHeader('Content-type', 'text/xml');
 ```
 
 Ou simplesmente:
