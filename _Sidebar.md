@@ -1,6 +1,7 @@
 ###### English
 
 * [[Getting Started]]
+* [[About]]
 * [[Performance]]
 * [[Directory Structure]]
 * [[Routing]]
@@ -20,6 +21,7 @@
 
 * [[Instalação]]
   * [[PHP com IIS]]
+* [[Sobre]]
 * [[Estrutura das pastas]]
 * [[Rotas]]
 * [[Usando Controllers]]
