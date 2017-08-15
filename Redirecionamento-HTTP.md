@@ -9,7 +9,7 @@ use Inphinit\Experimental\Redirect;
 
 Se a sua aplicação estiver no "root" do servidor, quando acessar `http://localhost/` irá ser redirecionado para `http://localhost:9000/baz`:
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -23,7 +23,7 @@ Route::set('GET', '/', function() {
 
 Se a sua rota for `/user/` e acessar  `http://localhost/user/`
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -37,7 +37,7 @@ Route::set('GET', '/user/', function() {
 
 Se a sua rota for `/user/` and add prefix `/` irá ser redirecionado para `http://localhost/baz`:
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -51,7 +51,7 @@ Route::set('GET', '/user/', function() {
 
 Se sua aplicação não estiver na "root" do servidor, por exemplo `http://localhost/mysite/`, irá ser redirecionado para `http://localhost/mysite/baz`:
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -65,7 +65,7 @@ Route::set('GET', '/', function() {
 
 Se a sua rota for `/user/` e acessar  `http://localhost/mysite/user/` irá ser redirecionado para `http://localhost/mysite/user/baz`:
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -79,7 +79,7 @@ Route::set('GET', '/user/', function() {
 
 Se acessar `http://localhost/mysite/user` irá ser redirecionado para `http://localhost/mysite/foo`:
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -97,7 +97,7 @@ Route::set('GET', '/user/', function() {
 
 Para parar a aplicação quando redirecionar use o método `Response::only`:
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -115,7 +115,7 @@ Route::set('GET', '/', function() {
 
 Se um controller for definido para uma rota você pode redirecionar usar o método `Redirect::action`, se acessar `http://localhost/redirecionamento` irá ser redirecionado para `http://localhost/foo/bar/baz`:
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -129,7 +129,7 @@ Route::set('GET', '/redirecionamento', function () {
 
 Redireciona para uma rota com regex passando argumentos:
 
-```
+```php
 Route::set('GET, '/user/{:[\w\-]+:}/{:\d+:}', 'MeuControllador:acao');
 
 //se acessar http://localhost/redirecionamento-1

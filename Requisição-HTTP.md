@@ -11,7 +11,7 @@ use Inphinit\Request;
 
 Pegando o caminho relativo/rota
 
-```
+```php
 <?php
 namespace Controller;
 

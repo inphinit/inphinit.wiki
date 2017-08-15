@@ -86,6 +86,6 @@ Ou usando SublimeText ou notepad++ ou outro editor selecione algo como <kbd>File
 
 E procure repetidos:
 
-```
+```xml
 <add name="PHP_via_FastCGI" path="*.php"
 ```

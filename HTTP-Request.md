@@ -9,7 +9,7 @@ use Inphinit\Request;
 
 Getting relative path
 
-```
+```php
 <?php
 namespace Controller;
 

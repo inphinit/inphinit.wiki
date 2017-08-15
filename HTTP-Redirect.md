@@ -9,7 +9,7 @@ use Inphinit\Experimental\Redirect;
 
 If your application is "virtual server" root, when access `http://localhost/` will be redirected to `http://localhost:9000/baz`:
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -23,7 +23,7 @@ Route::set('GET', '/', function() {
 
 If your route is `/user/` and access `http://localhost/user/`
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -37,7 +37,7 @@ Route::set('GET', '/user/', function() {
 
 If your route is `/user/` and add prefix `/` will be redirected to `http://localhost/baz`:
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -51,7 +51,7 @@ Route::set('GET', '/user/', function() {
 
 If your application is **not** root, for example `http://localhost/mysite/` will be redirected to `http://localhost/mysite/baz`:
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -65,7 +65,7 @@ Route::set('GET', '/', function() {
 
 If your route is `/user/` and access `http://localhost/mysite/user/` will be redirected to `http://localhost/mysite/user/baz`:
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -79,7 +79,7 @@ Route::set('GET', '/user/', function() {
 
 If your access `http://localhost/mysite/user` in redirect will be redirected to `http://localhost/mysite/foo`:
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -97,7 +97,7 @@ Route::set('GET', '/user/', function() {
 
 For stop application use `Response::only` method:
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -115,7 +115,7 @@ Route::set('GET', '/', function() {
 
 If a controller is setted to route you can redirect using `Redirect::action` method, for example if access `http://localhost/test-redirect` will be redirected to `http://localhost/foo/bar/baz`:
 
-```
+```php
 <?php
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
@@ -129,7 +129,7 @@ Route::set('GET', '/test-redirect', function () {
 
 Redirect to regex route passing arguments:
 
-```
+```php
 Route::set('GET, '/user/{:[\w\-]+:}/{:\d+:}', 'MyController:action');
 
 //If access http://localhost/test-redirect-1
