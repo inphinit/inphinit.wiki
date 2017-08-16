@@ -123,7 +123,7 @@ use Inphinit\Experimental\Redirect;
 Route::set('GET', '/foo/bar/baz', 'MyController:action');
 
 Route::set('GET', '/test-redirect', function () {
-    Redirect::action('MyController:action'); // Will redirect to http://localhost/
+    Redirect::action('MyController:action'); // Will redirect to http://localhost/foo/bar/baz
 });
 ```
 
