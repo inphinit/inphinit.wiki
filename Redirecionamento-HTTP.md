@@ -123,7 +123,7 @@ use Inphinit\Experimental\Redirect;
 Route::set('GET', '/foo/bar/baz', 'MeuControllador:acao');
 
 Route::set('GET', '/redirecionamento', function () {
-    Redirect::action('MeuControllador:acao'); //irá redirecionar para http://localhost/
+    Redirect::action('MeuControllador:acao'); //irá redirecionar para http://localhost/foo/bar/baz
 });
 ```
 
