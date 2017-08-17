@@ -58,7 +58,7 @@ Controllers usam `.` (ponto) como separador/delimitador do `namespace` e `:` com
 
 > Este recurso é <kbd>Experimental</kbd>
 
-Para usar primeiro adicione [`Inphinit\Experimental\Routing\Group`](http://inphinit.github.io/api/Inphinit/Experimental\Routing/Group.html) no main.php, por exemplo:
+Para usar primeiro adicione [`Inphinit\Experimental\Routing\Group`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Group.html) no main.php, por exemplo:
 
 ```php
 <?php
