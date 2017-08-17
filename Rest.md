@@ -1,4 +1,4 @@
-Rest (Representational State Transfer) is one way of providing interoperability between computer systems on the Internet (wikipedia), you can create an REST using `Route` or can use `Rest` class
+Rest (Representational State Transfer) is one way of providing interoperability between computer systems on the Internet (wikipedia), you can create an REST using [`Route`](http://inphinit.github.io/api/Inphinit/Routing/Route.html) or can use [`Rest`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Rest.html) class.
 
 For use first put this in main.php:
 
