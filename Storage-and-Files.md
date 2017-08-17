@@ -1,4 +1,4 @@
-## File class
+## [Inphinit\File class](http://inphinit.github.io/api/Inphinit/File.html)
 
 This class is a "Helper" for check files
 
@@ -78,7 +78,7 @@ class Examples
 }
 ```
 
-## Storage class
+## [Inphinit\Storage class](http://inphinit.github.io/api/Inphinit/Storage.html)
 
 This class is used for manipulate files and folders in `./system/storage` folder
 
