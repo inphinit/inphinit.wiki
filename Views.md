@@ -13,7 +13,7 @@ A simple example:
 View::render('foo'); //register ./system/application/View/foo.php
 ```
 
-> Note: the Views render after [`App::exec()`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) (see [`./system/boot/start.php`](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php))
+> Note: the Views render after [`App::exec`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) (see [`./system/boot/start.php`](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php))
 
 You can use multiple views, example:
 
@@ -43,7 +43,7 @@ View::forceRender();
 View::render('foo');
 ```
 
-This makes Views are rendered before [`App::exec()`](http://inphinit.github.io/api/Inphinit/App.html#method_exec), use only if necessary.
+This makes Views are rendered before [`App::exec`](http://inphinit.github.io/api/Inphinit/App.html#method_exec), use only if necessary.
 
 ## Passing variables
 

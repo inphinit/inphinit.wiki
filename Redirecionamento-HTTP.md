@@ -95,7 +95,7 @@ Route::set('GET', '/user/', function() {
 
 ## Apenas redirecionar
 
-Para parar a aplicação quando redirecionar use o método `Response::only`:
+Para parar a aplicação quando redirecionar use o método [`Inphinit\Response::only`](http://inphinit.github.io/api/Inphinit/Response.html#method_only):
 
 ```php
 <?php
@@ -113,7 +113,7 @@ Route::set('GET', '/', function() {
 
 ## Redireciona para um Controller
 
-Se um controller for definido para uma rota você pode redirecionar usar o método `Redirect::action`, se acessar `http://localhost/redirecionamento` irá ser redirecionado para `http://localhost/foo/bar/baz`:
+Se um controller for definido para uma rota você pode redirecionar usar o método [`Inphinit\Redirect::action`](http://inphinit.github.io/api/Inphinit/Redirect.html#method_action), se acessar `http://localhost/redirecionamento` irá ser redirecionado para `http://localhost/foo/bar/baz`:
 
 ```php
 <?php

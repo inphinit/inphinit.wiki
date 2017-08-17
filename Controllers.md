@@ -117,7 +117,7 @@ class Examples
 }
 ```
 
-The Views and HTTP headers are performed after [`App::exec()`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) (see [`./system/boot/start.php`](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php)), for use `echo`, `print`, `var_dump`, `print_r` you can use `ready` event, example:
+The Views and HTTP headers are performed after [`App::exec`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) (see [`./system/boot/start.php`](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php)), for use `echo`, `print`, `var_dump`, `print_r` you can use `ready` event, example:
 
 This makes Views are rendered before , use only if necessary.
 

@@ -1,14 +1,9 @@
-O método `Inphinit\Routing\Router::parse` é responsável por fazer o "parse" das expressões como `{:[a-z]+:}` para expressões regulares reais `([a-z]+)`, os métodos que fazem uso disto são:
-
+O método [`Inphinit\Regex::parse`](http://inphinit.github.io/api/Inphinit/Regex.html#method_parse) é responsável por fazer o "parse" das expressões como `{:[a-z]+:}` para expressões regulares reais `([a-z]+)`, os métodos que fazem uso disto são:
 
 - [`Inphinit\Routing\Route::set`](http://inphinit.github.io/api/Inphinit/Routing/Route.html#method_set)
 - [`Inphinit\Experimental\Routing\Group::path`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Group.html#method_path)
 - [`Inphinit\Experimental\Routing\Group::domain`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Group.html#method_domain)
 - [`Inphinit\Experimental\Routing\Rest`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Rest.html) (sempre que houver os métodos `show`, `edit`, `update` e `destroy` dentro do Controller, veja mais detalhes em [[Usando Rest]])
-
-O valor de cada `(...)` gerado é passa para os argumentos do método chamado no Controller ou para o `\Closure` usado no método `Inphinit\Experimental\Routing\Group::then`
-
-Não é necessário usar `^` no começo e `$` no fim, pois ambos são adicionados automaticamente nos métodos citados, eles só não são adicionados se você usar `Inphinit\Routing\Router::parse` por conta própria
 
 ### Exemplos de uso
 

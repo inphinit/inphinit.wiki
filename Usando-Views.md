@@ -15,7 +15,7 @@ Um simples exemplo:
 View::render('foo'); //registra o ./system/application/View/foo.php
 ```
 
-> Note: as Views são renderizadas após o [`App::exec()`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) ser executado (veja [`./system/boot/start.php`](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php))
+> Note: as Views são renderizadas após o [`App::exec`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) ser executado (veja [`./system/boot/start.php`](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php))
 
 Você pode definir múltiplas views, exemplo:
 
@@ -45,7 +45,7 @@ View::forceRender();
 View::render('foo');
 ```
 
-Isto faz as Views são renderizados antes do `App::exec();`, use somente se necessário.
+Isto faz as Views são renderizados antes do [`App::exec`](http://inphinit.github.io/api/Inphinit/App.html#method_exec), use somente se necessário.
 
 ## Passando as variáveis
 

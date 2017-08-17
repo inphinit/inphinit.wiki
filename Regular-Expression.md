@@ -1,13 +1,9 @@
-The `Inphinit\Routing\Router::parse` method is responsible for parse the expressions like `{:[a-z]+:}` to regular expressions like `([a-z]+)`, methods use this are:
+The [`Inphinit\Regex::parse`](http://inphinit.github.io/api/Inphinit/Regex.html#method_parse) method is responsible for parse the expressions like `{:[a-z]+:}` to regular expressions like `([a-z]+)`, methods use this are:
 
 - [`Inphinit\Routing\Route::set`](http://inphinit.github.io/api/Inphinit/Routing/Route.html#method_set)
 - [`Inphinit\Experimental\Routing\Group::path`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Group.html#method_path)
 - [`Inphinit\Experimental\Routing\Group::domain`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Group.html#method_domain)
 - [`Inphinit\Experimental\Routing\Rest`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Rest.html) (whenever there are methods: `show`, `edit`, `update` e `destroy` in your Controller, see more details in [[Rest]])
-
-The value of each `(...)` generated is passed to the method arguments called in the Controller or to `\Closure` used in `Inphinit\Experimental\Routing\Group::then`.
-
-> **Note:** `^` is not necessary at the string beginning and `$` is not necessary at the string end, Routes classes add this automatically, other than using `Inphinit\Routing\Router::parse` on its own.
 
 ### Usage example
 

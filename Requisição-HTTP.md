@@ -162,7 +162,7 @@ Request::get('foo');
 
 ## Usando $_POST
 
-É semelhante ao `Inphinit\Request::get`, mas retorna os valores de `$_POST`
+É semelhante ao [`Inphinit\Inphinit\Request::get`](http://inphinit.github.io/api/Inphinit/Request.html#method_get), mas retorna os valores de `$_POST`
 
 ```php
 var_dump(Request::post('foo')); //O mesmo que $_POST['foo']
@@ -177,7 +177,7 @@ Request::post('bar', 'valor alternativo');
 
 ## Usando $_COOKIE
 
-É semelhante ao `Inphinit\Request::get` e ao `Inphinit\Request::post`, mas retorna os valores de `$_COOKIE`
+É semelhante ao [`Inphinit\Inphinit\Request::get`](http://inphinit.github.io/api/Inphinit/Request.html#method_get) e ao [`Inphinit\Inphinit\Request::post`](http://inphinit.github.io/api/Inphinit/Request.html#method_post), mas retorna os valores de `$_COOKIE`
 
 ```php
 var_dump(Request::cookie('foo')); //O mesmo que $_COOKIE['foo']

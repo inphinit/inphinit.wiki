@@ -95,7 +95,7 @@ Route::set('GET', '/user/', function() {
 
 ## Only redirect
 
-For stop application use `Response::only` method:
+For stop application use [`Inphinit\Response::only`](http://inphinit.github.io/api/Inphinit/Response.html#method_only) method:
 
 ```php
 <?php
@@ -113,7 +113,7 @@ Route::set('GET', '/', function() {
 
 ## Redirect to Controller
 
-If a controller is setted to route you can redirect using `Redirect::action` method, for example if access `http://localhost/test-redirect` will be redirected to `http://localhost/foo/bar/baz`:
+If a controller is setted to route you can redirect using [`Inphinit\Redirect::action`](http://inphinit.github.io/api/Inphinit/Redirect.html#method_action) method, for example if access `http://localhost/test-redirect` will be redirected to `http://localhost/foo/bar/baz`:
 
 ```php
 <?php

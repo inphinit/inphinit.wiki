@@ -53,7 +53,7 @@ public function foo()
 }
 ```
 
-Os cabeçalhos podem ser adicionados antes ou depois dos Views, já que ambos são apenas executado após o `App::exec();` ser chamado (veja `boot/start.php`), exemplo:
+Os cabeçalhos podem ser adicionados antes ou depois dos Views, já que ambos são apenas executado após o [`App::exec`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) ser chamado (veja `boot/start.php`), exemplo:
 
 ```php
 public function foo()
@@ -167,7 +167,7 @@ No primeiro parâmetro você pode definir o nome que o arquivo vai receber no do
 
 ## Trocando o código de status do HTTP
 
-Você pode trocar usando o método `Response::status`, por exemplo *403 Forbidden*:
+Você pode trocar usando o método [`Inphinit\Response::status`](http://inphinit.github.io/api/Inphinit/Response.html#method_status), por exemplo *403 Forbidden*:
 
 ```php
 Response::status(403);

@@ -51,7 +51,7 @@ public function foo()
 }
 ```
 
-The headers can be added before or after the views, since both are only executed after the `App::exec();` is called (see `boot/start.php`), example:
+The headers can be added before or after the views, since both are only executed after the [`App::exec`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) is called (see [`./system/boot/start.php`](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php)), example:
 
 ```php
 public function foo()
@@ -165,7 +165,7 @@ In the first parameter you must define the name that you want the file to receiv
 
 ## Changing HTTP status code
 
-You can change using `Response::status` method:
+You can change using [`Inphinit\Response::status`](http://inphinit.github.io/api/Inphinit/Response.html#method_status) method:
 
 ```php
 Response::status(403);

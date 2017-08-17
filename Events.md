@@ -23,13 +23,13 @@ App::trigger('foobar');
 
 Name           | Fired
 ---            | ---
-`init`         |  When the `App::exec` is called (see [start.php](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php)), it just does not run if there is an exception in `main.php` or` dev.php`
-`changestatus` | The same as the event `init` and also when use `App::stop` or `Response::status` (see details is [[HTTP Response|HTTP Response#changing-http-status-code]])
+`init`         |  When the [`App::exec`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) is called (see [start.php](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php)), it just does not run if there is an exception in `main.php` or` dev.php`
+`changestatus` | The same as the event `init` and also when use [`App::stop`](http://inphinit.github.io/api/Inphinit/App.html#method_stop) or [`Response::status`](http://inphinit.github.io/api/Inphinit/Response.html#method_status) (see details is [[HTTP Response|HTTP Response#changing-http-status-code]])
 `maintenance`  | When in maintenance mode
 `ready`        | After the Controller has been executed without errors
-`finish`       | When `App::exec` is finished
+`finish`       | When [`App::exec`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) is finished
 `error`        | When any error or exception occurs
-`terminate`    | Whe script execution finishes or `exit()`, `die('')`, `App::stop` are called
+`terminate`    | Whe script execution finishes or `exit()`, `die('')`, [`App::stop`](http://inphinit.github.io/api/Inphinit/App.html#method_stop) are called
 
 ## Examples using Events
 
