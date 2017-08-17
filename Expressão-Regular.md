@@ -1,9 +1,10 @@
 O método `Inphinit\Routing\Router::parse` é responsável por fazer o "parse" das expressões como `{:[a-z]+:}` para expressões regulares reais `([a-z]+)`, os métodos que fazem uso disto são:
 
-- `Inphinit\Routing\Router::set`
-- `Inphinit\Experimental\Routing\Group::path`
-- `Inphinit\Experimental\Routing\Group::domain`
-- `Inphinit\Experimental\Routing\Rest` (sempre que houver os métodos `show`, `edit`, `update` e `destroy` dentro do Controller, veja mais detalhes em [[Usando Rest]])
+
+- [`Inphinit\Routing\Route::set`](http://inphinit.github.io/api/Inphinit/Routing/Route.html#method_set)
+- [`Inphinit\Experimental\Routing\Group::path`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Group.html#method_path)
+- [`Inphinit\Experimental\Routing\Group::domain`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Group.html#method_domain)
+- [`Inphinit\Experimental\Routing\Rest`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Rest.html) (sempre que houver os métodos `show`, `edit`, `update` e `destroy` dentro do Controller, veja mais detalhes em [[Usando Rest]])
 
 O valor de cada `(...)` gerado é passa para os argumentos do método chamado no Controller ou para o `\Closure` usado no método `Inphinit\Experimental\Routing\Group::then`
 

@@ -58,7 +58,7 @@ See more details in [[Controllers]]
 
 > This feature is <kbd>Experimental</kbd>
 
-For use first put `Inphinit\Experimental\Routing\Group` in main.php, like this:
+For use first put [`Inphinit\Experimental\Routing\Group`](http://inphinit.github.io/api/Inphinit/Experimental\Routing/Group.html) in main.php, like this:
 
 ```php
 <?php
@@ -146,7 +146,7 @@ Quick::create('Baz.Bar.MyClass')->prepare();
 
 > This feature is <kbd>Experimental</kbd>
 
-For use first put `Inphinit\Experimental\Routing\Quick` in main.php, like this:
+For use first put [`Inphinit\Experimental\Routing\Quick`](http://inphinit.github.io/api/Inphinit/Experimental\Routing/Quick.html) in main.php, like this:
 
 ```php
 <?php
@@ -155,7 +155,7 @@ use Inphinit\Routing\Route;
 use Inphinit\Experimental\Routing\Quick;
 ```
 
-You can define methods in a Controller for create routes using `Inphinit\Experimental\Quick`, for example:
+You can define methods in a Controller for create routes using [`Inphinit\Experimental\Quick`](http://inphinit.github.io/api/Inphinit/Experimental/Quick.html), for example:
 
 ```php
 public function getIndex();  //Navigate using GET to http://example/

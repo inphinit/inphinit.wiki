@@ -7,11 +7,11 @@ This class is a "Helper" for check files
 Checking case-sensitive if file exists (for improve portability from Windows to Unix-like), for
 
 ```php
-File::existsCaseSensitive(INPHINIT_PATH . 'main.php'); //Return true
-File::existsCaseSensitive(INPHINIT_PATH . 'MAIN.php'); //Return false
-File::existsCaseSensitive(INPHINIT_PATH . 'Main.php'); //Return false
-File::existsCaseSensitive(INPHINIT_PATH . 'main.PHP'); //Return false
-File::existsCaseSensitive(INPHINIT_PATH . 'MAIN.PHP'); //Return false
+File::exists(INPHINIT_PATH . 'main.php'); //Return true
+File::exists(INPHINIT_PATH . 'MAIN.php'); //Return false
+File::exists(INPHINIT_PATH . 'Main.php'); //Return false
+File::exists(INPHINIT_PATH . 'main.PHP'); //Return false
+File::exists(INPHINIT_PATH . 'MAIN.PHP'); //Return false
 ```
 
 Using `file_exists` in Windows:
@@ -57,7 +57,7 @@ File::output('bigfile.iso');
 File::output('bigfile.iso', 102400, 5000);
 ```
 
-Using `\Inphinit\Response::download`, example:
+Using [`\Inphinit\Response::download`](http://inphinit.github.io/api/Inphinit/Response.html#method_download), example:
 
 ```php
 <?php

@@ -1,6 +1,6 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas completamente, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-## Classe File
+## Classe Inphinit\File
 
 Está classe contém algumas funções para "ajudar" a verificar os arquivos
 
@@ -9,11 +9,11 @@ Está classe contém algumas funções para "ajudar" a verificar os arquivos
 Verificar usando case-sensitive se o arquivo existe (isto ajuda a portar o seu projeto de Windows para sistemas Unix-like), exemplo no Windows:
 
 ```php
-File::existsCaseSensitive(INPHINIT_PATH . 'main.php'); //Retorna true
-File::existsCaseSensitive(INPHINIT_PATH . 'MAIN.php'); //Retorna false
-File::existsCaseSensitive(INPHINIT_PATH . 'Main.php'); //Retorna false
-File::existsCaseSensitive(INPHINIT_PATH . 'main.PHP'); //Retorna false
-File::existsCaseSensitive(INPHINIT_PATH . 'MAIN.PHP'); //Retorna false
+File::exists(INPHINIT_PATH . 'main.php'); //Retorna true
+File::exists(INPHINIT_PATH . 'MAIN.php'); //Retorna false
+File::exists(INPHINIT_PATH . 'Main.php'); //Retorna false
+File::exists(INPHINIT_PATH . 'main.PHP'); //Retorna false
+File::exists(INPHINIT_PATH . 'MAIN.PHP'); //Retorna false
 ```
 
 Usando `file_exists` no Windows:
@@ -59,7 +59,7 @@ File::output('bigfile.iso');
 File::output('bigfile.iso', 102400, 5000);
 ```
 
-Usando `\Inphinit\Response::download`, exemplo:
+Usando [`\Inphinit\Response::download`](http://inphinit.github.io/api/Inphinit/Response.html#method_download), exemplo:
 
 ```php
 <?php

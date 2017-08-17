@@ -1,4 +1,4 @@
-For use first put `Inphinit\Request` in your file, like this:
+For use first put [`Inphinit\Request`](http://inphinit.github.io/api/Inphinit/Request.html) in your file, like this:
 
 ```php
 <?php

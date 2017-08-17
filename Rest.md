@@ -1,6 +1,6 @@
 Rest (Representational State Transfer) is one way of providing interoperability between computer systems on the Internet (wikipedia), you can create an REST using `Route` or can use `Rest` class
 
-For use first put `Inphinit\Experimental\Routing\Rest` in main.php, like this:
+For use first put this in main.php:
 
 ```php
 <?php
@@ -50,7 +50,7 @@ GET       | `/{:[^/]+:}/edit` | `public function edit($name)`
 PUT/PATCH | `/{:[^/]+:}`      | `public function update($name)`
 DELETE    | `/{:[^/]+:}`      | `public function destrory($name)`
 
-For create a sub-path you can use `Group` class, example:
+For create a sub-path you can use [`Group`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Group.html) class, example:
 
 ```php
 <?php
@@ -62,7 +62,7 @@ Group::create()->path('/api/')->then(function() {
 });
 ```
 
-Each method in Group will generate the following routes:
+Each method in group will generate the following routes:
 
 Verb      | Route path          | Controller method
 ---       | ---                 | ---

@@ -1,4 +1,4 @@
-Para usar primeiro adicione `Inphinit\Experimental\Redirect` no seu arquivo, algo como isto:
+Para usar primeiro adicione [`Inphinit\Experimental\Redirect`](http://inphinit.github.io/api/Inphinit/Experimental/Redirect.html) no seu arquivo, algo como isto:
 
 ```php
 <?php

@@ -1,6 +1,6 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-Para usar primeiro adicione `Inphinit\Request` no seu arquivo, por exemplo:
+Para usar primeiro adicione [`Inphinit\Request`](http://inphinit.github.io/api/Inphinit/Request.html) no seu arquivo, por exemplo:
 
 ```php
 <?php

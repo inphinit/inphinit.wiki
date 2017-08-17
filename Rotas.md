@@ -58,7 +58,7 @@ Controllers usam `.` (ponto) como separador/delimitador do `namespace` e `:` com
 
 > Este recurso é <kbd>Experimental</kbd>
 
-Para usar primeiro adicione `Inphinit\Experimental\Routing\Group` no main.php, por exemplo:
+Para usar primeiro adicione [`Inphinit\Experimental\Routing\Group`](http://inphinit.github.io/api/Inphinit/Experimental\Routing/Group.html) no main.php, por exemplo:
 
 ```php
 <?php
@@ -146,7 +146,7 @@ Quick::create('Baz.Bar.MyClass')->prepare();
 
 > Este recurso é <kbd>Experimental</kbd>
 
-Para usar primeiro adicione `Inphinit\Experimental\Routing\Quick` no main.php, por exemplo:
+Para usar primeiro adicione [`Inphinit\Experimental\Routing\Quick`](http://inphinit.github.io/api/Inphinit/Experimental\Routing/Quick.html) no main.php, por exemplo:
 
 ```php
 <?php
@@ -155,7 +155,7 @@ use Inphinit\Routing\Route;
 use Inphinit\Experimental\Routing\Quick;
 ```
 
-Você pode definir o métodos Controller para criar as rotas com `Inphinit\Experimental\Quick` assim:
+Você pode definir o métodos Controller para criar as rotas com [`Inphinit\Experimental\Quick`](http://inphinit.github.io/api/Inphinit/Experimental/Quick.html) assim:
 
 ```php
 public function getIndex();  //Acesse http://example/ usando GET

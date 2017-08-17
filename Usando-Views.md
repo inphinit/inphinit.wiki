@@ -1,6 +1,6 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas completamente, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-Para usar primeiro adicione `Inphinit\Viewing\View` no seu Controller (ou outro script), por exemplo:
+Para usar primeiro adicione [`Inphinit\Viewing\View`](http://inphinit.github.io/api/Inphinit/Viewing/View.html) no seu Controller (ou outro script), por exemplo:
 
 ```php
 <?php
@@ -15,7 +15,7 @@ Um simples exemplo:
 View::render('foo'); //registra o ./system/application/View/foo.php
 ```
 
-> Note: as Views são renderizadas após o `App::exec();` ser executado (veja `./system/boot/start.php`)
+> Note: as Views são renderizadas após o [`App::exec()`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) ser executado (veja [`./system/boot/start.php`](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php))
 
 Você pode definir múltiplas views, exemplo:
 
@@ -38,7 +38,7 @@ class Foo
 
 ## Força a renderização
 
-Você pode usar `View::forceRender()` antes se você precisar forçar renderizar as Views, exemplo:
+Você pode usar [`View::forceRender()`](http://inphinit.github.io/api/Inphinit/View.html#method_forceRender) antes se você precisar forçar renderizar as Views, exemplo:
 
 ```php
 View::forceRender();
@@ -124,7 +124,7 @@ Você pode incluir uma View dentro de outra View usando algo como:
 
 ## Compartilha variáveis nas Views
 
-Para compartilhar dados em todas Views use a função `View::data`, por exemplo:
+Para compartilhar dados em todas Views use a função [`View::data($key, $value)`](http://inphinit.github.io/api/Inphinit/View.html#method_data), por exemplo:
 
 ```php
 <?php

@@ -1,4 +1,4 @@
-For use first put `Inphinit\Viewing\View` in your controller (or other script), like this:
+For use first put [`Inphinit\Viewing\View`](http://inphinit.github.io/api/Inphinit/Viewing/View.html) in your controller (or other script), like this:
 
 ```php
 <?php
@@ -13,7 +13,7 @@ A simple example:
 View::render('foo'); //register ./system/application/View/foo.php
 ```
 
-> Note: the Views render after `App::exec();` (see `./system/boot/start.php`)
+> Note: the Views render after [`App::exec()`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) (see [`./system/boot/start.php`](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php))
 
 You can use multiple views, example:
 
@@ -36,14 +36,14 @@ class Foo
 
 ## Force render
 
-You can use `View::forceRender()` before if needs force render Views, example:
+You can use [`View::forceRender()`](http://inphinit.github.io/api/Inphinit/View.html#method_forceRender) before if needs force render Views, example:
 
 ```php
 View::forceRender();
 View::render('foo');
 ```
 
-This makes Views are rendered before `App::exec();`, use only if necessary.
+This makes Views are rendered before [`App::exec()`](http://inphinit.github.io/api/Inphinit/App.html#method_exec), use only if necessary.
 
 ## Passing variables
 
@@ -122,7 +122,7 @@ You can include View inside another View using like this:
 
 ## Share data in Views
 
-For share data in all Views use `View::data` function, for example:
+For share data in all Views use [`View::data($key, $value)`](http://inphinit.github.io/api/Inphinit/View.html#method_data) function, for example:
 
 ```php
 <?php

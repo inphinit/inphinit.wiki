@@ -1,4 +1,4 @@
-For use first put `Inphinit\Response` in your file, like this:
+For use first put [`Inphinit\Response`](http://inphinit.github.io/api/Inphinit/Response.html) in your file, like this:
 
 ```php
 <?php
@@ -171,7 +171,7 @@ You can change using `Response::status` method:
 Response::status(403);
 ```
 
-You can use `\Inphinit\App::stop` method example:
+You can use [`\Inphinit\App::stop`](http://inphinit.github.io/api/Inphinit/App.html#method_stop) method example:
 
 ```php
 <?php

@@ -1,6 +1,6 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-Para usar primeiro adicione `Inphinit\App` in main.php or Controller, Model, etc, por exemplo:
+Para usar primeiro adicione [`Inphinit\App`](http://inphinit.github.io/api/Inphinit/App.html) in main.php or Controller, Model, etc, por exemplo:
 
 ```php
 <?php

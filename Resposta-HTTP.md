@@ -1,6 +1,6 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-Para usar primeiro adicione `Inphinit\Response` no seu arquivo, por exemplo:
+Para usar primeiro adicione [`Inphinit\Response`](http://inphinit.github.io/api/Inphinit/Response.html) no seu arquivo, por exemplo:
 
 ```php
 <?php
@@ -173,7 +173,7 @@ Você pode trocar usando o método `Response::status`, por exemplo *403 Forbidde
 Response::status(403);
 ```
 
-Quando você usa o método `\Inphinit\App::stop`, por exemplo:
+Quando você usa o método [`\Inphinit\App::stop`](http://inphinit.github.io/api/Inphinit/App.html#method_stop), por exemplo:
 
 ```php
 <?php

@@ -1,4 +1,4 @@
-For use first put `Inphinit\App` in your file (main.php, controller, model, etc), like this:
+For use first put [`Inphinit\App`](http://inphinit.github.io/api/Inphinit/App.html) in your file (main.php, controller, model, etc), like this:
 
 ```php
 <?php

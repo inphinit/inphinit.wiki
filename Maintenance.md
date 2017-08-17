@@ -10,9 +10,9 @@ This will disable the routes and the `ready` event (see [[Events]])
 
 ## Using Maintenace class
 
-For facilitate you can create a Route and use `Inphinit\Experimental\Maintenance` class
+For facilitate you can create a Route and use [`Inphinit\Experimental\Maintenance`](http://inphinit.github.io/api/Inphinit/Experimental/Maintenance.html) class
 
-> The `Inphinit\Experimental\Maintenance` class is <kbd>Experimental</kbd>, but the maintenance mode is not experimental.
+> The [`Inphinit\Experimental\Maintenance`](http://inphinit.github.io/api/Inphinit/Experimental/Maintenance.html) class is <kbd>Experimental</kbd>, but the maintenance mode is not experimental.
 
 Usage:
 

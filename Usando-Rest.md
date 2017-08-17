@@ -1,4 +1,4 @@
-Você pode criar um REST usando `Route` ou usar a classe `Rest` no main.php, por exemplo:
+Você pode criar um REST usando [`Route`](http://inphinit.github.io/api/Inphinit/Routing/Route.html) ou usar a classe [`Rest`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Rest.html) no main.php, por exemplo:
 
 ```php
 <?php
@@ -48,7 +48,7 @@ GET       | `/{:[^/]+:}/edit` | `public function edit($name)`
 PUT/PATCH | `/{:[^/]+:}`      | `public function update($name)`
 DELETE    | `/{:[^/]+:}`      | `public function destrory($name)`
 
-Para criar uma sub-caminho você pode usar o `Group`:
+Para criar uma sub-caminho você pode usar o [`Group`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Group.html):
 
 ```php
 <?php
