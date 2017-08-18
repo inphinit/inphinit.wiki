@@ -1,5 +1,3 @@
-> **Nota:** Algumas páginas ainda não puderam ser traduzidas completamente, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
-
 Para usar primeiro adicione [`Inphinit\Viewing\View`](http://inphinit.github.io/api/Inphinit/Viewing/View.html) no seu Controller (ou outro script), por exemplo:
 
 ```php

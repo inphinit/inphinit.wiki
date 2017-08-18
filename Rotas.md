@@ -146,7 +146,7 @@ Quick::create('Baz.Bar.MyClass')->prepare();
 
 > Este recurso é <kbd>Experimental</kbd>
 
-Para usar primeiro adicione [`Inphinit\Experimental\Routing\Quick`](http://inphinit.github.io/api/Inphinit/Experimental\Routing/Quick.html) no main.php, por exemplo:
+Para usar primeiro adicione [`Inphinit\Experimental\Routing\Quick`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Quick.html) no main.php, por exemplo:
 
 ```php
 <?php
