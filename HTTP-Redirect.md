@@ -113,7 +113,7 @@ Route::set('GET', '/', function() {
 
 ## Redirect to Controller
 
-If a controller is setted to route you can redirect using [`Inphinit\Redirect::action`](http://inphinit.github.io/api/Inphinit/Redirect.html#method_action) method, for example if access `http://localhost/test-redirect` will be redirected to `http://localhost/foo/bar/baz`:
+If a controller is setted to route you can redirect using [`Inphinit\Experimental\Redirect::only`](http://inphinit.github.io/api/Inphinit/Experimental/Redirect.html#method_only) method, for example if access `http://localhost/test-redirect` will be redirected to `http://localhost/foo/bar/baz`:
 
 ```php
 <?php
