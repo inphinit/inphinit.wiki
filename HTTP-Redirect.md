@@ -95,7 +95,7 @@ Route::set('GET', '/user/', function() {
 
 ## Only redirect
 
-For stop application use [`Inphinit\Response::only`](http://inphinit.github.io/api/Inphinit/Response.html#method_only) method:
+For stop application use [`Inphinit\Experimental\Redirect::only`](http://inphinit.github.io/api/Inphinit/Experimental/Redirect.html#method_only) method:
 
 ```php
 <?php
