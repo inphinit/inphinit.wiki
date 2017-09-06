@@ -49,7 +49,7 @@ print_r($doc->toJson());
 As funções [`toArray`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#method_toArray) e [`toJson`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#method_toJson) possuem 3 constantes:
 
 - `Dom::SIMPLE`, esta é padrão com a função `toArray`, ele adiciona tags normais e tags com namespace para o array ou json
-- `Dom::MINIMAL`, esta é padrão com a função `toArray`, ele adiciona apenas tags normais o array ou json
+- `Dom::MINIMAL`, esta é padrão com a função `toJson`, ele adiciona apenas tags normais o array ou json
 - `Dom::COMPLETE`, esta constante adicionar tags normais, tags com namespace e atributos para o array ou json
 
 Usando `Dom::SIMPLE`:
