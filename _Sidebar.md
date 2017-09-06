@@ -17,6 +17,7 @@
 * [[Maintenance]]
 * [[Regular Expression]]
 * [[Response Cache]]
+* [[DOM, XML, HTML, JSON and Arrays]]
 
 ###### Português
 
@@ -37,3 +38,4 @@
 * [[Manutenção]]
 * [[Expressão Regular]]
 * [[Cache Resposta]]
+* [[DOM, XML, HTML, JSON e Arrays]]

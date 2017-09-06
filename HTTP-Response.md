@@ -133,7 +133,7 @@ class Examples
 namespace Controller;
 
 use Inphinit\Response;
-use Inphinit\Experimental\Xml;
+use Inphinit\Experimental\Dom;
 
 class Examples
 {
@@ -142,11 +142,13 @@ class Examples
         Response::type('text/xml');
 
         $myarray = array(
-            'id' => 1,
-            'foo' => 'bar'
+            'root' => array(
+                'id' => 1,
+                'foo' => 'bar'
+            )
         );
 
-        $xml = new Xml('root');
+        $xml = new Dom;
         $xml->fromArray($myarray);
         return $xml;
     }
@@ -171,7 +173,7 @@ You can change using [`Inphinit\Response::status`](http://inphinit.github.io/api
 Response::status(403);
 ```
 
-You can use [`\Inphinit\App::stop`](http://inphinit.github.io/api/Inphinit/App.html#method_stop) method example:
+You can use [`Inphinit\App::stop`](http://inphinit.github.io/api/Inphinit/App.html#method_stop) method example:
 
 ```php
 <?php
