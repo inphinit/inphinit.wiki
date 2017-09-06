@@ -4,7 +4,7 @@ It's possible to convert Xml to array or Json, just add the [`Inphinit\Experimen
 
 ## Convert Xml to array:
 
-For convert DOM to Array use [`Inphinit\Experimental\Dom::toArray`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#toArray) method:
+For convert DOM to Array use [`Inphinit\Experimental\Dom::toArray`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#method_toArray) method:
 
 ```php
 <?php
@@ -35,7 +35,7 @@ Array
 
 ## Convert Xml to Json
 
-For convert DOM to Json format use [`Inphinit\Experimental\Dom::toJson`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#toJson) method:
+For convert DOM to Json format use [`Inphinit\Experimental\Dom::toJson`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#method_toJson) method:
 
 ```php
 $doc = new Dom;
@@ -46,7 +46,7 @@ print_r($doc->toJson());
 
 ## Constants
 
-The [`toArray`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#toArray) and [`toJson`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#toJson) functions have 3 constants:
+The [`toArray`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#method_toArray) and [`toJson`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#method_toJson) functions have 3 constants:
 
 - `Dom::SIMPLE`, this is default in `toArray` function, convert normal tags and namespaced tags to Array or Json
 - `Dom::MINIMAL`, this is default in `toJson` function, convert only normal tags to Array or Json and skip other tags
@@ -137,7 +137,7 @@ Array
 
 ## Saving DOM to file
 
-The [`Inphinit\Experimental\Dom::save`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#save) function have 3 constants:
+The [`Inphinit\Experimental\Dom::save`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#method_save) function have 3 constants:
 
 - `Dom::XML` this is default value in `save` function, convert object to XML and save in a file
 - `Dom::HTML` convert object to HTML and save in a file
