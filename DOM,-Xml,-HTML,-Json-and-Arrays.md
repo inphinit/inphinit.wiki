@@ -33,7 +33,7 @@ Array
 )
 ```
 
-## Convert Xml for Json
+## Convert Xml to Json
 
 For convert DOM to Json format use [`Inphinit\Experimental\Dom::toJson`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#toJson) method:
 
