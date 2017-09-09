@@ -29,7 +29,7 @@ Name           | Fired
 `ready`        | After the Controller has been executed without errors
 `finish`       | When [`App::exec`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) is finished
 `error`        | When any error or exception occurs
-`terminate`    | Whe script execution finishes or `exit()`, `die('')`, [`App::stop`](http://inphinit.github.io/api/Inphinit/App.html#method_stop) are called
+`terminate`    | When script execution finishes or `exit()`, `die('')`, [`App::stop`](http://inphinit.github.io/api/Inphinit/App.html#method_stop) are called
 
 ## Examples using Events
 
