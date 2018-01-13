@@ -57,7 +57,7 @@ For create a sub-path you can use [`Group`](http://inphinit.github.io/api/Inphin
 use Inphinit\Experimental\Routing\Rest;
 use Inphinit\Experimental\Routing\Group;
 
-Group::create()->path('/api/')->then(function() {
+Group::create()->path('/api/')->then(function () {
     Rest::create('MyRest');
 });
 ```

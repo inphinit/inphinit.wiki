@@ -14,7 +14,7 @@ If your application is "virtual server" root, when access `http://localhost/` wi
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
 
-Route::set('GET', '/', function() {
+Route::set('GET', '/', function () {
     Redirect::to('baz'); //Will redirect to http://localhost/baz
 
     return 'Hello, world'; //will processed
@@ -28,7 +28,7 @@ If your route is `/user/` and access `http://localhost/user/`
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
 
-Route::set('GET', '/user/', function() {
+Route::set('GET', '/user/', function () {
     Redirect::to('baz'); //Will redirect to http://localhost/user/baz
 
     return 'Hello, world'; //will processed
@@ -42,7 +42,7 @@ If your route is `/user/` and add prefix `/` will be redirected to `http://local
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
 
-Route::set('GET', '/user/', function() {
+Route::set('GET', '/user/', function () {
     Redirect::to('/baz'); //Will redirect to http://localhost/baz
 
     return 'Hello, world'; //will processed
@@ -56,7 +56,7 @@ If your application is **not** root, for example `http://localhost/mysite/` will
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
 
-Route::set('GET', '/', function() {
+Route::set('GET', '/', function () {
     Redirect::to('baz'); //Will redirect to http://localhost/mysite/baz
 
     return 'Hello, world'; //will processed
@@ -70,7 +70,7 @@ If your route is `/user/` and access `http://localhost/mysite/user/` will be red
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
 
-Route::set('GET', '/user/', function() {
+Route::set('GET', '/user/', function () {
     Redirect::to('baz'); //Will redirect to http://localhost/mysite/user/baz
 
     return 'Hello, world'; //will processed
@@ -84,7 +84,7 @@ If your access `http://localhost/mysite/user` in redirect will be redirected to 
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
 
-Route::set('GET', '/user/', function() {
+Route::set('GET', '/user/', function () {
     Redirect::to('/foo'); //Will be redirect to http://localhost/mysite/foo
 
     return 'Hello, world'; //will be processed
@@ -102,7 +102,7 @@ For stop application use [`Inphinit\Experimental\Redirect::only`](http://inphini
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
 
-Route::set('GET', '/', function() {
+Route::set('GET', '/', function () {
     Redirect::only('baz'); //Will be redirect to http://localhost/baz
 
     custom_function(); //Will NOT be processed
@@ -113,7 +113,7 @@ Route::set('GET', '/', function() {
 
 ## Redirect to Controller
 
-If a controller is setted to route you can redirect using [`Inphinit\Experimental\Redirect::only`](http://inphinit.github.io/api/Inphinit/Experimental/Redirect.html#method_only) method, for example if access `http://localhost/test-redirect` will be redirected to `http://localhost/foo/bar/baz`:
+If a controller is setted to route you can redirect using [`Inphinit\Experimental\Redirect::action`](http://inphinit.github.io/api/Inphinit/Experimental/Redirect.html#method_action) method, for example if access `http://localhost/test-redirect` will be redirected to `http://localhost/foo/bar/baz`:
 
 ```php
 <?php

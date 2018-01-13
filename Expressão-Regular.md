@@ -54,7 +54,7 @@ Você pode obter o resultado correspondente (match) através do método do Contr
 No método `then` também é possível obter estes resultados da expressão regular, por exemplo um sub-domínio:
 
 ```php
-Group::create()->domain('{:[a-z0-9]+:}.exemplo.com')->then(function($subdominio) {
+Group::create()->domain('{:[a-z0-9]+:}.exemplo.com')->then(function ($subdominio) {
     var_dump($subdominio);
 });
 ```
@@ -64,7 +64,7 @@ Group::create()->domain('{:[a-z0-9]+:}.exemplo.com')->then(function($subdominio)
 ```php
 Group::create()
           ->path('/{:[a-z0-9]+:}/')
-          ->then(function($a) { //Esse argumento/variável será indefinido
+          ->then(function ($a) { //Esse argumento/variável será indefinido
 
           });
 ```
@@ -78,7 +78,7 @@ use Inphinit\Experimental\Routing\Group;
 
 Group::create()
           ->path('/usuario/{:[a-z0-9]+:}/')
-          ->then(function() {
+          ->then(function () {
               Route::set('ANY', '/', 'Usuario:index');
               Route::set('ANY', '/sobre', 'Usuario:sobre');
               Route::set('ANY', '/perfil', 'Usuario:perfil');

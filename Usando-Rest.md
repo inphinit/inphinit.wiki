@@ -55,7 +55,7 @@ Para criar uma sub-caminho você pode usar o [`Group`](http://inphinit.github.io
 use Inphinit\Experimental\Routing\Rest;
 use Inphinit\Experimental\Routing\Group;
 
-Group::create()->path('/api/')->then(function() {
+Group::create()->path('/api/')->then(function () {
     Rest::create('MeuRest');
 });
 ```

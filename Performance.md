@@ -10,7 +10,7 @@ Put in `index.php` like this:
 
 ```php
 <?php
-register_shutdown_function(function() {
+register_shutdown_function(function () {
     echo round(memory_get_peak_usage() / 1024, 2), 'Kb';
 });
 

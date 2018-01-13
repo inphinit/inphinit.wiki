@@ -14,7 +14,7 @@ Se a sua aplicação estiver no "root" do servidor, quando acessar `http://local
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
 
-Route::set('GET', '/', function() {
+Route::set('GET', '/', function () {
     Redirect::to('baz'); //irá redirecionar para http://localhost/baz
 
     return 'Olá, mundo'; //será processado
@@ -28,7 +28,7 @@ Se a sua rota for `/user/` e acessar  `http://localhost/user/`
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
 
-Route::set('GET', '/user/', function() {
+Route::set('GET', '/user/', function () {
     Redirect::to('baz'); //irá redirecionar para http://localhost/user/baz
 
     return 'Olá, mundo'; //será processado
@@ -42,7 +42,7 @@ Se a sua rota for `/user/` and add prefix `/` irá ser redirecionado para `http:
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
 
-Route::set('GET', '/user/', function() {
+Route::set('GET', '/user/', function () {
     Redirect::to('/baz'); //irá redirecionar para http://localhost/baz
 
     return 'Olá, mundo'; //será processado
@@ -56,7 +56,7 @@ Se sua aplicação não estiver na "root" do servidor, por exemplo `http://local
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
 
-Route::set('GET', '/', function() {
+Route::set('GET', '/', function () {
     Redirect::to('baz'); //irá redirecionar para http://localhost/mysite/baz
 
     return 'Olá, mundo'; //será processado
@@ -70,7 +70,7 @@ Se a sua rota for `/user/` e acessar  `http://localhost/mysite/user/` irá ser r
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
 
-Route::set('GET', '/user/', function() {
+Route::set('GET', '/user/', function () {
     Redirect::to('baz'); //irá redirecionar para http://localhost/mysite/user/baz
 
     return 'Olá, mundo'; //será processado
@@ -84,7 +84,7 @@ Se acessar `http://localhost/mysite/user` irá ser redirecionado para `http://lo
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
 
-Route::set('GET', '/user/', function() {
+Route::set('GET', '/user/', function () {
     Redirect::to('/foo'); //irá redirecionar parahttp://localhost/mysite/foo
 
     return 'Olá, mundo'; //será processado
@@ -102,7 +102,7 @@ Para parar a aplicação quando redirecionar use o método [`Inphinit\Experiment
 use Inphinit\Routing\Route;
 use Inphinit\Experimental\Redirect;
 
-Route::set('GET', '/', function() {
+Route::set('GET', '/', function () {
     Redirect::only('baz'); //irá redirecionar parahttp://localhost/baz
 
     custom_function(); //NÃO será processado
