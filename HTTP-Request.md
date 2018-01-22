@@ -1,8 +1,8 @@
-For use first put [`Inphinit\Request`](http://inphinit.github.io/api/Inphinit/Request.html) in your file, like this:
+For use first put [`Inphinit\Http\Request`](http://inphinit.github.io/api/Inphinit/Http/Request.html) in your file, like this:
 
 ```php
 <?php
-use Inphinit\Request;
+use Inphinit\Http\Request;
 ```
 
 ## Getting HTTP path
@@ -13,7 +13,7 @@ Getting relative path
 <?php
 namespace Controller;
 
-use Inphinit\Request;
+use Inphinit\Http\Request;
 
 class Examples
 {
@@ -30,7 +30,7 @@ Getting relative path (current route)
 <?php
 namespace Controller;
 
-use Inphinit\Request;
+use Inphinit\Http\Request;
 
 class Examples
 {
@@ -177,7 +177,7 @@ Request::get('foo');
 
 ## Using $_POST
 
-It is identical to the [`Inphinit\Inphinit\Request::get`](http://inphinit.github.io/api/Inphinit/Request.html#method_get), but return values from `$_POST`
+It is identical to the [`Inphinit\Http\Request::get`](http://inphinit.github.io/api/Inphinit/Http/Request.html#method_get), but return values from `$_POST`
 
 ```php
 var_dump(Request::post('foo')); //Equals to $_POST['foo']
@@ -192,7 +192,7 @@ Request::post('bar', 'alternative value');
 
 ## Using $_COOKIE
 
-It is identical to the [`Inphinit\Inphinit\Request::get`](http://inphinit.github.io/api/Inphinit/Request.html#method_get) and [`Inphinit\Inphinit\Request::post`](http://inphinit.github.io/api/Inphinit/Request.html#method_post), but return values from `$_COOKIE`
+It is identical to the [`Inphinit\Http\Request::get`](http://inphinit.github.io/api/Inphinit/Http/Request.html#method_get) and [`Inphinit\Http\Request::post`](http://inphinit.github.io/api/Inphinit/Http/Request.html#method_post), but return values from `$_COOKIE`
 
 ```php
 var_dump(Request::cookie('foo')); //Equals to $_COOKIE['foo']
@@ -214,7 +214,7 @@ Is equivalent to `$HTTP_RAW_POST_DATA` and `php://input`, return a file pointer 
 namespace Controller;
 
 use Inphinit\Storage;
-use Inphinit\Request;
+use Inphinit\Http\Request;
 
 class Examples
 {

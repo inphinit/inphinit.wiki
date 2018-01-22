@@ -16,7 +16,7 @@ A estrutura das pastas no projeto são algo como:
 - `system` contem toda a estrutura da sua aplicação
 - `application` contem:
   - `Controller` contem seus Controllers, que são usados pelas rotas e pelo namespace `\Controller`
-  - `Config` contem seus arquivos de configurações, você pode usar o [`Inphinit\Inphinit\App::config`](http://inphinit.github.io/api/Inphinit/App.html#method_config) para carregar esses arquivos na aplicação
+  - `Config` contem seus arquivos de configurações, você pode usar o [`Inphinit\App::config`](http://inphinit.github.io/api/Inphinit/App.html#method_config) para carregar esses arquivos na aplicação
   - `Model` contem os seus Models, você necessita adicionar `namespace Model;` nos Models. Apesar do Inphinit não possuir ORM próprio você pode instalar via composer outros ORMs.
   - `View` contem suas Views, para usar uma View pode chamar o método [`Inphinit\Viewing\View::render`](http://inphinit.github.io/api/Inphinit/Viewing/View.html#method_render), mais detalhes em [[Usando Views]]
 

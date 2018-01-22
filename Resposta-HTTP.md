@@ -1,10 +1,10 @@
 > **Nota:** Algumas páginas ainda não puderam ser traduzidas, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
 
-Para usar primeiro adicione [`Inphinit\Response`](http://inphinit.github.io/api/Inphinit/Response.html) no seu arquivo, por exemplo:
+Para usar primeiro adicione [`Inphinit\Http\Response`](http://inphinit.github.io/api/Inphinit/Http/Response.html) no seu arquivo, por exemplo:
 
 ```php
 <?php
-use Inphinit\Response;
+use Inphinit\Http\Response;
 ```
 
 Adicionando um cabeçalho:
@@ -13,7 +13,7 @@ Adicionando um cabeçalho:
 <?php
 namespace Controller;
 
-use Inphinit\Response;
+use Inphinit\Http\Response;
 
 class Examplo
 {
@@ -111,7 +111,7 @@ Response::type('text/xml; charset=UTF-8');
 <?php
 namespace Controller;
 
-use Inphinit\Response;
+use Inphinit\Http\Response;
 
 class Examples
 {
@@ -134,7 +134,7 @@ class Examples
 <?php
 namespace Controller;
 
-use Inphinit\Response;
+use Inphinit\Http\Response;
 use Inphinit\Experimental\Dom;
 
 class Examples
@@ -169,7 +169,7 @@ No primeiro parâmetro você pode definir o nome que o arquivo vai receber no do
 
 ## Trocando o código de status do HTTP
 
-Você pode trocar usando o método [`Inphinit\Response::status`](http://inphinit.github.io/api/Inphinit/Response.html#method_status), por exemplo *403 Forbidden*:
+Você pode trocar usando o método [`Inphinit\Http\Response::status`](http://inphinit.github.io/api/Inphinit/Http/Response.html#method_status), por exemplo *403 Forbidden*:
 
 ```php
 Response::status(403);
@@ -182,7 +182,7 @@ Quando você usa o método [`Inphinit\App::stop`](http://inphinit.github.io/api/
 namespace Controller;
 
 use Inphinit\App;
-use Inphinit\Response;
+use Inphinit\Http\Response;
 
 class Examples
 {

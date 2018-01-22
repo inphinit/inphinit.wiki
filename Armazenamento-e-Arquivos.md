@@ -57,14 +57,14 @@ File::output('bigfile.iso');
 File::output('bigfile.iso', 102400, 5000);
 ```
 
-Usando [`\Inphinit\Response::download`](http://inphinit.github.io/api/Inphinit/Response.html#method_download), exemplo:
+Usando [`Inphinit\Http\Response::download`](http://inphinit.github.io/api/Inphinit/Http/Response.html#method_download), exemplo:
 
 ```php
 <?php
 namespace Controller;
 
 use Inphinit\App;
-use Inphinit\Response;
+use Inphinit\Http\Response;
 
 class Examples
 {

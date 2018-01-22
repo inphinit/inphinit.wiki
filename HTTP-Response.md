@@ -1,8 +1,8 @@
-For use first put [`Inphinit\Response`](http://inphinit.github.io/api/Inphinit/Response.html) in your file, like this:
+For use first put [`Inphinit\Http\Response`](http://inphinit.github.io/api/Inphinit/Http/Response.html) in your file, like this:
 
 ```php
 <?php
-use Inphinit\Response;
+use Inphinit\Http\Response;
 ```
 
 Putting a header
@@ -11,7 +11,7 @@ Putting a header
 <?php
 namespace Controller;
 
-use Inphinit\Response;
+use Inphinit\Http\Response;
 
 class Examples
 {
@@ -109,7 +109,7 @@ Response::type('text/xml; charset=UTF-8');
 <?php
 namespace Controller;
 
-use Inphinit\Response;
+use Inphinit\Http\Response;
 
 class Examples
 {
@@ -132,7 +132,7 @@ class Examples
 <?php
 namespace Controller;
 
-use Inphinit\Response;
+use Inphinit\Http\Response;
 use Inphinit\Experimental\Dom;
 
 class Examples
@@ -167,7 +167,7 @@ In the first parameter you must define the name that you want the file to receiv
 
 ## Changing HTTP status code
 
-You can change using [`Inphinit\Response::status`](http://inphinit.github.io/api/Inphinit/Response.html#method_status) method:
+You can change using [`Inphinit\Http\Response::status`](http://inphinit.github.io/api/Inphinit/Http/Response.html#method_status) method:
 
 ```php
 Response::status(403);
@@ -180,7 +180,7 @@ You can use [`Inphinit\App::stop`](http://inphinit.github.io/api/Inphinit/App.ht
 namespace Controller;
 
 use Inphinit\App;
-use Inphinit\Response;
+use Inphinit\Http\Response;
 
 class Examples
 {
