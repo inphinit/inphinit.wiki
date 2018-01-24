@@ -20,11 +20,11 @@ Expression                  | Converted to                  | Match examples
 
 Expression                         | Converted to             | Results in
 ---                                | ---                      | ---
-`/foo/{:[^/]+:}`                   | `#^/foo/([^/]+)$#`       | Match URL path `/`
-`/foo/{:[^/]+:}/`                  | `#^/foo/([^/]+)/$#`      | Testa e obtêm qualquer caractere exceto o `/`, mas deve terminar com `/`
-`/user/{:[a-zA-Z][a-zA-Z\d_\-]+:}` | `#^/user/([a-zA-Z][a-zA-Z\d_\-]+)$#` | Testa e obtêm um possível nome de usuário que comece com letras de A a Z em case-sensitive
-`/foo/{:[^/]+:}{:/\|:}`            | `#^/foo/([^/]+)(/\|)$#`   | O `/` no final é opcional
-`/usuario/{:\d+:}`                 | `#^/usuario/(\d+)$#`      | Testa se o argumento é um numero e passa este numero para o argumento do Controller ou do `then()`
+`/foo/{:[^/]+:}`                   | `#^/foo/([^/]+)$#`       | Match and gets any character except the `/`
+`/foo/{:[^/]+:}/`                  | `#^/foo/([^/]+)/$#`      | Match and gets any character except the `/`, but should end with `\`
+`/user/{:[a-zA-Z][a-zA-Z\d_\-]+:}` | `#^/user/([a-zA-Z][a-zA-Z\d_\-]+)$#` | Match and gets a possible *username* that begins with letters from A to Z in case-sensitive
+`/foo/{:[^/]+:}{:/\|:}`            | `#^/foo/([^/]+)/?$#`   | `/` in end string is optional
+`/usuario/{:\d+:}`                 | `#^/usuario/(\d+)$#`      | Match whether the argument is a number and passes this number to the *Controller* or `then()`
 
 ## Getting matching results
 
