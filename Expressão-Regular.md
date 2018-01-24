@@ -18,12 +18,12 @@ Expressão                   | Convertido em                 | Exemplos que corr
 
 ### Exemplos de expressões que podem ser úteis
 
-Expressão                          | Convertido em            | Resulta em
----                                | ---                      | ---
-`/foo/{:[^/]+:}`                   | `#^/foo/([^/]+)$#`       | Testa e obtêm qualquer caractere exceto o `/`
-`/foo/{:[^/]+:}/`                  | `#^/foo/([^/]+)/$#`      | Testa e obtêm qualquer caractere exceto o `/`, mas deve terminar com `/`
-`/user/{:[a-zA-Z][a-zA-Z\d_\-]+:}` | `#^/user/([a-zA-Z][a-zA-Z\d_\-]+)$#` | Testa e obtêm um possível nome de usuário que comece com letras de A a Z em case-sensitive
-`/foo/{:[^/]+:}{:/\|:}`            | `#^/foo/([^/]+)(/\|)$#`   | O `/` no final é opcional
+Expressão                          | Convertido em             | Resulta em
+---                                | ---                       | ---
+`/foo/{:[^/]+:}`                   | `#^/foo/([^/]+)$#`        | Testa e obtêm qualquer caractere exceto o `/`
+`/foo/{:[^/]+:}/`                  | `#^/foo/([^/]+)/$#`       | Testa e obtêm qualquer caractere exceto o `/`, mas deve terminar com `/`
+`/user/{:[a-zA-Z]\w+:}`            | `#^/user/([a-zA-Z]\w+)$#` | Testa e obtêm um possível nome de usuário que comece com letras de A a Z em case-sensitive
+`/foo/{:[^/]+:}{:/?:}`             | `#^/foo/([^/]+)(/?)$#`    | O `/` no final é opcional
 `/usuario/{:\d+:}`                 | `#^/usuario/(\d+)$#`      | Testa se o argumento é um numero e passa este numero para o argumento do Controller ou do `then()`
 
 ## Obtendo o resultado
