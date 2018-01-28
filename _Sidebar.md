@@ -14,8 +14,8 @@
 * [[HTTP Request]]
 * [[HTTP Redirect]]
 * [[HTTP Content Negotiation]]
-  * [[Accept Header]]
-  * [[Accept-Language Header]]
+  * [Accept](../Accept-Header)
+  * [Accept-Language](../Accept-Language-Header)
 * [[Storage and Files]]
 * [[Rest]]
 * [[Maintenance]]
@@ -38,8 +38,8 @@
 * [[Requisição HTTP]]
 * [[Redirecionamento HTTP]]
 * [[Negociação de Conteúdo HTTP]]
-  * [[Cabeçalho Accept]]
-  * [[Cabeçalho Accept-Language]]
+  * [Accept](../Cabeçalho-Accept)
+  * [Accept-Language](../Cabeçalho-Accept-Language)
 * [[Armazenamento e Arquivos]]
 * [[Usando Rest]]
 * [[Manutenção]]
