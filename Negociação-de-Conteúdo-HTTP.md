@@ -71,7 +71,7 @@ print_r($types);
 
 ## Retornando apenas o valor principal
 
-Detecta a language principal enviada pelas requisições HTTP (do cabeçalho `Accepted-Language:`), exemplo:
+Detecta a language principal enviada pelas requisições HTTP (do cabeçalho `Accept-Language:`), exemplo:
 
 ```php
 <?php
@@ -103,7 +103,7 @@ Route::set('GET', '/test', function () {
 });
 ```
 
-Detecta a charset principal enviada pelas requisições HTTP (do cabeçalho `Accepted-Charset:`), exemplo:
+Detecta a charset principal enviada pelas requisições HTTP (do cabeçalho `Accept-Charset:`), exemplo:
 
 ```php
 <?php
@@ -116,7 +116,7 @@ $charset = $negotiation->getCharset();
 var_dump($charset);
 ```
 
-Detecta a encoding principal enviada pelas requisições HTTP (do cabeçalho `Accepted-Encoding:`), exemplo:
+Detecta a encoding principal enviada pelas requisições HTTP (do cabeçalho `Accept-Encoding:`), exemplo:
 
 ```php
 <?php

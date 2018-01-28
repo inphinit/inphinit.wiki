@@ -14,7 +14,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 ## Check content negotiation by q-factor (q-value)
 
-For check supported languages send by HTTP requests (from `Accepted-Language:` header), eg.:
+For check supported languages send by HTTP requests (from `Accept-Language:` header), eg.:
 
 ```php
 <?php
@@ -29,7 +29,7 @@ Route::set('GET', '/test', function () {
 });
 ```
 
-For check supported charsets send by HTTP requests (from `Accepted-Charset:` header), eg.:
+For check supported charsets send by HTTP requests (from `Accept-Charset:` header), eg.:
 
 ```php
 <?php
@@ -42,7 +42,7 @@ $charsets = $negotiation->charsets();
 print_r($charsets);
 ```
 
-For check supported document encodings send by HTTP requests (from `Accepted-Encoding:` header), eg.:
+For check supported document encodings send by HTTP requests (from `Accept-Encoding:` header), eg.:
 
 ```php
 <?php
@@ -70,7 +70,7 @@ print_r($types);
 
 ## Main supported
 
-Detect main language supported (from `Accepted-Language:` header), eg.:
+Detect main language supported (from `Accept-Language:` header), eg.:
 
 ```php
 <?php
@@ -102,7 +102,7 @@ Route::set('GET', '/test', function () {
 });
 ```
 
-Detect main charset supported (from `Accepted-Charset:` header), eg.:
+Detect main charset supported (from `Accept-Charset:` header), eg.:
 
 ```php
 <?php
@@ -115,7 +115,7 @@ $charset = $negotiation->getCharset();
 var_dump($charset);
 ```
 
-Detect main encoding supported (from `Accepted-Encoding:` header), eg.:
+Detect main encoding supported (from `Accept-Encoding:` header), eg.:
 
 ```php
 <?php
