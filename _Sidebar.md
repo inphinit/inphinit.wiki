@@ -1,6 +1,7 @@
 ###### English
 
 * [[Getting Started]]
+  * [[PHP with IIS]]
 * [[About]]
 * [[Performance]]
 * [[Directory Structure]]
@@ -13,6 +14,8 @@
 * [[HTTP Request]]
 * [[HTTP Redirect]]
 * [[HTTP Content Negotiation]]
+  * [[Accept Header]]
+  * [[Accept-Language Header]]
 * [[Storage and Files]]
 * [[Rest]]
 * [[Maintenance]]
@@ -35,6 +38,8 @@
 * [[Requisição HTTP]]
 * [[Redirecionamento HTTP]]
 * [[Negociação de Conteúdo HTTP]]
+  * [[Cabeçalho Accept]]
+  * [[Cabeçalho Accept-Language]]
 * [[Armazenamento e Arquivos]]
 * [[Usando Rest]]
 * [[Manutenção]]
