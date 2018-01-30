@@ -77,7 +77,6 @@ Array
 Using `Dom::MINIMAL`:
 
 ```php
-...
 print_r($doc->toArray(Dom::MINIMAL));
 ```
 
@@ -97,7 +96,6 @@ Array
 Using `Dom::COMPLETE`:
 
 ```php
-...
 print_r($doc->toArray(Dom::COMPLETE));
 ```
 
@@ -265,7 +263,7 @@ $xml->fromArray([
 
 Returns:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <main>
     <container myattr1="value 1" myattr2="value 2">foo bar baz</container>

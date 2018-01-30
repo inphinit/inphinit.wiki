@@ -269,7 +269,7 @@ $xml->fromArray([
 
 Retorna:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <main>
     <container myattr1="value 1" myattr2="value 2">foo bar baz</container>

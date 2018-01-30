@@ -28,6 +28,7 @@
 * [[Instalação]]
   * [[PHP com IIS]]
 * [[Sobre]]
+* [[Desempenho]]
 * [[Estrutura das pastas]]
 * [[Constantes]]
 * [[Rotas]]

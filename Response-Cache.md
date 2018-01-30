@@ -97,3 +97,4 @@ class MyController extends \Inphinit\Cache
 
     ...
 }
+```

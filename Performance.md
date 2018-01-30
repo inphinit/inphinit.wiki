@@ -1,4 +1,4 @@
-The Inphinit have a low consumption and a great performance, Even though they are all written only in PHP (there are frameworks written in C or C++). This is due to the simplicity of how it was written, but at the same time providing the basic features to develop a good project.
+The Inphinit have a low consumption and a great performance, even though they are all written only in PHP (there are frameworks written in C or C++). This is due to the simplicity of how it was written, but at the same time providing the basic features to develop a good project.
 
 You can perform your own tests using tools like [ApacheBench](https://httpd.apache.org/docs/2.4/programs/ab.html) and using a [`memory_get_peak_usage`](http://php.net/manual/en/function.memory-get-peak-usage.php)
 
