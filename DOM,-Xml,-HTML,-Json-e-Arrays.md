@@ -13,7 +13,7 @@ use Inphinit\Experimental\Dom\Document;
 
 Route::set('ANY', '/', function ()
 {
-    $doc = new Dom;
+    $doc = new Document;
     $doc->loadXML('<root><node>contents</node></root>');
 
     print_r($doc->toArray());

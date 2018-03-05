@@ -6,7 +6,7 @@ Provendo diferentes formatos
 <?php
 use Inphinit\App;
 use Inphinit\Routing\Route;
-use Inphinit\Experimental\Dom;
+use Inphinit\Experimental\Dom\Document;
 use Inphinit\Experimental\Http\Negotiation;
 
 Route::set('GET', '/foobar', function () {
@@ -30,7 +30,7 @@ Route::set('GET', '/foobar', function () {
     if ($type === 'application/xml' || $type === 'text/xml') {
         Response::type($type . ';charset=UTF-8');
 
-        $doc = new Dom;
+        $doc = new Document;
         $doc->fromArray($data);
 
         return $data;

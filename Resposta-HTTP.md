@@ -135,7 +135,7 @@ class Examples
 namespace Controller;
 
 use Inphinit\Http\Response;
-use Inphinit\Experimental\Dom;
+use Inphinit\Experimental\Dom\Document;
 
 class Examples
 {
@@ -150,7 +150,7 @@ class Examples
             )
         );
 
-        $xml = new Dom;
+        $xml = new Document;
         $xml->fromArray($myarray);
         return $xml;
     }
