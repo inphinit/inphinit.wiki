@@ -4,7 +4,7 @@ Para ativar o modo de manutenção você pode definir o `'maintenance' => ` como
 
 ```php
 'appdata_expires' => 86400,
-'developer'       => false,
+'development'     => false,
 'maintenance'     => true
 ```
 

@@ -79,7 +79,7 @@ No `./system/application/Config/config.php` existem 3 variáveis:
 
 ```php
 'appdata_expires' => 86400, //Usado para definir o tempo de vida limite dos arquivos na pasta ./system/storage/temp
-'developer'       => true,  //Define se o ambiente é de produção ou desenvolvimento
+'development'     => true,  //Define se o ambiente é de produção ou desenvolvimento
 'maintenance'     => false  //Se `true` irá desativar as Routas e o evento 'ready'
 ```
 

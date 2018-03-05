@@ -1,15 +1,15 @@
 > Esta classe é <kbd>Experimental</kbd>
 
-É possivel converter xml para array ou json, basta adicionar [`Inphinit\Experimental\Dom`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html) no seu script
+É possível converter xml para array ou json, basta adicionar [`Inphinit\Experimental\Dom\Document`](http://inphinit.github.io/api/Inphinit/Experimental/Dom/Document.html) no seu script
 
 ## Converter Xml para array:
 
-Para converter para Array use o método [`Inphinit\Experimental\Dom::toArray`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#method_toArray):
+Para converter para Array use o método [`Inphinit\Experimental\Dom\Document::toArray`](http://inphinit.github.io/api/Inphinit/Experimental/Dom/Document.html#method_toArray):
 
 ```php
 <?php
 use Inphinit\Routing\Route;
-use Inphinit\Experimental\Dom;
+use Inphinit\Experimental\Dom\Document;
 
 Route::set('ANY', '/', function ()
 {
@@ -35,10 +35,10 @@ Array
 
 ## Converter Xml para Json
 
-Para converter para Json use o método [`Inphinit\Experimental\Dom::toJson`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#method_toJson):
+Para converter para Json use o método [`Inphinit\Experimental\Dom\Document::toJson`](http://inphinit.github.io/api/Inphinit/Experimental/Dom/Document.html#method_toJson):
 
 ```php
-$doc = new Dom;
+$doc = new Document;
 $doc->loadXML('<root><node>contents</node></root>');
 
 print_r($doc->toJson());
@@ -46,18 +46,18 @@ print_r($doc->toJson());
 
 ## Constantes
 
-As funções [`toArray`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#method_toArray) e [`toJson`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#method_toJson) possuem 3 constantes:
+As funções [`toArray`](http://inphinit.github.io/api/Inphinit/Experimental/Dom/Document.html#method_toArray) e [`toJson`](http://inphinit.github.io/api/Inphinit/Experimental/Dom/Document.html#method_toJson) possuem 3 constantes:
 
-- `Dom::SIMPLE`, esta é padrão com a função `toArray`, ele adiciona tags normais e tags com namespace para o array ou json
-- `Dom::MINIMAL`, esta é padrão com a função `toJson`, ele adiciona apenas tags normais o array ou json
-- `Dom::COMPLETE`, esta constante adicionar tags normais, tags com namespace e atributos para o array ou json
+- `Document::SIMPLE`, esta é padrão com a função `toArray`, ele adiciona tags normais e tags com namespace para o array ou json
+- `Document::MINIMAL`, esta é padrão com a função `toJson`, ele adiciona apenas tags normais o array ou json
+- `Document::COMPLETE`, esta constante adicionar tags normais, tags com namespace e atributos para o array ou json
 
-Usando `Dom::SIMPLE`:
+Usando `Document::SIMPLE`:
 
 ```php
-$doc = new Dom;
+$doc = new Document;
 $doc->loadXML('<root xmlns:book="https://book.io"><node foo="bar" baz="foobar">contents</node><book:tag>baz</book:tag></root>');
-print_r($doc->toArray(Dom::SIMPLE)); // Dom::SIMPLE é opcional
+print_r($doc->toArray(Document::SIMPLE)); // Document::SIMPLE é opcional
 ```
 
 retorna:
@@ -74,13 +74,13 @@ Array
 )
 ```
 
-Usando `Dom::MINIMAL`:
+Usando `Document::MINIMAL`:
 
 ```php
-$doc = new Dom;
+$doc = new Document;
 $doc->loadXML('<root xmlns:book="https://book.io"><node foo="bar" baz="foobar">contents</node><book:tag>baz</book:tag></root>');
 
-print_r($doc->toArray(Dom::MINIMAL));
+print_r($doc->toArray(Document::MINIMAL));
 ```
 
 retorna:
@@ -96,13 +96,13 @@ Array
 )
 ```
 
-Usando `Dom::COMPLETE`:
+Usando `Document::COMPLETE`:
 
 ```php
-$doc = new Dom;
+$doc = new Document;
 $doc->loadXML('<root xmlns:book="https://book.io"><node foo="bar" baz="foobar">contents</node><book:tag>baz</book:tag></root>');
 
-print_r($doc->toArray(Dom::COMPLETE));
+print_r($doc->toArray(Document::COMPLETE));
 ```
 
 retorna:
@@ -141,14 +141,14 @@ Array
 
 ## Salvando o DOM para um documento
 
-A função [`Inphinit\Experimental\Dom::save`](http://inphinit.github.io/api/Inphinit/Experimental/Dom.html#method_save) possue 3 constantes:
+A função [`Inphinit\Experimental\Dom\Document::save`](http://inphinit.github.io/api/Inphinit/Experimental/Dom\Document.html#method_save) possue 3 constantes:
 
-- `Dom::XML` este é o valor padrão na função `save`, converte o objeto para XML e salva em um arquivo
-- `Dom::HTML` converte o objeto para HTML e salva em um arquivo
-- `Dom::JSON` converte o objeto para JSON e salva em um arquivo
+- `Document::XML` este é o valor padrão na função `save`, converte o objeto para XML e salva em um arquivo
+- `Document::HTML` converte o objeto para HTML e salva em um arquivo
+- `Document::JSON` converte o objeto para JSON e salva em um arquivo
 
 ```php
-$doc = new Dom;
+$doc = new Document;
 $doc->fromArray([
     'catalog' => [
         'book' => [
@@ -163,19 +163,19 @@ $doc->fromArray([
     ]
 ]);
 
-$doc->save('folder/foo.xml', Dom::XML); //Salva para XML, o parâmetro Dom::XML é opcional
+$doc->save('folder/foo.xml', Document::XML); //Salva para XML, o parâmetro Document::XML é opcional
 ```
 
 Salvando para um documento Json:
 
 ```php
-$doc->save('folder/baz.json', Dom::JSON);
+$doc->save('folder/baz.json', Document::JSON);
 ```
 
 Salvando para um documento HTML:
 
 ```php
-$doc = new Dom;
+$doc = new Document;
 $doc->fromArray([
     'html' => [
         'body' => [
@@ -188,7 +188,7 @@ $doc->fromArray([
     ]
 ]);
 
-$doc->save('doc.html', Dom::HTML);
+$doc->save('doc.html', Document::HTML);
 ```
 
 ## Array para DOM (XML ou HTML)

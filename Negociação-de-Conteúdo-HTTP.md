@@ -15,7 +15,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 ## Verificar negociação de codificação pelo q-factor (q-value)
 
-Para verificar os languages suportados enviados por requisições HTTP (do cabeçalho `Accept-Language:`), exemplo:
+Para verificar os idiomas suportados enviados por requisições HTTP (do cabeçalho `Accept-Language:`), exemplo:
 
 ```php
 <?php
@@ -24,7 +24,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 Route::set('GET', '/test', function () {
     $negotiation = new Negotiation;
-    $langs = $negotiation->languages();
+    $langs = $negotiation->acceptLanguage();
 
     return '<pre>' . print_r($langs, true) . '</pre>';
 });
@@ -38,7 +38,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 $negotiation = new Negotiation;
 
-$charsets = $negotiation->charsets();
+$charsets = $negotiation->acceptCharset();
 
 print_r($charsets);
 ```
@@ -51,7 +51,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 $negotiation = new Negotiation;
 
-$encodings = $negotiation->encodings();
+$encodings = $negotiation->acceptEncoding();
 
 print_r($encodings);
 ```
@@ -64,7 +64,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 $negotiation = new Negotiation;
 
-$types = $negotiation->types();
+$types = $negotiation->accept();
 
 print_r($types);
 ```
@@ -129,7 +129,7 @@ $encoding = $negotiation->getEncoding();
 var_dump($encoding);
 ```
 
-Detecta a document types principal enviada pelas requisições HTTP (do cabeçalho `Accepted:`), exemplo:
+Detecta o tipo de documento principal enviada pelas requisições HTTP (do cabeçalho `Accepted:`), exemplo:
 
 ```php
 <?php
@@ -137,7 +137,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 $negotiation = new Negotiation;
 
-$contentType = $negotiation->getType();
+$contentType = $negotiation->getAccept();
 
 var_dump($contentType);
 ```

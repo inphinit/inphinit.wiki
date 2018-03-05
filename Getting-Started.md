@@ -78,11 +78,11 @@ In `./system/application/Config/config.php` you have 3 main variables:
 
 ```php
 'appdata_expires' => 86400, //Used to temporary files in ./system/storage/temp folder
-'developer'       => true,  //Define if project is configured to developer or production server
+'development'     => true,  //Define if project is configured to development or production server
 'maintenance'     => false  //Disabled Routes and 'ready' event if `true`
 ```
 
-In `./system/dev.php` you can perform events, functions and create routes available only for developer server, for example show error in a View:
+In `./system/dev.php` you can perform events, functions and create routes available only for development server, for example show error in a View:
 
 ```php
 <?php

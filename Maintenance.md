@@ -2,7 +2,7 @@ For active maintenance you can set `true` in `'maintenance' => ` on `./system/ap
 
 ```php
 'appdata_expires' => 86400,
-'developer'       => false,
+'development'     => false,
 'maintenance'     => true
 ```
 

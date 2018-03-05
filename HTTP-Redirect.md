@@ -1,8 +1,8 @@
-For use first put [`Inphinit\Experimental\Redirect`](http://inphinit.github.io/api/Inphinit/Experimental/Redirect.html) in your file, like this:
+For use first put [`Inphinit\Experimental\Http\Redirect`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Redirect.html) in your file, like this:
 
 ```php
 <?php
-use Inphinit\Experimental\Redirect;
+use Inphinit\Experimental\Http\Redirect;
 ```
 
 ## Redirect to path in application
@@ -12,7 +12,7 @@ If your application is "virtual server" root, when access `http://localhost/` wi
 ```php
 <?php
 use Inphinit\Routing\Route;
-use Inphinit\Experimental\Redirect;
+use Inphinit\Experimental\Http\Redirect;
 
 Route::set('GET', '/', function () {
     Redirect::to('baz'); //Will redirect to http://localhost/baz
@@ -26,7 +26,7 @@ If your route is `/user/` and access `http://localhost/user/`
 ```php
 <?php
 use Inphinit\Routing\Route;
-use Inphinit\Experimental\Redirect;
+use Inphinit\Experimental\Http\Redirect;
 
 Route::set('GET', '/user/', function () {
     Redirect::to('baz'); //Will redirect to http://localhost/user/baz
@@ -40,7 +40,7 @@ If your route is `/user/` and add prefix `/` will be redirected to `http://local
 ```php
 <?php
 use Inphinit\Routing\Route;
-use Inphinit\Experimental\Redirect;
+use Inphinit\Experimental\Http\Redirect;
 
 Route::set('GET', '/user/', function () {
     Redirect::to('/baz'); //Will redirect to http://localhost/baz
@@ -54,7 +54,7 @@ If your application is **not** root, for example `http://localhost/mysite/` will
 ```php
 <?php
 use Inphinit\Routing\Route;
-use Inphinit\Experimental\Redirect;
+use Inphinit\Experimental\Http\Redirect;
 
 Route::set('GET', '/', function () {
     Redirect::to('baz'); //Will redirect to http://localhost/mysite/baz
@@ -68,7 +68,7 @@ If your route is `/user/` and access `http://localhost/mysite/user/` will be red
 ```php
 <?php
 use Inphinit\Routing\Route;
-use Inphinit\Experimental\Redirect;
+use Inphinit\Experimental\Http\Redirect;
 
 Route::set('GET', '/user/', function () {
     Redirect::to('baz'); //Will redirect to http://localhost/mysite/user/baz
@@ -82,7 +82,7 @@ If your access `http://localhost/mysite/user` in redirect will be redirected to 
 ```php
 <?php
 use Inphinit\Routing\Route;
-use Inphinit\Experimental\Redirect;
+use Inphinit\Experimental\Http\Redirect;
 
 Route::set('GET', '/user/', function () {
     Redirect::to('/foo'); //Will be redirect to http://localhost/mysite/foo
@@ -95,12 +95,12 @@ Route::set('GET', '/user/', function () {
 
 ## Only redirect
 
-For stop application use [`Inphinit\Experimental\Redirect::only`](http://inphinit.github.io/api/Inphinit/Experimental/Redirect.html#method_only) method:
+For stop application use [`Inphinit\Experimental\Http\Redirect::only`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Redirect.html#method_only) method:
 
 ```php
 <?php
 use Inphinit\Routing\Route;
-use Inphinit\Experimental\Redirect;
+use Inphinit\Experimental\Http\Redirect;
 
 Route::set('GET', '/', function () {
     Redirect::only('baz'); //Will be redirect to http://localhost/baz
@@ -113,17 +113,17 @@ Route::set('GET', '/', function () {
 
 ## Redirect to Controller
 
-If a controller is setted to route you can redirect using [`Inphinit\Experimental\Redirect::action`](http://inphinit.github.io/api/Inphinit/Experimental/Redirect.html#method_action) method, for example if access `http://localhost/test-redirect` will be redirected to `http://localhost/foo/bar/baz`:
+If a controller is setted to route you can redirect using [`Inphinit\Experimental\Http\Redirect::action`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Redirect.html#method_action) method, for example if access `http://localhost/test-redirect` will be redirected to `http://localhost/foo/bar/baz`:
 
 ```php
 <?php
 use Inphinit\Routing\Route;
-use Inphinit\Experimental\Redirect;
+use Inphinit\Experimental\Routing\Redirector;
 
 Route::set('GET', '/foo/bar/baz', 'MyController:action');
 
 Route::set('GET', '/test-redirect', function () {
-    Redirect::action('MyController:action'); // Will redirect to http://localhost/foo/bar/baz
+    Redirector::action('MyController:action'); // Will redirect to http://localhost/foo/bar/baz
 });
 ```
 
@@ -136,13 +136,36 @@ Route::set('GET, '/user/{:[\w\-]+:}/{:\d+:}', 'MyController:action');
 Route::set('GET', '/test-redirect-1', function () {
 
     // Will redirect to http://localhost/user/mary/1001
-    Redirect::action('MyController:action', array( 'mary', '1001' ));
+    Redirector::action('MyController:action', array( 'mary', '1001' ));
 });
 
 //If access http://localhost/test-redirect-2
 Route::set('GET', '/test-redirect-2', function () {
 
     // Will redirect to http://localhost/user/john/1002
-    Redirect::action('MyController:action', array( 'john', '1002' ));
+    Redirector::action('MyController:action', array( 'john', '1002' ));
+});
+```
+
+## Redirect to a defined route
+
+```php
+<?php
+use Inphinit\Routing\Route;
+use Inphinit\Experimental\Routing\Redirector;
+
+Route::set('GET', '/foo', 'MyController:action1');
+Route::set('GET', '/bar', 'MyController:action2');
+
+Route::set('GET', '/redirect-1', function () {
+    Redirector::route('/foo'); //redirect to http://localhost/foo
+});
+
+Route::set('GET', '/redirect-2', function () {
+    Redirector::route('/bar'); //redirect to http://localhost/bar
+});
+
+Route::set('GET', '/redirect-3', function () {
+    Redirector::route('/baz'); //Emit an Exception because this route is not defined
 });
 ```

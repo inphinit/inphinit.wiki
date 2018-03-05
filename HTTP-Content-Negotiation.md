@@ -23,7 +23,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 Route::set('GET', '/test', function () {
     $negotiation = new Negotiation;
-    $langs = $negotiation->languages();
+    $langs = $negotiation->acceptLanguage();
 
     return '<pre>' . print_r($langs, true) . '</pre>';
 });
@@ -37,7 +37,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 $negotiation = new Negotiation;
 
-$charsets = $negotiation->charsets();
+$charsets = $negotiation->acceptCharset();
 
 print_r($charsets);
 ```
@@ -50,7 +50,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 $negotiation = new Negotiation;
 
-$encodings = $negotiation->encodings();
+$encodings = $negotiation->acceptEncoding();
 
 print_r($encodings);
 ```
@@ -63,7 +63,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 $negotiation = new Negotiation;
 
-$types = $negotiation->types();
+$types = $negotiation->accept();
 
 print_r($types);
 ```
@@ -136,7 +136,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 $negotiation = new Negotiation;
 
-$contentType = $negotiation->getType();
+$contentType = $negotiation->getAccept();
 
 var_dump($contentType);
 ```

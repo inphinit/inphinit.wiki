@@ -20,13 +20,13 @@ define('INPHINIT_START', microtime(true));
 
 Results:
 
-- In Developer Mode + [`Inphinit\Experimental\Debug`](http://inphinit.github.io/api/Inphinit/Experimental/Debug.html) + Controller with View:
+- In development mode + [`Inphinit\Experimental\Debug`](http://inphinit.github.io/api/Inphinit/Experimental/Debug.html) + Controller with View:
   - 441.41Kb
-- In Production Mode + Controller with View:
+- In Production mode + Controller with View:
   - 385.2Kb
-- In Developer Mode + [`Inphinit\Experimental\Debug`](http://inphinit.github.io/api/Inphinit/Experimental/Debug.html) + Controller with `return` (without View):
+- In development mode + [`Inphinit\Experimental\Debug`](http://inphinit.github.io/api/Inphinit/Experimental/Debug.html) + Controller with `return` (without View):
   - 441.34Kb
-- In Production Mode + Controller with `return` (without View):
+- In production mode + Controller with `return` (without View):
   - 364.84Kb
 
 ## Requests per second
@@ -49,13 +49,13 @@ ab -n 1000 -c 10 http://localhost/inphinit/
 
 Results:
 
-- In Developer Mode + [`Inphinit\Experimental\Debug`](http://inphinit.github.io/api/Inphinit/Experimental/Debug.html) + Controller with View:
+- In development mode + [`Inphinit\Experimental\Debug`](http://inphinit.github.io/api/Inphinit/Experimental/Debug.html) + Controller with View:
   - 582.75 rps
-- In Production Mode + Controller with View:
+- In production mode + Controller with View:
   - 577.50 rps
-- In Developer Mode + [`Inphinit\Experimental\Debug`](http://inphinit.github.io/api/Inphinit/Experimental/Debug.html) + Controller with `return` (without View):
+- In development mode + [`Inphinit\Experimental\Debug`](http://inphinit.github.io/api/Inphinit/Experimental/Debug.html) + Controller with `return` (without View):
   - 582.75 rps
-- In Production Mode + Controller with `return` (without View):
+- In production mode + Controller with `return` (without View):
   - 772.32 rps
 
 ##### Alternatives to ApacheBench
