@@ -64,8 +64,8 @@ For simplicity you can use [Closures](http://php.net/manual/en/class.closure.php
 
 ```php
 <?php
-
 use Inphinit\Route;
+use Inphinit\Experimental\Maintenance;
 
 //Navegue até http://localhost/[project_name]/maintenance-on para habilitar o modo de manutenção
 Route::set('GET', '/maintenance-on', function () {
