@@ -1,11 +1,6 @@
-<div style="text-align: center">
-
-<strong>The fast and "sustainable" micro-framework</strong>
-<br><br>
+## The fast and "sustainable" PHP micro-framework
 
 Infinite possibilities to use with other packages in an easy and simple way and still achieve a good performance
-<br><br>
-</div>
 
 ```php
 <?php
@@ -20,6 +15,4 @@ Route::set('GET', '/user/{:[\w\-]+:}', function ($name) {
 });
 ```
 
-<div style="text-align: center">
 [[Getting Started]] - [[Vamos começar|Instalação]]
-</div>
