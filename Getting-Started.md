@@ -17,13 +17,13 @@ You can use [composer](https://getcomposer.org/download/), after composer instal
 Perform composer for create a new project (replace `[project_name]` by folder name, like `blog`):
 
 ```
-composer create-project inphinit/inphinit:dev-master [project_name]
+composer create-project inphinit/inphinit [project_name]
 ```
 
 > If is not global you can use:
 >
 > ```
-> php composer.phar create-project inphinit/inphinit:dev-master [project_name]
+> php composer.phar create-project inphinit/inphinit [project_name]
 > ```
 
 Navigate to `[project_name]` using explorer, finder or terminal, like this:
@@ -31,6 +31,8 @@ Navigate to `[project_name]` using explorer, finder or terminal, like this:
 ```
 cd [project_name]
 ```
+
+> **Note:** for install using GIT or for contributors: [[Install using GIT]]
 
 If is not using Apache, Nginx or IIS your can try server built-in using `server.bat` or `server.sh`. If you use Windows edit the `server.bat` and change `PHP_BIN` and `PHP_INI` variables:
 

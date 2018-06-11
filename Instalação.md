@@ -18,13 +18,13 @@ Instale primeiro o [composer](https://getcomposer.org/download/) se não tiver, 
 Então no terminal/cmd execute o seguinte comando (troque `[nome do projeto]` pelo nome que deseja que a pasta tenha, um exemplo seria `blog`):
 
 ```
-composer create-project inphinit/inphinit:dev-master [nome do projeto]
+composer create-project inphinit/inphinit [nome do projeto]
 ```
 
 > Se o composer não estiver instalado globalmente use assim:
 >
 > ```
-> php composer.phar create-project inphinit/inphinit:dev-master [nome do projeto]
+> php composer.phar create-project inphinit/inphinit [nome do projeto]
 > ```
 
 Então pelo navegue até a pasta `[nome do projeto]` pelo explorer (Windows) ou finder (Mac OSX) ou Terminal, assim:
@@ -32,6 +32,8 @@ Então pelo navegue até a pasta `[nome do projeto]` pelo explorer (Windows) ou 
 ```
 cd [nome do projeto]
 ```
+
+> **Nota:** para instalação usando GIT ou para contribuidores: [[Instalando via GIT]]
 
 Se não for usar Apache, Nginx ou IIS você pode usar o servidor built-in com o `server.bat` ou `server.sh`. Se for Windows edite o `server.bat` e troque os valores das variaveis `PHP_BIN` e `PHP_INI` pelo caminho da instalação do seu PHP:
 
