@@ -1,5 +1,3 @@
-## Install using GIT
-
 You can download GIT repository (don't clone `master` for production use), clone last release example:
 
 ```

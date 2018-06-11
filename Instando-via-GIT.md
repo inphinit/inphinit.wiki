@@ -1,5 +1,3 @@
-## Instalando via GIT
-
 Você pode fazer download usando GIT (não clone o `master` para uso em "produção"), clone a ultima versão, exemplo:
 
 ```

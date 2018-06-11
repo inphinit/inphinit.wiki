@@ -2,6 +2,7 @@
 
 * [[Getting Started]]
   * [[PHP with IIS]]
+  * [[Install using GIT]]
 * [[About]]
 * [[Performance]]
 * [[Directory Structure]]
@@ -27,6 +28,7 @@
 
 * [[Instalação]]
   * [[PHP com IIS]]
+  * [[Instalando via GIT]]
 * [[Sobre]]
 * [[Desempenho]]
 * [[Estrutura das pastas]]
