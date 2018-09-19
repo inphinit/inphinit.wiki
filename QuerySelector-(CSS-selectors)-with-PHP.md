@@ -35,7 +35,7 @@ Returns [`DOMNodeList`](http://php.net/manual/en/class.domnodelist.php) 2 elemen
 ```
 object(DOMNodeList)#7 (1) {
   ["length"]=>
-  int(2)
+  int(1)
 }
 ```
 
