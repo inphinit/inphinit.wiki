@@ -89,7 +89,7 @@ Seletor | Descrição | Nota
 `E[foo^="bar"]` | Retorna elementos `E` cujo valor do atributo `foo` começe exatamente com a string string `bar` | -
 `E[foo$="bar"]` | Retorna elementos `E` cujo valor do atributo `foo` termine exatamente com a string `bar` | -
 `E[foo*="bar"]` | Retorna elementos `E` cujo valor do atributo `foo` contenha a substring `bar` | -
-`E[foo|="en"]` | Retorna elementos `E` cujo valor do atributo `foo` possua um lista de valores separadas por hifens que comece com `en-` (a partir da esquerda) | -
+`E[foo\|="en"]` | Retorna elementos `E` cujo valor do atributo `foo` possua um lista de valores separadas por hifens que comece com `en-` (a partir da esquerda) | -
 `E:empty` | Retorna elementos `E` que não possua filhos (incluindo text nodes) | -
 `E:lang(fr)` | Retorna elementos `E` cujo o idioma seja `fr` (equivale ao `E[foo|="fr"]`) | -
 `E:first-child` | Retorna elementos `E` que seja o primeiro filho do elemento pai | -
