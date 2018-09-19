@@ -32,7 +32,7 @@ Será retornado um [`DOMNodeList`](http://php.net/manual/en/class.domnodelist.ph
 ```
 object(DOMNodeList)#7 (1) {
   ["length"]=>
-  int(2)
+  int(1)
 }
 ```
 
