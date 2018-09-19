@@ -23,6 +23,7 @@
 * [[Regular Expression]]
 * [[Response Cache]]
 * [[DOM, XML, HTML, JSON and Arrays]]
+* [[QuerySelector (CSS-selectors) with PHP]]
 
 ###### Português
 
@@ -49,3 +50,4 @@
 * [[Expressão Regular]]
 * [[Cache Resposta]]
 * [[DOM, XML, HTML, JSON e Arrays]]
+* [[QuerySelector (seletores-CSS) com PHP]]
