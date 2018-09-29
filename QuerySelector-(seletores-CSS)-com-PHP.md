@@ -85,6 +85,7 @@ Seletor | Descrição | Nota
 `E ~ F` | Retorna elementos `F` precedido por um `E` | -
 `E[foo]` | Retorna elementos `E` com atributo `foo` | -
 `E[foo="bar"]` | Retorna elementos `E` cujo valor do atributo `foo` é exatamente igual `bar` | -
+`E[foo="bar" i]` | Para corresponder aos valores de atributo sem diferenciação de maiúsculas e minúsculas, o seletor de atributos pode incluir o identificador `i` antes do colchete de fechamento `]` | também suportado por `^=`, `$=`, `*=` e `\|=`
 `E[foo~="bar"]` | Retorna elementos `E` cujo valor do atributo `foo` seja uma lista de valores separados por espaços em branco, um dos quais é exatamente igual a `bar` | -
 `E[foo^="bar"]` | Retorna elementos `E` cujo valor do atributo `foo` começe exatamente com a string `bar` | -
 `E[foo$="bar"]` | Retorna elementos `E` cujo valor do atributo `foo` termine exatamente com a string `bar` | -

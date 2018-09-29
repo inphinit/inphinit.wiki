@@ -88,6 +88,7 @@ Selector | Description | Note
 `E ~ F` | an `F` element preceded by an `E` element | -
 `E[foo]` | an `E` element with a `foo` attribute | -
 `E[foo="bar"]` | an `E` element whose `foo` attribute value is exactly equal to `bar` | -
+`E[foo="bar" i]` | To match attribute values case-insensitively, the attribute selector may include the identifier `i` before the closing bracket `]` | also supported by `^=`, `$=`, `*=` and `\|=`
 `E[foo~="bar"]` | an `E` element whose `foo` attribute value is a list of whitespace-separated values, one of which is exactly equal to `bar` | -
 `E[foo^="bar"]` | an `E` element whose `foo` attribute value begins exactly with the string `bar` | -
 `E[foo$="bar"]` | an `E` element whose `foo` attribute value ends exactly with the string `bar` | -
