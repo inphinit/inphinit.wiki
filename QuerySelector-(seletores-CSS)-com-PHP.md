@@ -96,4 +96,4 @@ Seletor | Descrição | Nota
 `E:first-child` | Retorna elementos `E` que seja o primeiro filho do elemento pai | -
 `E:last-child` | Retorna elementos `E` que seja o ultimo filho do elemento pai | -
 `E:nth-child(n)` | Retorna elementos `E` o n-ésimo filho do elemento pai | suporta apenas algumas combinações, como: `:nth-child(<a>n+<b>)`, `:nth-child(<a>n)`, `:nth-child(<a>)`, `:nth-child(even)`, `:nth-child(odd)` (`<a>` e `<b>` representam os numeros na formula)
-`E:contains(foo)` | Retorna elementos `E` cujo conteúdo tenha a substring `bar` | não padronizado
+`E:contains(bar)` | Retorna elementos `E` cujo conteúdo tenha a substring `bar` | não padronizado

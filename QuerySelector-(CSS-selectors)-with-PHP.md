@@ -99,4 +99,4 @@ Selector | Description | Note
 `E:first-child` | an `E` element, first child of its parent | -
 `E:last-child` | an `E` element, last child of its parent | -
 `E:nth-child(n)` | an `E` element, the n-th child of its parent | only a few combinations are supported, like: `:nth-child(<a>n+<b>)`, `:nth-child(<a>n)`, `:nth-child(<a>)`, `:nth-child(even)`, `:nth-child(odd)` (`<a>` and `<b>` represents numbers in form)
-`E:contains(foo)` | an `E` element whose contents contains the substring `bar` | non-standard
+`E:contains(bar)` | an `E` element whose contents contains the substring `bar` | non-standard
