@@ -36,28 +36,27 @@ $rest = new Rest('MeuRest');
 $rest->prepare();
 ```
 
-Each method will generate the following routes:
+Cada método irá gerar uma rota como (baseado no nome do controler), no exemplo `MeuRest` irá resultar no prefixo da rota em `/meu-rest/`:
 
 Verb      | Route path        | Controller method
 ---       | ---               | ---
-GET       | `/`               | `public function index()`
-GET       | `/create`         | `public function create()`
-POST      | `/`               | `public function store()`
-GET       | `/{:[^/]+:}`      | `public function show($name)`
-GET       | `/{:[^/]+:}/edit` | `public function edit($name)`
-PUT/PATCH | `/{:[^/]+:}`      | `public function update($name)`
-DELETE    | `/{:[^/]+:}`      | `public function destrory($name)`
+GET       | `/meu-rest/`               | `public function index()`
+GET       | `/meu-rest/create`         | `public function create()`
+POST      | `/meu-rest/`               | `public function store()`
+GET       | `/meu-rest/{:[^/]+:}`      | `public function show($name)`
+GET       | `/meu-rest/{:[^/]+:}/edit` | `public function edit($name)`
+PUT/PATCH | `/meu-rest/{:[^/]+:}`      | `public function update($name)`
+DELETE    | `/meu-rest/{:[^/]+:}`      | `public function destrory($name)`
 
-Para criar uma sub-caminho você pode usar o [`Group`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Group.html):
+Para trocar o prefixo das rotas use o método `Rest::path()`, exemplo:
 
 ```php
 <?php
 use Inphinit\Experimental\Routing\Rest;
-use Inphinit\Experimental\Routing\Group;
 
-Group::create()->path('/api/')->then(function () {
-    Rest::create('MeuRest');
-});
+$rest = new Rest('MeuRest');
+$rest->path('api');
+$rest->prepare();
 ```
 
 Cada método no grupo será gerado seguindo as rotas:
@@ -85,13 +84,14 @@ $rest->type('text/xml'); // Irá usar UTF-8
 $rest->prepare();
 ```
 
-Alterando o charset:
+Alterando o charset para `iso-8859-1` (resultando em `text/xml; charset=iso-8859-1`):
 
 ```php
 <?php
 use Inphinit\Experimental\Routing\Rest;
 
 $rest = new Rest('MeuRest');
-$rest->type('text/xml', 'iso-8859-1');
+$rest->type('text/xml');
+$rest->charset('iso-8859-1');
 $rest->prepare();
 ```
