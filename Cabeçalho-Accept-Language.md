@@ -6,21 +6,22 @@ Carregando configurações de um idioma especifico:
 <?php
 use Inphinit\App;
 use Inphinit\Routing\Route;
+use Inphinit\Experimental\Config;
 use Inphinit\Experimental\Http\Negotiation;
 
 Route::set('GET', '/foobar', function () {
     $negotiation = new Negotiation;
     $langs = $negotiation->languages();
 
-    $availableLangs = array( 'pt-br', 'en' );
+    $langConfig = null;
     $currentLang = null;
 
     foreach ($langs as $lang) {
-        if (in_array($lang['value'], $availableLangs)) {
-            App::config(sprintf('i8n.%s', $lang['value']));
+        try {
+            $langConfig = Config::load(sprintf('i8n.%s', $lang['value'])); //lê configurações da pasta `./system/application/Config/i8n/`
             $currentLang = $lang['value'];
             break;
-        }
+        } catch (Exception $ee) {}
     }
 
     if (!$currentLang) {
@@ -77,5 +78,41 @@ Route::set('GET', '/foobar', function () {
     }
 
     View::render('example', $values);
+});
+```
+
+Custom view from `Inphinit\Experimental\Config`:
+
+```php
+<?php
+use Inphinit\App;
+use Inphinit\Viewing\View;
+use Inphinit\Routing\Route;
+use Inphinit\Experimental\Config;
+use Inphinit\Experimental\Http\Negotiation;
+
+Route::set('GET', '/foobar', function () {
+    $negotiation = new Negotiation;
+    $langs = $negotiation->languages();
+
+    $availableLangs = array( 'pt-br', 'en' );
+    $currentLang = null;
+
+    foreach ($langs as $lang) {
+        try {
+            $langConfig = Config::load(sprintf('i8n.%s', $lang['value'])); //lê configurações da pasta `./system/application/Config/i8n/`
+            $currentLang = $lang['value'];
+            break;
+        } catch (Exception $ee) {}
+    }
+
+    if (!$currentLang) {
+        App::stop(406, 'Not Acceptable');
+    }
+
+    View::render('example', array(
+        'title' => $langConfig->title,
+        'description' => $langConfig->description
+    ));
 });
 ```

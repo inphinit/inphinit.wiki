@@ -42,7 +42,7 @@ Route::set(array('GET', 'HEAD', 'POST'), '/foo', 'Foo:method');
 Route::set(['GET', 'HEAD', 'POST'], '/foo', 'Foo:method');
 ```
 
-> Read more about `{::}` in [[Regular Expression]]
+> Read more about `{:<regex>:}` in [[Regular Expression]]
 
 ## Controllers
 

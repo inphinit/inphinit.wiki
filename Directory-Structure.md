@@ -16,7 +16,7 @@ The structure of the folders within the project is something like:
 - `system` folder contains all application structure
 - `application` folder contains:
   - `Controller` folder contains your Controllers, that are used by the routes and namespace `\Controller`
-  - `Config` folder contains your configuration files, you can use [`Inphinit\App::config`](http://inphinit.github.io/api/Inphinit/App.html#method_config) for load variables
+  - `Config` folder contains your configuration files, you can use `Inphinit\Experimental\Config` for load variables
   - `Model` folder contains your Models, you need use `namespace Model;`. Although the inphinit does not have its own ORM yet it is possible to use other ORMs installing via composer
   - `View` folder contains your Views, for use a View you can call method [`Inphinit\Viewing\View::render`](http://inphinit.github.io/api/Inphinit/Viewing/View.html#method_render), for more details see [[Views]]
 

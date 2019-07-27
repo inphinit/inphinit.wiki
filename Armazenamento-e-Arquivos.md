@@ -31,8 +31,8 @@ Se mover o seu projeto to um servidor linux por exemplo, você talvez tenha prob
 Retorna as permissões de um arquivo ou pasta em formato octal ou completo (não funciona em Windows), exemplo:
 
 ```php
-File::permission(INPHINIT_PATH . 'main.php'); //Retorna formato octal
-File::permission(INPHINIT_PATH . 'main.php', true); //Retorna formato completo
+File::permission(INPHINIT_PATH . 'main.php'); //Retorna uma string no formato octal, exemplo: 0777
+File::permission(INPHINIT_PATH . 'main.php', true); //Retorna formato simbolico, exemplo: urwxrwxrwx
 ```
 
 ### Obtendo o mime-type de um arquivo
@@ -70,7 +70,7 @@ class Examples
 {
     public function foo()
     {
-        Response::download('foo-example.iso'); //Irá forçar o navegador a fazer download
+        Response::download('foo-example.iso'); //Irá forçar o navegador a fazer download, o argumento é nome, pode mudar
 
         App::on('ready', function () {
             File::output('c:/Users/Inphinit/bigfile.iso');
@@ -163,5 +163,5 @@ Storage::createFolder('foo/bar/baz'); //Criando pastas recursivamente
 Excluindo um pasta inteira recursivamente, neste exemplo a pasta `./bar/` e seu conteúdo serão removidos, mas a pasta `./foo/` permanece:
 
 ```php
-Storage::createFolder('foo/baz'); //Deleta todo o conteúdo de ./baz e depois remover a pasta ./baz
+Storage::removeFolder('foo/baz'); //Deleta todo o conteúdo de ./baz e depois remover a pasta ./baz
 ```

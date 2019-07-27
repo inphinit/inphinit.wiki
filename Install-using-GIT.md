@@ -1,7 +1,7 @@
 You can download GIT repository (don't clone `master` for production use), clone last release example:
 
 ```
-git clone -b "0.1.0" https://github.com/inphinit/inphinit.git [project_name]
+git clone -b "0.4.1" https://github.com/inphinit/inphinit.git [project_name]
 cd [project_name]
 composer update
 ```

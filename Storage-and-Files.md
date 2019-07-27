@@ -31,8 +31,8 @@ If you move your project to a linux server you will have trouble developing usin
 Return octal or full permission from file or dir (not work in Windows), usage:
 
 ```php
-File::permission(INPHINIT_PATH . 'main.php'); //Returns octal format
-File::permission(INPHINIT_PATH . 'main.php', true); //Returns symbolic format
+File::permission(INPHINIT_PATH . 'main.php'); //Returns octal format, like: 0777
+File::permission(INPHINIT_PATH . 'main.php', true); //Returns symbolic format, like: urwxrwxrwx
 ```
 
 ### Get mime-type from file
@@ -69,7 +69,7 @@ class Examples
 {
     public function foo()
     {
-        Response::download('foo-example.iso'); //Force download
+        Response::download('foo-example.iso'); //Force download, the argument in method is download name
 
         App::on('ready', function () {
             File::output('c:/Users/Inphinit/bigfile.iso');
@@ -163,5 +163,5 @@ Storage::createFolder('foo/bar/baz'); //Create recursive folders
 Removing a folder and your contents, for example remove `./bar/` folder and your content, but don't remove `./foo/`:
 
 ```php
-Storage::createFolder('foo/baz'); //Delete all contents from ./baz and after remove ./baz folder
+Storage::removeFolder('foo/baz'); //Delete all contents from ./baz and after remove ./baz folder
 ```
