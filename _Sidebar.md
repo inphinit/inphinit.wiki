@@ -52,4 +52,4 @@
 * [[Cache Resposta]]
 * [[DOM, XML, HTML, JSON e Arrays]]
 * [[QuerySelector (seletores-CSS) com PHP]]
-* [[Configurações]]
+* [[Configuração]]
