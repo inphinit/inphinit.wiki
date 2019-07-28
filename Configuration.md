@@ -6,7 +6,7 @@ By default the `./system/application/Config/config.php` file is automatically lo
 
 ## Creating your own "settings"
 
-Other files can be loaded using the "Inphinit \ Experimental \ Config" method, even "config.php", you can use this class to read, change the value at runtime and even save the changed values to the file.
+Other files can be loaded using the `Inphinit\Experimental\Config` method, even `config.php`, you can use this class to read, change the value at runtime and even save the changed values to the file.
 
 To try it out you can create a `./system/application/Config/foobar.php` file and put something like:
 
@@ -32,7 +32,7 @@ use Inphinit\Experimental\Config;
 
 
 Route::set('GET', '/test', function () {
-    $config = Config::load('foobar');
+    $config = Config::load('foobar'); // or $config = new Config('foobar');
 
     var_dump( $config->foo ); //Returns: array( bar => baz => 1000 )
 });
@@ -102,6 +102,35 @@ var_dump( $config->get('foo') ); //Returns: array( bar => array( baz => 500 ) )
 
 Note that these values will only be available at runtime and will not be saved to the file.
 
+To set multiple values you can use:
+
+```php
+$config->set('foo', 5000);
+$config->set('bar', 2000);
+$config->set('baz', 2000);
+```
+
+Or:
+
+```php
+$config->set('foo', 5000)->set('bar', 2000)->set('baz', 2000);
+```
+
+Note that these values will only be available at runtime and will not be saved to the file.
+
+## Resetting the values
+
+After using set values you can reset them using the `Config :: reload ()` method
+
+```php
+$config = Config::load('foobar')->set('foo', 5000)->set('bar', 2000)->set('baz', 2000);
+
+//... use the values here ...
+
+//Reset the values
+$config->reload();
+```
+
 ## Saving settings
 
 If you want to adjust a file in the `./system/application/Config/` folder you should use the `Inphinit\Experimental\Config::save()` method, for example:
@@ -110,9 +139,7 @@ If you want to adjust a file in the `./system/application/Config/` folder you sh
 <?php
 use Inphinit\App;
 use Inphinit\Routing\Route;
-
 use Inphinit\Experimental\Config;
-
 
 Route::set('GET', '/test', function () {
     $config = Config::load('foobar');

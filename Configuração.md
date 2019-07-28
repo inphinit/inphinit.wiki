@@ -32,7 +32,7 @@ use Inphinit\Experimental\Config;
 
 
 Route::set('GET', '/test', function () {
-    $config = Config::load('foobar');
+    $config = Config::load('foobar'); // ou $config = new Config('foobar');
 
     var_dump( $config->foo ); //Irá retornar: array( bar => baz => 1000 )
 });
@@ -100,7 +100,34 @@ Assim irá retornar uma "dimensão" acima:
 var_dump( $config->get('foo') ); //Irá retornar o valor array( bar => array( baz => 500 ) )
 ```
 
+Para setar diversos valores você pode usar:
+
+```php
+$config->set('foo', 5000);
+$config->set('bar', 2000);
+$config->set('baz', 2000);
+```
+
+Ou:
+
+```php
+$config->set('foo', 5000)->set('bar', 2000)->set('baz', 2000);
+```
+
 Note que este valores só ficarão disponiveis em tempo de execução e não serão salvos no arquivo
+
+## Resetando os valores
+
+Após usar o setar valores você pode reseta-los usando o método `Config::reload()`
+
+```php
+$config = Config::load('foobar')->set('foo', 5000)->set('bar', 2000)->set('baz', 2000);
+
+//... usa os valores aqui ...
+
+//Reseta os valores
+$config->reload();
+```
 
 ## Salvando configurações
 
@@ -110,9 +137,7 @@ Se deseja ajustar um arquivo na pasta `./system/application/Config/` você deve 
 <?php
 use Inphinit\App;
 use Inphinit\Routing\Route;
-
 use Inphinit\Experimental\Config;
-
 
 Route::set('GET', '/test', function () {
     $config = Config::load('foobar');
