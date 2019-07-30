@@ -95,7 +95,6 @@ Route::set('GET', '/foobar', function () {
     $negotiation = new Negotiation;
     $langs = $negotiation->acceptLanguage();
 
-    $availableLangs = array( 'pt-br', 'en' );
     $currentLang = null;
 
     foreach ($langs as $lang) {
