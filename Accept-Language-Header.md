@@ -11,7 +11,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 Route::set('GET', '/foobar', function () {
     $negotiation = new Negotiation;
-    $langs = $negotiation->languages();
+    $langs = $negotiation->acceptLanguage();
 
     $langConfig = null;
     $currentLang = null;
@@ -43,7 +43,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 Route::set('GET', '/foobar', function () {
     $negotiation = new Negotiation;
-    $langs = $negotiation->languages();
+    $langs = $negotiation->acceptLanguage();
 
     $availableLangs = array( 'pt-br', 'en' );
     $currentLang = null;
@@ -93,7 +93,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 Route::set('GET', '/foobar', function () {
     $negotiation = new Negotiation;
-    $langs = $negotiation->languages();
+    $langs = $negotiation->acceptLanguage();
 
     $availableLangs = array( 'pt-br', 'en' );
     $currentLang = null;

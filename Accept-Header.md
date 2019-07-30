@@ -11,7 +11,7 @@ use Inphinit\Experimental\Http\Negotiation;
 
 Route::set('GET', '/foobar', function () {
     $negotiation = new Negotiation;
-    $type = $negotiation->type();
+    $type = $negotiation->getAccept();
 
     $data = array(
         'catalog' => array(
