@@ -55,7 +55,7 @@ $encodings = $negotiation->acceptEncoding();
 print_r($encodings);
 ```
 
-For check supported document types send by HTTP requests (from `Accepted:` header), eg.:
+For check supported document types send by HTTP requests (from `Accept:` header), eg.:
 
 ```php
 <?php
@@ -128,7 +128,7 @@ $encoding = $negotiation->getEncoding();
 var_dump($encoding);
 ```
 
-Detect main document types supported (from `Accepted:` header), eg.:
+Detect main document types supported (from `Accept:` header), eg.:
 
 ```php
 <?php

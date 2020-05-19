@@ -129,7 +129,7 @@ $encoding = $negotiation->getEncoding();
 var_dump($encoding);
 ```
 
-Detecta o tipo de documento principal enviada pelas requisições HTTP (do cabeçalho `Accepted:`), exemplo:
+Detecta o tipo de documento principal enviada pelas requisições HTTP (do cabeçalho `Accept:`), exemplo:
 
 ```php
 <?php
