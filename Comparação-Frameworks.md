@@ -8,6 +8,8 @@
 
 ## Comparação de pico de memória
 
+Quanto menor o valor melhor é o resultado, pois significa que consumiu menos memória do servidor
+
 - Inphinit: 374.49 Kb
 - Silex: 2426.91 Kb
 - Lumen: 2595.03 Kb
@@ -18,6 +20,8 @@
 ![pico de memória](assets/php-framework-memory-peak.png)
 
 ## Comparação de requisições por segundo
+
+Quanto maior o valor melhor é o resultado, pois significa que conseguiu responder mais requisições HTTP em menor tempo (rps = requisições por segundo)
 
 - Inphinit: 587.15 rps
 - Silex: 93.45 rps
