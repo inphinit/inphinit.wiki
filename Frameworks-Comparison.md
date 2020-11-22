@@ -15,7 +15,7 @@
 - CodeIgniter 3: 1284.68 Kb
 - FatFree: 990.14 Kb
 
-![memory peak](xxxxxx)
+![memory peak](assets/php-framework-memory-peak.png)
 
 ## Requests per second comparison
 
@@ -26,4 +26,4 @@
 - CodeIgniter 3: 141.33 rps
 - FatFree: 385.82 rps
 
-![requests per second](xxxxxx)
+![requests per second](assets/php-framework-requests-per-second.png)
