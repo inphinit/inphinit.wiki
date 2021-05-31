@@ -26,7 +26,7 @@ App::trigger('foobar');
 Nome           | Disparado
 ---            | ---
 `init`         | Quando o [`App::exec`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) é chamado (veja [start.php](https://github.com/inphinit/inphinit/blob/master/system/boot/start.php)), este evento não é executado ocorre uma Exception no `main.php` ou` dev.php`
-`changestatus` | É executado após o `init` e sempre que chama os métodos [`App::stop`](http://inphinit.github.io/api/Inphinit/App.html#method_stop) ou [`Response::status`](http://inphinit.github.io/api/Inphinit/Http/Response.html#method_status) (veja os detalhes em [[Repostas HTTP|Resposta HTTP#changing-http-status-code]])
+`changestatus` | É executado após o `init` e sempre que chama os métodos [`App::stop`](http://inphinit.github.io/api/Inphinit/App.html#method_stop) ou [`Response::status`](http://inphinit.github.io/api/Inphinit/Http/Response.html#method_status) (veja os detalhes em [[Resposta HTTP#trocando-o-código-de-status-do-http]])
 `maintenance`  | Quando estiver em modo de manutenção
 `ready`        | Quando o Controller é executado sem erros
 `finish`       | Quando [`App::exec`](http://inphinit.github.io/api/Inphinit/App.html#method_exec) termina
