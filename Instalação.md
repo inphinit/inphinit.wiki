@@ -123,7 +123,7 @@ E então você deve editar o arquivo `nginx.conf` na pasta do Nginx, para mais d
 
 ## IIS e IIS Express
 
-Se você usa IIS ou IIS Express para produção e deseja desenvolver em um ambiente semelhante pode seguir as orientações em [[PHP com IIS]]
+Se você usa IIS ou IIS Express para produção e deseja desenvolver em um ambiente semelhante pode seguir as orientações em [[PHP com IIS]]. Depois de instalado o IIS ou Express crie um projeto na pasta do IIS (varia conforme o tipo) e então acesse no seu navegador web este endereço `http://localhost/[nome do projeto]/generate-webconfig.php`.
 
 ## Testando o seu servidor
 
