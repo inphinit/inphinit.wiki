@@ -1,3 +1,5 @@
+> **Nota:** Esta documentação abrange o Inphinit 1.0. Para a documentação da versão 2.1, visite: https://inphinit.github.io/pt/docs/web-servers/iis.html
+
 - [IIS (WebPlatform)](#webplatforminstaller)
 - [IIS Express](#iis-express)
 

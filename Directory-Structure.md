@@ -1,3 +1,5 @@
+> **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: https://inphinit.github.io/en/docs/structure.html
+
 The structure of the folders within the project is something like:
 
 ```

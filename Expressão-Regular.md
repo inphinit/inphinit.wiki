@@ -1,3 +1,5 @@
+> **Nota:** Esta documentação abrange o Inphinit 1.0. Para a documentação da versão 2.1, visite: https://inphinit.github.io/pt/docs/routing/#route-and-scopes-with-url-patterns
+
 O método [`Inphinit\Regex::parse`](http://inphinit.github.io/api/Inphinit/Regex.html#method_parse) é responsável por fazer o "parse" das expressões como `{:[a-z]+:}` para expressões regulares reais `([a-z]+)`, os métodos que fazem uso disto são:
 
 - [`Inphinit\Routing\Route::set`](http://inphinit.github.io/api/Inphinit/Routing/Route.html#method_set)

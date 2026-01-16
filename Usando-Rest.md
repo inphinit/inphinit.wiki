@@ -1,3 +1,5 @@
+> **Nota:** Esta documentação abrange o Inphinit 1.0. Para a documentação da versão 2.1, visite: https://inphinit.github.io/pt/docs/routing/resource.html
+
 Você pode criar um REST usando [`Route`](http://inphinit.github.io/api/Inphinit/Routing/Route.html) ou usar a classe [`Rest`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Rest.html) no main.php, por exemplo:
 
 ```php

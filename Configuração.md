@@ -1,3 +1,5 @@
+> **Nota:** Esta documentação abrange o Inphinit 1.0. Para a documentação da versão 2.1, visite: https://inphinit.github.io/pt/docs/configurations.html
+
 ## Configuração do ambiente
 
 Todos arquivos de configuração são salvos na pasta `./system/application/Config/`, você pode separar os arquivos de configuração por pastas. O arquivo principal de configuração `./system/application/Config/config.php`, nele contem os ajustes para o "modo de depuração", "modo de manutenção" e tempo para expirar arquivos com o método `Inphinit\Storage::autoclean()`.

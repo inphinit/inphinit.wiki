@@ -1,4 +1,6 @@
-Outros exemplos:Você pode criar rotas, grupos de rotas ou rotas baseadas em um Controller
+> **Nota:** Esta documentação abrange o Inphinit 1.0. Para a documentação da versão 2.1, visite: https://inphinit.github.io/pt/docs/routing/
+
+Outros exemplos: Você pode criar rotas, grupos de rotas ou rotas baseadas em um Controller
 
 ## Uso básico
 

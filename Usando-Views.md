@@ -1,3 +1,5 @@
+> **Nota:** Esta documentação abrange o Inphinit 1.0. Para a documentação da versão 2.1, visite: https://inphinit.github.io/pt/docs/views.html
+
 Para usar primeiro adicione [`Inphinit\Viewing\View`](http://inphinit.github.io/api/Inphinit/Viewing/View.html) no seu Controller (ou outro script), por exemplo:
 
 ```php

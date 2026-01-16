@@ -1,3 +1,5 @@
+> **Nota:** Esta documentação abrange o Inphinit 1.0. Para a documentação da versão 2.1, visite: https://inphinit.github.io/en/docs/
+
 Você pode fazer download usando GIT (não clone o `master` para uso em "produção"), clone a ultima versão, exemplo:
 
 ```

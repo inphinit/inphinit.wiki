@@ -1,3 +1,5 @@
+> **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: https://inphinit.github.io/en/docs/dom/css-selector.html
+
 Using Inphinit framework is possible manipulate DOM 
 
 Using Inphinit framework it is possible to manipulate DOM more easily, besides being able to convert DOM to other formats

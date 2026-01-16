@@ -1,3 +1,7 @@
+> **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: https://inphinit.github.io/en/docs/dom/
+
+---
+
 > This class is <kbd>Experimental</kbd>
 
 It's possible to convert Xml to array or Json, just add the [`Inphinit\Experimental\Dom\Document`](http://inphinit.github.io/api/Inphinit/Experimental/Dom/Document.html) class.

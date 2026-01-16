@@ -1,4 +1,4 @@
-> **Nota:** Algumas páginas ainda não puderam ser traduzidas, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
+> **Nota:** Esta documentação abrange o Inphinit 1.0. Para a documentação da versão 2.1, visite: https://inphinit.github.io/pt/docs/http/request.html
 
 Para usar primeiro adicione [`Inphinit\Http\Request`](http://inphinit.github.io/api/Inphinit/Http/Request.html) no seu arquivo, por exemplo:
 

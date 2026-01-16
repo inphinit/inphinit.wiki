@@ -1,3 +1,5 @@
+> **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: 
+
 For use first put [`Inphinit\Http\Request`](http://inphinit.github.io/api/Inphinit/Http/Request.html) in your file, like this:
 
 ```php

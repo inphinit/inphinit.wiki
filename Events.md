@@ -1,3 +1,5 @@
+> **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: https://inphinit.github.io/en/docs/events.html
+
 For use first put [`Inphinit\App`](http://inphinit.github.io/api/Inphinit/App.html) in your file (main.php, controller, model, etc), like this:
 
 ```php

@@ -1,3 +1,5 @@
+> **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: https://inphinit.github.io/en/docs/http/content-negotiation.html
+
 In HTTP, [`Content negotiation`](https://www.w3.org/Protocols/rfc2616/rfc2616-sec12.html) is the mechanism that is used for serving different representations of a resource at the same URI, so that the user agent can specify which is best suited for the user (for example, which language of a document, which image format, or which content encoding), see:
 
 - [`Accept`](https://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.1)

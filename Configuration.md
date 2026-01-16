@@ -1,3 +1,5 @@
+> **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: https://inphinit.github.io/en/docs/configurations.html
+
 ## Environment Configuration
 
 All configuration files are saved in the `./system/application/Config/` folder, you can separate configuration files by folders. The main configuration file `./system/application/Config/config.php` contains settings for "debug mode", "maintenance mode" and time to expire files with the `Inphinit\Storage::autoclean()`.

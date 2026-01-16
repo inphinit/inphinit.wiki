@@ -1,3 +1,5 @@
+> **Nota:** Esta documentação abrange o Inphinit 1.0. Para a documentação da versão 2.1, visite: https://inphinit.github.io/en/docs/controllers.html
+
 Na pasta `./system/application/Controller/` você pode criar os seus Controllers, qualquer Controller requer o namespace `Controller`, por exemplo `./system/application/Controller/Example.php` deve ficar assim:
 
 ```php

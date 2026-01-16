@@ -1,4 +1,4 @@
-> **Nota:** Algumas páginas ainda não puderam ser traduzidas, mas você pode colaborar clicando no botão <kbd>Edit</kbd> que fica na parte superior
+> **Nota:** Esta documentação abrange o Inphinit 1.0. Para a documentação da versão 2.1, visite: https://inphinit.github.io/pt/docs/maintenance.html
 
 Para ativar o modo de manutenção você pode definir o `'maintenance' => ` como `true` no arquivo `./system/application/Config/config.php`, exemplo:
 

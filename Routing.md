@@ -1,3 +1,5 @@
+> **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: https://inphinit.github.io/en/docs/routing/
+
 You can create routes, route groups or create routes by a Controller
 
 ## Basic usage
