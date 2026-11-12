@@ -1,6 +1,6 @@
 > **Nota:** Esta documentação abrange o Inphinit 1.0. Para a documentação da versão 2.1, visite: https://inphinit.github.io/pt/docs/events.html
 
-Para usar primeiro adicione [`Inphinit\App`](http://inphinit.github.io/api/Inphinit/App.html) in main.php or Controller, Model, etc, por exemplo:
+Para usar primeiro adicione `Inphinit\App` in main.php or Controller, Model, etc, por exemplo:
 
 ```php
 <?php

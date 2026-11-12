@@ -3,9 +3,9 @@
 ## Server requirements
 
 - PHP 5.3.0+
-- Multibyte String (GD also) (optional, only used in [`Inphinit\Helper::toAscii`](http://inphinit.github.io/api/Inphinit/Helper.html#method_toAscii))
-- libiconv (optional, only used in [`Inphinit\Helper::toAscii`](http://inphinit.github.io/api/Inphinit/Helper.html#method_toAscii))
-- fileinfo (optional, only used in [`Inphinit\File::mime`](http://inphinit.github.io/api/Inphinit/File.html#method_mime))
+- Multibyte String (GD also) (optional, only used in `Inphinit\Helper::toAscii`)
+- libiconv (optional, only used in `Inphinit\Helper::toAscii`)
+- fileinfo (optional, only used in `Inphinit\File::mime`)
 - Apache or Nginx or IIS for production
 
 ## Installing

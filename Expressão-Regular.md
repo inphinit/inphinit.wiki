@@ -1,11 +1,11 @@
 > **Nota:** Esta documentação abrange o Inphinit 1.0. Para a documentação da versão 2.1, visite: https://inphinit.github.io/pt/docs/routing/#route-and-scopes-with-url-patterns
 
-O método [`Inphinit\Regex::parse`](http://inphinit.github.io/api/Inphinit/Regex.html#method_parse) é responsável por fazer o "parse" das expressões como `{:[a-z]+:}` para expressões regulares reais `([a-z]+)`, os métodos que fazem uso disto são:
+O método `Inphinit\Regex::parse` é responsável por fazer o "parse" das expressões como `{:[a-z]+:}` para expressões regulares reais `([a-z]+)`, os métodos que fazem uso disto são:
 
-- [`Inphinit\Routing\Route::set`](http://inphinit.github.io/api/Inphinit/Routing/Route.html#method_set)
-- [`Inphinit\Experimental\Routing\Group::path`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Group.html#method_path)
-- [`Inphinit\Experimental\Routing\Group::domain`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Group.html#method_domain)
-- [`Inphinit\Experimental\Routing\Rest`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Rest.html) (sempre que houver os métodos `show`, `edit`, `update` e `destroy` dentro do Controller, veja mais detalhes em [[Usando Rest]])
+- `Inphinit\Routing\Route::set`
+- `Inphinit\Experimental\Routing\Group::path`
+- `Inphinit\Experimental\Routing\Group::domain`
+- `Inphinit\Experimental\Routing\Rest` (sempre que houver os métodos `show`, `edit`, `update` e `destroy` dentro do Controller, veja mais detalhes em [[Usando Rest]])
 
 ### Exemplos de uso
 

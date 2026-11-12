@@ -20,11 +20,11 @@ define('INPHINIT_START', microtime(true));
 
 Results:
 
-- In development mode + [`Inphinit\Experimental\Debug`](http://inphinit.github.io/api/Inphinit/Experimental/Debug.html) + Controller with View:
+- In development mode + `Inphinit\Experimental\Debug` + Controller with View:
   - 441.41Kb
 - In Production mode + Controller with View:
   - 385.2Kb
-- In development mode + [`Inphinit\Experimental\Debug`](http://inphinit.github.io/api/Inphinit/Experimental/Debug.html) + Controller with `return` (without View):
+- In development mode + `Inphinit\Experimental\Debug` + Controller with `return` (without View):
   - 441.34Kb
 - In production mode + Controller with `return` (without View):
   - 364.84Kb
@@ -49,11 +49,11 @@ ab -n 1000 -c 10 http://localhost/inphinit/
 
 Results:
 
-- In development mode + [`Inphinit\Experimental\Debug`](http://inphinit.github.io/api/Inphinit/Experimental/Debug.html) + Controller with View:
+- In development mode + `Inphinit\Experimental\Debug` + Controller with View:
   - 582.75 rps
 - In production mode + Controller with View:
   - 577.50 rps
-- In development mode + [`Inphinit\Experimental\Debug`](http://inphinit.github.io/api/Inphinit/Experimental/Debug.html) + Controller with `return` (without View):
+- In development mode + `Inphinit\Experimental\Debug` + Controller with `return` (without View):
   - 582.75 rps
 - In production mode + Controller with `return` (without View):
   - 772.32 rps

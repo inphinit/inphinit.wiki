@@ -1,6 +1,6 @@
-> **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: 
+> **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: https://inphinit.github.io/en/docs/http/response.html
 
-For use first put [`Inphinit\Http\Response`](http://inphinit.github.io/api/Inphinit/Http/Response.html) in your file, like this:
+For use first put `Inphinit\Http\Response` in your file, like this:
 
 ```php
 <?php
@@ -169,13 +169,13 @@ In the first parameter you must define the name that you want the file to receiv
 
 ## Changing HTTP status code
 
-You can change using [`Inphinit\Http\Response::status`](http://inphinit.github.io/api/Inphinit/Http/Response.html#method_status) method:
+You can change using `Inphinit\Http\Response::status` method:
 
 ```php
 Response::status(403);
 ```
 
-You can use [`Inphinit\App::stop`](http://inphinit.github.io/api/Inphinit/App.html#method_stop) method example:
+You can use `Inphinit\App::stop` method example:
 
 ```php
 <?php

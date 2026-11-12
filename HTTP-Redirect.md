@@ -1,6 +1,6 @@
 > **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: 
 
-For use first put [`Inphinit\Experimental\Http\Redirect`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Redirect.html) in your file, like this:
+For use first put `Inphinit\Experimental\Http\Redirect` in your file, like this:
 
 ```php
 <?php
@@ -97,7 +97,7 @@ Route::set('GET', '/user/', function () {
 
 ## Only redirect
 
-For stop application use [`Inphinit\Experimental\Http\Redirect::only`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Redirect.html#method_only) method:
+For stop application use `Inphinit\Experimental\Http\Redirect::only` method:
 
 ```php
 <?php
@@ -115,7 +115,7 @@ Route::set('GET', '/', function () {
 
 ## Redirect to Controller
 
-If a controller is setted to route you can redirect using [`Inphinit\Experimental\Http\Redirect::action`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Redirect.html#method_action) method, for example if access `http://localhost/test-redirect` will be redirected to `http://localhost/foo/bar/baz`:
+If a controller is setted to route you can redirect using `Inphinit\Experimental\Http\Redirect::action` method, for example if access `http://localhost/test-redirect` will be redirected to `http://localhost/foo/bar/baz`:
 
 ```php
 <?php

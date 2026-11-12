@@ -1,6 +1,6 @@
 > **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: https://inphinit.github.io/en/docs/views.html
 
-For use first put [`Inphinit\Viewing\View`](http://inphinit.github.io/api/Inphinit/Viewing/View.html) in your controller (or other script), like this:
+For use first put `Inphinit\Viewing\View` in your controller (or other script), like this:
 
 ```php
 <?php

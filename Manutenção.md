@@ -12,9 +12,9 @@ Isto irá desabilitar as rotas e o evento `ready` (veja [[Eventos]])
 
 ## Usando a class Maintenace
 
-Para facilitar você pode criar uma Rota e usar a classe [`Inphinit\Experimental\Maintenance`](http://inphinit.github.io/api/Inphinit/Experimental/Maintenance.html)
+Para facilitar você pode criar uma Rota e usar a classe `Inphinit\Experimental\Maintenance`
 
-> A classe [`Inphinit\Experimental\Maintenance`](http://inphinit.github.io/api/Inphinit/Experimental/Maintenance.html) é <kbd>Experimental</kbd>, mas o recurso de modo de manutenção não é experimental
+> A classe `Inphinit\Experimental\Maintenance` é <kbd>Experimental</kbd>, mas o recurso de modo de manutenção não é experimental
 
 Uso:
 

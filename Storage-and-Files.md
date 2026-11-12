@@ -1,3 +1,5 @@
+> **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: https://inphinit.github.io/en/docs/experimental/storage.html
+
 ## [Inphinit\File class](http://inphinit.github.io/api/Inphinit/File.html)
 
 This class is a "Helper" for check files
@@ -57,7 +59,7 @@ File::output('bigfile.iso');
 File::output('bigfile.iso', 102400, 5000);
 ```
 
-Using [`Inphinit\Http\Response::download`](http://inphinit.github.io/api/Inphinit/Http/Response.html#method_download), example:
+Using `Inphinit\Http\Response::download`, example:
 
 ```php
 <?php

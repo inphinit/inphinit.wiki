@@ -1,3 +1,5 @@
+> **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: https://inphinit.github.io/en/docs/experimental/http-cache.html
+
 For improve performance you can create from HTTP responses
 
 ```php

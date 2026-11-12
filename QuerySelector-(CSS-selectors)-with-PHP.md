@@ -1,9 +1,9 @@
-> **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: https://inphinit.github.io/en/docs/dom/css-selector.html
+> **Note:** This documentation covers Inphinit 1.0. For the 2.1 documentation, visit: https://inphinit.github.io/en/docs/dom/css-selectors.html
 
 Using Inphinit framework is possible manipulate DOM 
 
 Using Inphinit framework it is possible to manipulate DOM more easily, besides being able to convert DOM to other formats
- ([[DOM, XML, HTML, JSON and Arrays]]), you can also use similar selectors to the CSS, jQuery, `document.querySelectorAll` directly with [`Inphinit\Experimental\Dom\Document`](http://inphinit.github.io/api/Inphinit/Experimental/Dom/Document.html) and [`Inphinit\Experimental\Dom\Selector`](http://inphinit.github.io/api/Inphinit/Experimental/Dom/Selector.html)
+ ([[DOM, XML, HTML, JSON and Arrays]]), you can also use similar selectors to the CSS, jQuery, `document.querySelectorAll` directly with `Inphinit\Experimental\Dom\Document` and `Inphinit\Experimental\Dom\Selector`
 
 It is similar to the [`DOMXPath`](http://php.net/manual/en/class.domxpath.php) (and is extended from this class), internally it works its selectors as XPath, something like `div > p` will be treated as `//div/p`
 

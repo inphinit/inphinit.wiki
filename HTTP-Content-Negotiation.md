@@ -7,7 +7,7 @@ In HTTP, [`Content negotiation`](https://www.w3.org/Protocols/rfc2616/rfc2616-se
 - [`Accept-Encoding`](https://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.3)
 - [`Accept-Language`](https://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.4)
 
-For use *content negotiation* put this [`Inphinit\Experimental\Http\Negotiation`](http://inphinit.github.io/api/Inphinit/Experimental/Redirect.html) class in your script, like this:
+For use *content negotiation* put this `Inphinit\Experimental\Http\Negotiation` class in your script, like this:
 
 ```php
 <?php
@@ -154,7 +154,7 @@ Connection: keep-alive
 Accept-Foo: Baz,Bar;q=0.9,FooBar;q=0.8
 ```
 
-Can get results using [`Inphinit\Experimental\Http\Negotiation::header`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Negotiation.html#method_header), eg.:
+Can get results using `Inphinit\Experimental\Http\Negotiation::header`, eg.:
 
 ```php
 <?php
@@ -169,7 +169,7 @@ print_r($charsets);
 
 ## Use q-factor for other purposes
 
-For use q-factor/q-value for other purposes call this [`Inphinit\Experimental\Http\Negotiation::qFactor`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Negotiation.html#method_qFactor) static method, eg.:
+For use q-factor/q-value for other purposes call this `Inphinit\Experimental\Http\Negotiation::qFactor` static method, eg.:
 
 ```php
 <?php
@@ -194,12 +194,12 @@ There are 3 constants, `Inphinit\Experimental\Http\Negotiation::LOW` and `Inphin
 
 Note `Inphinit\Experimental\Http\Negotiation::HIGH` is default in this methods:
 
-- [`Inphinit\Experimental\Http\Negotiation::languages`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Negotiation.html#method_languages)
-- [`Inphinit\Experimental\Http\Negotiation::charsets`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Negotiation.html#method_charsets)
-- [`Inphinit\Experimental\Http\Negotiation::encodings`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Negotiation.html#method_encodings)
-- [`Inphinit\Experimental\Http\Negotiation::types`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Negotiation.html#method_types)
-- [`Inphinit\Experimental\Http\Negotiation::headers`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Negotiation.html#method_headers)
-- [`Inphinit\Experimental\Http\Negotiation::qFactor`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Negotiation.html#method_qFactor)
+- `Inphinit\Experimental\Http\Negotiation::languages`
+- `Inphinit\Experimental\Http\Negotiation::charsets`
+- `Inphinit\Experimental\Http\Negotiation::encodings`
+- `Inphinit\Experimental\Http\Negotiation::types`
+- `Inphinit\Experimental\Http\Negotiation::headers`
+- `Inphinit\Experimental\Http\Negotiation::qFactor`
 
 Low to high:
 

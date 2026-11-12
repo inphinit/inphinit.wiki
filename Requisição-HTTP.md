@@ -1,6 +1,6 @@
 > **Nota:** Esta documentação abrange o Inphinit 1.0. Para a documentação da versão 2.1, visite: https://inphinit.github.io/pt/docs/http/request.html
 
-Para usar primeiro adicione [`Inphinit\Http\Request`](http://inphinit.github.io/api/Inphinit/Http/Request.html) no seu arquivo, por exemplo:
+Para usar primeiro adicione `Inphinit\Http\Request` no seu arquivo, por exemplo:
 
 ```php
 <?php
@@ -162,7 +162,7 @@ Request::get('foo');
 
 ## Usando $_POST
 
-É semelhante ao [`Inphinit\Http\Request::get`](http://inphinit.github.io/api/Inphinit/Http/Request.html#method_get), mas retorna os valores de `$_POST`
+É semelhante ao `Inphinit\Http\Request::get`, mas retorna os valores de `$_POST`
 
 ```php
 var_dump(Request::post('foo')); //O mesmo que $_POST['foo']
@@ -177,7 +177,7 @@ Request::post('bar', 'valor alternativo');
 
 ## Usando $_COOKIE
 
-É semelhante ao [`Inphinit\Http\Request::get`](http://inphinit.github.io/api/Inphinit/Http/Request.html#method_get) e ao [`Inphinit\Http\Request::post`](http://inphinit.github.io/api/Inphinit/Http/Request.html#method_post), mas retorna os valores de `$_COOKIE`
+É semelhante ao `Inphinit\Http\Request::get` e ao `Inphinit\Http\Request::post`, mas retorna os valores de `$_COOKIE`
 
 ```php
 var_dump(Request::cookie('foo')); //O mesmo que $_COOKIE['foo']

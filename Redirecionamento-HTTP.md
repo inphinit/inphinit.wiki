@@ -1,4 +1,4 @@
-Para usar primeiro adicione [`Inphinit\Experimental\Http\Redirect`](http://inphinit.github.io/api/Inphinit/Experimental/Http/Redirect.html) no seu arquivo, algo como isto:
+Para usar primeiro adicione `Inphinit\Experimental\Http\Redirect` no seu arquivo, algo como isto:
 
 ```php
 <?php
@@ -95,7 +95,7 @@ Route::set('GET', '/user/', function () {
 
 ## Apenas redirecionar
 
-Para parar a aplicação quando redirecionar use o método [`Inphinit\Experimental\Redirect::only`](http://inphinit.github.io/api/Inphinit/Experimental/Redirect.html#method_only):
+Para parar a aplicação quando redirecionar use o método `Inphinit\Experimental\Redirect::only`:
 
 ```php
 <?php
@@ -113,7 +113,7 @@ Route::set('GET', '/', function () {
 
 ## Redireciona para um Controller
 
-Se um controller for definido para uma rota você pode redirecionar usar o método [`Inphinit\Experimental\Routing\Redirector::action`](http://inphinit.github.io/api/Inphinit/Experimental/Routing/Redirector.html#method_action), se acessar `http://localhost/redirecionamento` irá ser redirecionado para `http://localhost/foo/bar/baz`:
+Se um controller for definido para uma rota você pode redirecionar usar o método `Inphinit\Experimental\Routing\Redirector::action`, se acessar `http://localhost/redirecionamento` irá ser redirecionado para `http://localhost/foo/bar/baz`:
 
 ```php
 <?php

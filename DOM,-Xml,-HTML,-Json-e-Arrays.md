@@ -4,11 +4,11 @@
 
 > Esta classe é <kbd>Experimental</kbd>
 
-É possível converter xml para array ou json, basta adicionar [`Inphinit\Experimental\Dom\Document`](http://inphinit.github.io/api/Inphinit/Experimental/Dom/Document.html) no seu script
+É possível converter xml para array ou json, basta adicionar `Inphinit\Experimental\Dom\Document` no seu script
 
 ## Converter Xml para array:
 
-Para converter para Array use o método [`Inphinit\Experimental\Dom\Document::toArray`](http://inphinit.github.io/api/Inphinit/Experimental/Dom/Document.html#method_toArray):
+Para converter para Array use o método `Inphinit\Experimental\Dom\Document::toArray`:
 
 ```php
 <?php
@@ -39,7 +39,7 @@ Array
 
 ## Converter Xml para Json
 
-Para converter para Json use o método [`Inphinit\Experimental\Dom\Document::toJson`](http://inphinit.github.io/api/Inphinit/Experimental/Dom/Document.html#method_toJson):
+Para converter para Json use o método `Inphinit\Experimental\Dom\Document::toJson`:
 
 ```php
 $doc = new Document;
@@ -145,7 +145,7 @@ Array
 
 ## Salvando o DOM para um documento
 
-A função [`Inphinit\Experimental\Dom\Document::save`](http://inphinit.github.io/api/Inphinit/Experimental/Dom\Document.html#method_save) possue 3 constantes:
+A função `Inphinit\Experimental\Dom\Document::save` possue 3 constantes:
 
 - `Document::XML` este é o valor padrão na função `save`, converte o objeto para XML e salva em um arquivo
 - `Document::HTML` converte o objeto para HTML e salva em um arquivo
